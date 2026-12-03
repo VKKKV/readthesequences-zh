@@ -106,7 +106,7 @@ cd site && python3 -m http.server 8765
 | conservation of expected evidence | 预期证据守恒 |
 | law of likelihood                 | 似然律       |
 | mind projection fallacy           | 心物投射谬误 |
-| Bayesian更新                      | 贝叶斯更新   |
+| Bayesian updating                  | 贝叶斯更新   |
 
 ## 人名
 
