@@ -1,0 +1,137 @@
+{
+ "slug": "Value-Theory-Sequence",
+ "title": "Value Theory - Sequence",
+ "kind": "sequence",
+ "book": "Book-V-Mere-Goodness",
+ "sequence": "Value-Theory-Sequence",
+ "prev": "https://www.readthesequences.com/The-Design-Space-Of-Minds-In-General",
+ "next": "https://www.readthesequences.com/Where-Recursive-Justification-Hits-Bottom",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/FakePreferencesSequence",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/QuantifiedHumanismSequence",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/EndsAnIntroduction",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/WhereRecursiveJustificationHitsBottom",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/MyKindOfReflection",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/NoUniversallyCompellingArguments",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/CreatedAlreadyInMotion",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/SortingPebblesIntoCorrectHeaps",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/TwoPlaceAndOnePlaceWords",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/WhatWouldYouDoWithoutMorality",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/ChangingYourMetaethics",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/CouldAnythingBeRight",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/MoralityAsFixedComputation",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/MagicalCategories",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/TheTruePrisonersDilemma",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/SympatheticMinds",
+   ""
+  ],
+  "21": [
+   "https://www.readthesequences.com/HighChallenge",
+   ""
+  ],
+  "22": [
+   "https://www.readthesequences.com/SeriousStories",
+   ""
+  ],
+  "23": [
+   "https://www.readthesequences.com/ValueIsFragile",
+   ""
+  ],
+  "24": [
+   "https://www.readthesequences.com/TheGiftWeGiveToTomorrow",
+   ""
+  ],
+  "25": [
+   "https://www.readthesequences.com/TheDesignSpaceOfMindsInGeneral",
+   ""
+  ],
+  "26": [
+   "https://www.readthesequences.com/Book-V-MereGoodness",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Value Theory"
+  },
+  {
+   "t": "quote",
+   "x": "> *Mere Goodness* collects three sequences of blog posts on human value: “[Fake Preferences][5]” (on failed attempts at theories of value), “Value Theory” \\[this sequence\\] (on obstacles to developing a new theory, and some intuitively desirable features of such a theory), and “[Quantified Humanism][6]” (on the tricky question of how we should *apply* such theories to our ordinary moral intuitions and decision-making). \n> \n> —Rob Bensinger,  \n> [Ends: An Introduction][7]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Where Recursive Justification Hits Bottom][8] \n2.  [My Kind of Reflection][9] \n3.  [No Universally Compelling Arguments][10] \n4.  [Created Already in Motion][11] \n5.  [Sorting Pebbles into Correct Heaps][12] \n6.  [2-Place and 1-Place Words][13] \n7.  [What Would You Do Without Morality?][14] \n8.  [Changing Your Metaethics][15] \n9.  [Could Anything Be Right?][16] \n10. [Morality as Fixed Computation][17] \n11. [Magical Categories][18] \n12. [The True Prisoner’s Dilemma][19] \n13. [Sympathetic Minds][20] \n14. [High Challenge][21] \n15. [Serious Stories][22] \n16. [Value is Fragile][23] \n17. [The Gift We Give to Tomorrow][24]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[The Design Space of Minds-in-General][25]"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "slug": "Predictably-Wrong-Sequence",
+ "title": "Predictably Wrong - Sequence",
+ "kind": "sequence",
+ "book": "Book-I-Map-And-Territory",
+ "sequence": "Predictably-Wrong-Sequence",
+ "prev": "https://www.readthesequences.com/Biases-An-Introduction",
+ "next": "https://www.readthesequences.com/What-Do-I-Mean-By-Rationality",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/Biases-An-Introduction",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/What-Do-I-Mean-By-Rationality",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/Feeling-Rational",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/Why-Truth-And",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/Whats-A-Bias-Again",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/Availability",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/Burdensome-Details",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/Planning-Fallacy",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/Illusion-Of-Transparency-Why-No-One-Understands-You",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/Expecting-Short-Inferential-Distances",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/The-Lens-That-Sees-Its-Own-Flaws",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/Book-I-Map-And-Territory",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Predictably Wrong"
+  },
+  {
+   "t": "quote",
+   "x": "> … [this book] begins with a sequence on cognitive bias: “Predictably Wrong.” The rest of the book won’t stick to just this topic; bad habits and bad ideas matter, even when they arise from our minds’ contents as opposed to our minds’ structure. \n> \n> —Rob Bensinger,  \n> [Biases: An Introduction][5]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [What Do I Mean By “Rationality”?][6] \n2.  [Feeling Rational][7] \n3.  [Why Truth? And…][8] \n4.  [… What’s a Bias, Again?][9] \n5.  [Availability][10] \n6.  [Burdensome Details][11] \n7.  [Planning Fallacy][12] \n8.  [Illusion of Transparency: Why No One Understands You][13] \n9.  [Expecting Short Inferential Distances][14] \n10. [The Lens That Sees Its Own Flaws][15]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[Book I: Map and Territory | Rationality: From AI to Zombies][16]"
+  }
+ ]
+}

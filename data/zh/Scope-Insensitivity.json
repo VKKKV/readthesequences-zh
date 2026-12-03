@@ -1,0 +1,66 @@
+{
+ "slug": "Scope-Insensitivity",
+ "title": "范围不敏感",
+ "blocks": [
+  {
+   "t": "p",
+   "x": "从前，三组受试者被问到：为拯救 2,000 / 20,000 / 200,000 只迁徙鸟免于溺死在未加盖的油池中，他们愿意付多少钱。三组分别回答 80 美元、78 美元和 88 美元。[1][8]这就是*范围不敏感*(scope insensitivity)或*范围忽视*：被救鸟的数量——利他行动的*范围*——对支付意愿几乎没影响。"
+  },
+  {
+   "t": "p",
+   "x": "类似的实验表明，多伦多居民为清理安大略省全部受污染湖泊所愿多付的钱，比清理安大略省某个特定区域的受污染湖泊多不了多少，[2][9]或者说美国西部四州的居民为保护这些州全部 57 片荒野区所愿多付的钱，只比保护单独一片区域多 28%。[3][10]人们会浮现出“一只筋疲力尽的鸟，羽毛浸透黑色油污，无法逃脱”的形象。[4][11]这个形象，或*原型*，唤起某种程度的情感唤起，而支付意愿主要由它决定——且在所有情形中形象都一样。至于范围，则被扔出了窗外——没有人能一次看见 2,000 只鸟，更别说 200,000 只。通常的发现是，范围的*指数级*增长只带来支付意愿的*线性*增长——这也许对应我们的眼睛扫过那些零所需的线性时间；这点少量情感是与原型情感相加，而不是相乘。这一假说被称为“按原型估值”。"
+  },
+  {
+   "t": "p",
+   "x": "另一种假说是“购买道德满足感”。人们花足够的钱，在自己心中制造一种*温暖的光晕*，一种尽了义务的感觉。购买这种温暖光晕所需的花费水平取决于性格与财务状况，但它显然与鸟的数量无关。"
+  },
+  {
+   "t": "p",
+   "x": "即便人命攸关，我们对范围仍不敏感：把氯化饮用水的所谓风险从每年每千人 0.004 例死亡提高到 2.43 例——相差 600 倍——支付意愿只从 3.78 美元升到 15.23 美元。[5][12]Baron 与 Greene 发现，把被拯救的生命数量改变 10 倍，没有产生任何效应。[6][13]"
+  },
+  {
+   "t": "p",
+   "x": "一篇题为[《对人类生命价值的不敏感：心理物理麻木研究》][14]的论文收集了证据，表明我们对人类死亡的感知遵循韦伯定律——服从对数尺度，其中“最小可觉差”是整个量值的恒定比例。一个拟议的拯救卢旺达难民生命的健康项目，在承诺拯救 11,000 人营地中的 4,500 人时，获得的支持远高于承诺拯救 250,000 人营地中的 4,500 人。一种潜在疾病的疗法，如果该病最初被说成每年杀死 290,000 人而非 160,000 人或 15,000 人，那么它必须承诺拯救多得多的生命，才会被认为值得资助。[7][15]"
+  },
+  {
+   "t": "p",
+   "x": "寓意是：如果你想做一个有效的利他主义者，你就必须用大脑中处理纸上那些枯燥墨迹零的那个部分来通盘思考，而不只是用那个对那只可怜的、挣扎着的、浸满油污的鸟激动不已的部分。"
+  },
+  {
+   "t": "p",
+   "x": "[![星标][https://www.readthesequences.com/wiki/uploads/star.svg]][16]"
+  },
+  {
+   "t": "p",
+   "x": "William H. Desvousges 等，*Measuring Nonuse Damages Using Contingent Valuation: An Experimental Evaluation of Accuracy*，技术报告(Research Triangle Park, NC: RTI International, 2010)，doi:10.3768/rtipress.2009.bk.0001.1009。[↩︎][17]"
+  },
+  {
+   "t": "p",
+   "x": "Daniel Kahneman，“Comments by Professor Daniel Kahneman”，载于 *Valuing Environmental Goods: An Assessment of the Contingent Valuation Method*，Ronald G. Cummings、David S. Brookshire 与 William D. Schulze 编，vol. 1.B，Experimental Methods for Assessing Environmental Benefits (Totowa, NJ: Rowman & Allanheld, 1986)，226–235，<http://yosemite.epa.gov/ee/epa/eerm.nsf/> vwAN/EE-0280B-04.pdf/$file/EE-0280B-04.pdf。[↩︎][18]"
+  },
+  {
+   "t": "p",
+   "x": "Daniel L. McFadden 与 Gregory K. Leonard，“Issues in the Contingent Valuation of Environmental Goods: Methodologies for Data Collection and Analysis”，载于 *Contingent Valuation: A Critical Assessment*，Jerry A. Hausman 编，Contributions to Economic Analysis 220 (New York: North-Holland, 1993)，165–215，doi:10.1108/S0573-8555(1993)0000220007。[↩︎][19]"
+  },
+  {
+   "t": "p",
+   "x": "Kahneman、Ritov 与 Schkade，“Economic Preferences or Attitude Expressions?”[↩︎][20]"
+  },
+  {
+   "t": "p",
+   "x": "Richard T. Carson 与 Robert Cameron Mitchell，“Sequencing and Nesting in Contingent Valuation Surveys”，*Journal of Environmental Economics and Management* 28, no. 2 (1995): 155–173，doi:10.1006/jeem.1995.1011。[↩︎][21]"
+  },
+  {
+   "t": "p",
+   "x": "Jonathan Baron 与 Joshua D. Greene，“Determinants of Insensitivity to Quantity in Valuation of Public Goods: Contribution, Warm Glow, Budget Constraints, Availability, and Prominence”，*Journal of Experimental Psychology: Applied* 2, no. 2 (1996): 107–125，doi:10.1037/1076-898X.2.2.107。[↩︎][22]"
+  },
+  {
+   "t": "p",
+   "x": "David Fetherstonhaugh 等，“Insensitivity to the Value of Human Life: A Study of Psychophysical Numbing”，*Journal of Risk and Uncertainty* 14, no. 3 (1997): 283–300，doi:10.1023/A:1007744326393。[↩︎][23]"
+  },
+  {
+   "t": "p",
+   "x": "[量化人道主义  \n（序列）][24]"
+  }
+ ]
+}

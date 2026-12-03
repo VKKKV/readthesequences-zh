@@ -1,0 +1,113 @@
+{
+ "slug": "Quantified-Humanism-Sequence",
+ "title": "Quantified Humanism - Sequence",
+ "kind": "sequence",
+ "book": "Book-V-Mere-Goodness",
+ "sequence": "Quantified-Humanism-Sequence",
+ "prev": "https://www.readthesequences.com/The-Gift-We-Give-To-Tomorrow",
+ "next": "https://www.readthesequences.com/Scope-Insensitivity",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/FakePreferencesSequence",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/ValueTheorySequence",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/EndsAnIntroduction",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/ScopeInsensitivity",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/OneLifeAgainstTheWorld",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/TheAllaisParadox",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/ZutAllais",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/FeelingMoral",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/TheIntuitionsBehindUtilitarianism",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/EndsDontJustifyMeansAmongHumans",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/EthicalInjunctions",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/SomethingToProtect",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/WhenNotToUseProbabilities",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/NewcombsProblemAndRegretOfRationality",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/TheGiftWeGiveToTomorrow",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/Book-V-MereGoodness",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Quantified Humanism"
+  },
+  {
+   "t": "quote",
+   "x": "> *Mere Goodness* collects three sequences of blog posts on human value: “[Fake Preferences][5]” (on failed attempts at theories of value), “[Value Theory][6]” (on obstacles to developing a new theory, and some intuitively desirable features of such a theory), and “Quantified Humanism” \\[this sequence\\] (on the tricky question of how we should *apply* such theories to our ordinary moral intuitions and decision-making). \n> \n> —Rob Bensinger,  \n> [Ends: An Introduction][7]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Scope Insensitivity][8] \n2.  [One Life Against the World][9] \n3.  [The Allais Paradox][10] \n4.  [Zut Allais!][11] \n5.  [Feeling Moral][12] \n6.  [The “Intuitions” Behind “Utilitarianism”][13] \n7.  [Ends Don’t Justify Means (Among Humans)][14] \n8.  [Ethical Injunctions][15] \n9.  [Something to Protect][16] \n10. [When (Not) to Use Probabilities][17] \n11. [Newcomb’s Problem and Regret of Rationality][18]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[The Gift We Give to Tomorrow][19]"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Neural Categories  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/Neural-Categories?action=source" target="blank" title="View PmWiki source for “Neural Categories”">Source</a><a class="wikilink" href="https://www.readthesequences.com/Neural-Categories?action=markdown" target="blank" title="View “Neural Categories” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Neural-Categories" rel="nofollow" title="View the Talk page for “Neural Categories”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Neural Categories</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>In <a class="wikilink" href="Disguised-Queries.html">Disguised Queries</a>, I talked about a classification task of “bleggs” and “rubes.” The typical blegg is blue, egg-shaped, furred, flexible, opaque, glows in the dark, and contains vanadium. The typical rube is red, cube-shaped, smooth, hard, translucent, unglowing, and contains palladium. For the sake of simplicity, let us forget the characteristics of flexibility/hardness and opaqueness/translucency. This leaves five dimensions in <a class="wikilink" href="The-Cluster-Structure-Of-Thingspace.html">thingspace</a>: color, shape, texture, luminance, and interior.
+</p><p class="zh-translation" lang="zh-CN">在<a href="Disguised-Queries.html">伪装的查询</a>中，我谈到过一项把物体分类为「blegg」与「rube」的任务。典型的 blegg 是蓝色的、蛋形的、有毛的、柔软的、不透明的，会在黑暗中发光，并且含有钒。典型的 rube 是红色的、立方体的、光滑的、坚硬的、半透明的，不会发光，并且含有钯。为简单起见，我们忘掉柔软/坚硬与不透明/半透明这两组特征。这样，<a href="The-Cluster-Structure-Of-Thingspace.html">事物空间</a>里就剩下五个维度：颜色、形状、质地、亮度与内部。</p>
+<p>Suppose I want to create an Artificial Neural Network (ANN) to predict unobserved blegg characteristics from observed blegg characteristics. And suppose I’m fairly naive about ANNs: I’ve read excited popular science books about how neural networks are distributed, emergent, and parallel <em>just like the human brain!!</em> but I can’t derive the differential equations for gradient descent in a non-recurrent multilayer network with sigmoid units (which is actually a lot easier than it sounds).
+</p><p class="zh-translation" lang="zh-CN">假设我想造一个人工神经网络(Artificial Neural Network, ANN)，用来根据已观察到的 blegg 特征预测未观察到的 blegg 特征。再假设我对 ANN 相当无知：我读过一些兴高采烈的科普书，说神经网络是分布式的、涌现的、并行的，*就像人脑一样！！*但我推导不出带 sigmoid 单元的非循环多层网络中梯度下降的微分方程（这其实比听起来容易得多）。</p>
+<p>Then I might design a neural network that looks something like Network 1.
+</p><p class="zh-translation" lang="zh-CN">于是我可能设计出类似网络 1 的神经网络。</p>
+<div class="img imgcaption"><span class="diagram invert"> <img alt="diagram: neural network, with five nodes (Color, Luminance, Interior, Texture, Shape), all connected to each other" src="original/wiki/uploads/NeuralCategories_diagram_1.svg" title="diagram: neural network, with five nodes (Color, Luminance, Interior, Texture, Shape), all connected to each other"/><br/><span class="caption">Network 1</span></span></div>
+<p>Network 1 is for classifying bleggs and rubes. But since “blegg” is an unfamiliar and synthetic concept, I’ve also included a similar Network 1b for distinguishing humans from Space Monsters, with input from Aristotle (“All men are mortal”) and Plato’s Academy (“A featherless biped with broad nails”).
+</p><p class="zh-translation" lang="zh-CN">网络 1 用来把 blegg 与 rube 分类。但既然「blegg」是个陌生的人造概念，我也附了一个类似的网络 1b，用来区分人类与太空怪物，输入取自亚里士多德（「所有人都会死」）与柏拉图学园（「无羽、指甲宽大的两足动物」）。</p>
+<div class="img imgcaption"><span class="diagram invert"> <img alt="diagram: neural network, with five nodes (Lifespan, Feathers, Blood, Legs, Nails), all connected to each other" src="original/wiki/uploads/NeuralCategories_diagram_2.svg" title="diagram: neural network, with five nodes (Lifespan, Feathers, Blood, Legs, Nails), all connected to each other"/><br/><span class="caption">Network 1b</span></span></div>
+<p>A neural network needs a learning rule. The obvious idea is that when two nodes are often active at the same time, we should strengthen the connection between them—this is one of the first rules ever proposed for training a neural network, known as Hebb’s Rule.
+</p><p class="zh-translation" lang="zh-CN">神经网络需要一条学习规则。最显然的想法是：当两个节点经常同时活跃时，我们就应当加强它们之间的连接——这是最早被提出用于训练神经网络的规则之一，称为赫布规则(Hebb’s Rule)。</p>
+<p>Thus, if you often saw things that were both blue and furred—thus simultaneously activating the “color” node in the + state and the “texture” node in the + state—the connection would strengthen between color and texture, so that + colors activated + textures, and vice versa. If you saw things that were blue and egg-shaped and vanadium-containing, that would strengthen positive mutual connections between color and shape and interior.
+</p><p class="zh-translation" lang="zh-CN">因此，如果你经常看到既蓝又有毛的东西——于是同时把「颜色」节点激活到 + 状态、把「质地」节点激活到 + 状态——颜色与质地之间的连接就会加强，于是 + 颜色会激活 + 质地，反之亦然。如果你看到的是蓝色、蛋形且含钒的东西，那就会加强颜色、形状与内部三者之间的正向相互连接。</p>
+<p>Let’s say you’ve already seen plenty of bleggs and rubes come off the conveyor belt. But now you see something that’s furred, egg-shaped, and—gasp!— reddish purple (which we’ll model as a “color” activation level of −<span class="fraction">2/3</span>). You haven’t yet tested the luminance, or the interior. What to predict, what to predict?
+</p><p class="zh-translation" lang="zh-CN">假设你已经见过许多从传送带上送下来的 blegg 和 rube。但现在你看到一样东西：有毛、蛋形，而且——倒吸一口气——是紫红色（我们把它建模为「颜色」激活水平 −2/3）。你还没有测试亮度，也没有检查内部。该预测什么，该预测什么？</p>
+<p>What happens then is that the activation levels in Network 1 bounce around a bit. Positive activation flows to luminance from shape, negative activation flows to interior from color, negative activation flows from interior to luminance… Of course all these messages are passed in <em>parallel!!</em> and <em>asynchronously!!</em> just like the human brain…
+</p><p class="zh-translation" lang="zh-CN">接下来发生的是，网络 1 中的激活水平会来回弹跳一阵。正的激活从形状流向亮度，负的激活从颜色流向内部，负的激活又从内部流向亮度……当然，所有这些消息都是*并行！！*且*异步！！*传递的，就像人脑一样……</p>
+<p>Finally Network 1 settles into a stable state, which has high positive activation for “luminance” and “interior.” The network may be said to “expect” (though it has not yet seen) that the object will glow in the dark, and that it contains vanadium.
+</p><p class="zh-translation" lang="zh-CN">最后，网络 1 稳定到一个稳态，其中「亮度」与「内部」具有很高的正激活。可以说，网络「预期」（尽管它尚未看到）该物体会在黑暗中发光，并且含有钒。</p>
+<p>And lo, Network 1 exhibits this behavior even though there’s no explicit node that says whether the object is a blegg or not. The judgment is <em>implicit in the whole network!!</em> Bleggness is an <em>attractor!!</em> which arises as the result of <em>emergent behavior!!</em> from the <em>distributed!!</em> learning rule.
+</p><p class="zh-translation" lang="zh-CN">看哪，网络 1 表现出这种行为，尽管并没有一个明确的节点来说明该物体是不是 blegg。判断*隐含在整个网络之中！！*blegg 性是一个*吸引子！！*它由*分布式！！*学习规则产生的*涌现行为！！*而来。</p>
+<p>Now in real life, this kind of network design—however <a class="urllink" href="http://thedailywtf.com/articles/No%2c_We_Need_a_Neural_Network" rel="nofollow">faddish</a> it may sound—runs into <em>all sorts</em> of problems. Recurrent networks don’t always settle right away: They can oscillate, or exhibit chaotic behavior, or just take a very long time to settle down. This is a Bad Thing when you see something big and yellow and striped, and you have to wait five minutes for your distributed neural network to settle into the “tiger” attractor. Asynchronous and parallel it may be, but it’s not real-time.
+</p><p class="zh-translation" lang="zh-CN">而在现实生活中，这种网络设计——不管听起来多么<a href="http://thedailywtf.com/articles/No%2c_We_Need_a_Neural_Network" rel="noopener" target="_blank">赶时髦</a>——会撞上*各种各样*的问题。循环网络并不总能立刻稳定：它们可能振荡，可能表现出混沌行为，或者只是要花很长时间才能稳定下来。当你看到某个又大又黄、带条纹的东西，却要等上五分钟，让你的分布式神经网络稳定到「老虎」吸引子，这就很糟糕了。它或许是异步的、并行的，但它不是实时的。</p>
+<p>And there are other problems, like <a class="wikilink" href="Fake-Causality.html">double-counting the evidence</a> when messages bounce back and forth: If you suspect that an object glows in the dark, your suspicion will activate belief that the object contains vanadium, which in turn will activate belief that the object glows in the dark.
+</p><p class="zh-translation" lang="zh-CN">还有别的问题，比如消息来回弹跳时的<a href="Fake-Causality.html">重复计算证据</a>：如果你怀疑某物体在黑暗中发光，这份怀疑会激活「该物体含钒」的信念，而这又反过来激活「该物体在黑暗中发光」的信念。</p>
+<p>Plus if you try to scale up the Network 1 design, it requires <em>O</em>(<em>N</em> <sup>2</sup>) connections, where <em>N</em> is the total number of observables.
+</p><p class="zh-translation" lang="zh-CN">此外，如果你想扩大网络 1 的设计，它需要 <em>O</em>(<em>N</em> 2) 条连接，其中 <em>N</em> 是可观察量的总数。</p>
+<p>So what might be a more realistic neural network design?
+</p><p class="zh-translation" lang="zh-CN">那么，什么样的神经网络设计可能更现实？</p>
+<p>In Network 2, a wave of activation converges on the central node from any clamped (observed) nodes, and then surges back out again to any unclamped (unobserved) nodes. Which means we can compute the answer in one step, rather than waiting for the network to settle—an important requirement in biology when the neurons only run at 20Hz. And the network architecture scales as <em>O</em>(<em>N</em> ), rather than <em>O</em>(<em>N</em> <sup>2</sup>).
+</p><p class="zh-translation" lang="zh-CN">在网络 2 中，一波激活从所有被钳制（已观察）的节点汇聚到中心节点，然后再涌向所有未钳制（未观察）的节点。这意味着我们可以一步算出答案，而不必等网络稳定——这在生物学上是一项重要要求，因为神经元只以 20Hz 运行。而且这种网络架构的规模是 <em>O</em>(<em>N</em> )，而不是 <em>O</em>(<em>N</em> 2)。</p>
+<div class="img imgcaption"><span class="diagram invert"> <img alt="diagram: neural network, with one central node (Category), and five peripheral nodes (Color, Luminance, Interior, Texture, Shape) attached to it" src="original/wiki/uploads/NeuralCategories_diagram_3.svg" title="diagram: neural network, with one central node (Category), and five peripheral nodes (Color, Luminance, Interior, Texture, Shape) attached to it"/><br/><span class="caption">Network 2</span></span></div>
+<p>Admittedly, there are some things you can notice more easily with the first network architecture than the second. Network 1 has a direct connection between every two nodes. So if red objects <em>never</em> glow in the dark, but red furred objects usually have the other blegg characteristics like egg-shape and vanadium, Network 1 can easily represent this: it just takes a very strong direct negative connection from color to luminance, but more powerful positive connections from texture to all other nodes except luminance.
+</p><p class="zh-translation" lang="zh-CN">诚然，有些东西用第一种网络架构比用第二种更容易注意到。网络 1 在每两个节点之间都有直接连接。所以，如果红色物体*从不*在黑暗中发光，但红色且有毛的物体通常具有其他 blegg 特征，比如蛋形和含钒，网络 1 很容易表示这一点：只需从颜色到亮度拉一条非常强的直接负连接，同时从质地到除亮度以外的所有其他节点拉更强的正连接。</p>
+<p>Nor is this a “special exception” to the general rule that bleggs glow—remember, in Network 1, there is no unit that represents blegg-ness; blegg-ness emerges as an attractor in the distributed network.
+</p><p class="zh-translation" lang="zh-CN">这也不是对「blegg 会发光」这条普遍规则的「特殊例外」——记住，在网络 1 中并没有哪个单元代表 blegg 性；blegg 性是作为分布式网络中的吸引子涌现出来的。</p>
+<p>So yes, those <em>O</em>(<em>N</em> <sup>2</sup>) connections were buying us something. But not very much. Network 1 is not <em>more</em> useful on most real-world problems, where you rarely find an animal stuck halfway between being a cat and a dog.
+</p><p class="zh-translation" lang="zh-CN">所以没错，那些 <em>O</em>(<em>N</em> 2) 条连接确实为我们换来了一些东西。但并不多。在大多数现实问题中，网络 1 并不*更*有用——现实中你很少遇到一只动物卡在猫与狗之间。</p>
+<p>(There are also facts that you can’t easily represent in Network 1 <em>or</em> Network 2. Let’s say sea-blue color and spheroid shape, when found together, always indicate the presence of palladium; but when found individually, without the other, they are each very strong evidence for vanadium. This is hard to represent, in either architecture, without extra nodes. Both Network 1 and Network 2 embody implicit assumptions about what kind of environmental structure is likely to exist; the ability to read this off is what separates the adults from the babes, in machine learning.)
+</p><p class="zh-translation" lang="zh-CN">（还有些事实，在网络 1 *或*网络 2 中都不容易表示。比方说，海蓝色与球状，当同时出现时，总是指示钯的存在；但当单独出现、没有对方时，二者各自都是钒的极强证据。在没有额外节点的情况下，两种架构都很难表示这一点。网络 1 与网络 2 都体现了关于「可能存在的环境结构是什么样的」的隐含假设；能否看出这一点，正是机器学习里成人与婴儿之间的分界线。）</p>
+<p>Make no mistake: Neither Network 1 nor Network 2 is biologically realistic. <em>But</em> it still seems like a fair guess that however the brain really works, it is in some sense closer to Network 2 than Network 1. Fast, cheap, scalable, works well to distinguish dogs and cats: natural selection goes for that sort of thing like water running down a fitness landscape.
+</p><p class="zh-translation" lang="zh-CN">别搞错：网络 1 与网络 2 都不是生物学上真实的。*但*仍然可以合理地猜测：无论大脑实际上如何运作，它在某种意义上都更接近网络 2 而不是网络 1。快速、廉价、可扩展、能很好地区分猫和狗：自然选择偏爱这类东西，就像水顺着适应度景观往下流。</p>
+<p>It seems like an ordinary enough task to classify objects as either bleggs or rubes, tossing them into the appropriate bin. But would you notice if sea-blue objects never glowed in the dark?
+</p><p class="zh-translation" lang="zh-CN">把物体分类为 blegg 或 rube、丢进相应的箱子，似乎是再普通不过的任务。但如果海蓝色物体从不在黑暗中发光，你会注意到吗？</p>
+<p>Maybe, if someone presented you with twenty objects that were alike only in being sea-blue, and then switched off the light, and none of the objects glowed. If you got hit over the head with it, in other words. Perhaps by presenting you with all these sea-blue objects in a group, your brain forms a new subcategory, and can detect the “doesn’t glow” characteristic within that subcategory. But you probably wouldn’t notice if the sea-blue objects were scattered among a hundred other bleggs and rubes. It wouldn’t be <em>easy</em> or <em>intuitive</em> to notice, the way that distinguishing cats and dogs is easy and intuitive.
+</p><p class="zh-translation" lang="zh-CN">也许会，如果某人给你二十个除了海蓝色之外各不相同的物体，然后关掉灯，结果没有一个发光。换句话说，如果这件事是直接敲在你脑袋上告诉你的。也许，把所有这些海蓝色物体作为一组呈现给你，你的大脑会形成一个新的子类别，并能在这个子类别内察觉到「不发光」这一特征。但如果海蓝色物体散落在一百个其他 blegg 和 rube 之中，你大概就不会注意到。注意到它不会是*容易*或*直觉*的，不像区分猫和狗那样容易而直觉。</p>
+<p>Or: “Socrates is human, all humans are mortal, therefore Socrates is mortal.” How did Aristotle know that Socrates was human? Well, Socrates had no feathers, and broad nails, and walked upright, and spoke Greek, and, well, was generally shaped like a human and acted like one. So the brain decides, once and for all, that Socrates is human; and from there, infers that Socrates is mortal like all other humans thus yet observed. It doesn’t seem easy or intuitive to ask how much wearing clothes, as opposed to using language, is associated with mortality. Just, “things that wear clothes and use language are human” and “humans are mortal.”
+</p><p class="zh-translation" lang="zh-CN">或者：「苏格拉底是人，所有人都会死，所以苏格拉底会死。」亚里士多德怎么知道苏格拉底是人？嗯，苏格拉底没有羽毛，指甲宽大，直立行走，说希腊语，而且总的来说长得像人、行为也像人。于是大脑一劳永逸地判定：苏格拉底是人；再从这一点推断，苏格拉底会像迄今观察到的所有其他人一样死去。要问「穿衣服」相对于「使用语言」与「会死」这一属性的关联有多大，似乎既不轻松也不直觉。只有：「穿衣服、使用语言的东西是人」以及「人都会死」。</p>
+<p>Are there biases associated with trying to classify things into categories once and for all? Of course there are. See e.g. <a class="wikilink" href="Cultish-Countercultishness.html">Cultish Countercultishness</a>.
+</p><p class="zh-translation" lang="zh-CN">试图一劳永逸地把事物归入类别，会带来偏差吗？当然会。参见<a href="Cultish-Countercultishness.html">邪教式的反邪教</a>。</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/nn/neural_categories/" rel="nofollow"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Disguised-Queries.html">Disguised Queries</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-III-The-Machine-In-The-Ghost.html">Book</a>
+</p>
+<p><a class="wikilink" href="A-Humans-Guide-To-Words-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="How-An-Algorithm-Feels-From-Inside.html">How An Algorithm Feels From Inside</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

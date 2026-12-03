@@ -1,0 +1,149 @@
+{
+ "slug": "The-Craft-And-The-Community-Sequence",
+ "title": "The Craft and the Community - Sequence",
+ "kind": "sequence",
+ "book": "Book-VI-Becoming-Stronger",
+ "sequence": "The-Craft-And-The-Community-Sequence",
+ "prev": "https://www.readthesequences.com/Final-Words",
+ "next": "https://www.readthesequences.com/Raising-The-Sanity-Waterline",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/BeginningsAnIntroduction",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/RaisingTheSanityWaterline",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/ASenseThatMoreIsPossible",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/EpistemicViciousness",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/SchoolsProliferatingWithoutEvidence",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/ThreeLevelsOfRationalityVerification",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/WhyOurKindCantCooperate",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/TolerateTolerance",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/YourPriceForJoining",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/CanHumanismMatchReligionsOutput",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/ChurchVsTaskforce",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/RationalityCommonInterestOfManyCauses",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/HelplessIndividuals",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/MoneyTheUnitOfCaring",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/PurchaseFuzziesAndUtilonsSeparately",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/BystanderApathy",
+   ""
+  ],
+  "21": [
+   "https://www.readthesequences.com/CollectiveApathyAndTheInternet",
+   ""
+  ],
+  "22": [
+   "https://www.readthesequences.com/IncrementalProgressAndTheValley",
+   ""
+  ],
+  "23": [
+   "https://www.readthesequences.com/BayesiansVsBarbarians",
+   ""
+  ],
+  "24": [
+   "https://www.readthesequences.com/BewareOfOtherOptimizing",
+   ""
+  ],
+  "25": [
+   "https://www.readthesequences.com/PracticalAdviceBackedByDeepTheories",
+   ""
+  ],
+  "26": [
+   "https://www.readthesequences.com/TheSinOfUnderconfidence",
+   ""
+  ],
+  "27": [
+   "https://www.readthesequences.com/GoForthAndCreateTheArt",
+   ""
+  ],
+  "28": [
+   "https://www.readthesequences.com/FinalWords",
+   ""
+  ],
+  "29": [
+   "https://www.readthesequences.com/Book-VI-BecomingStronger",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "The Craft and the Community"
+  },
+  {
+   "t": "quote",
+   "x": "> … “The Craft and the Community” discusses rationality groups and group rationality, raising the questions: \n> \n> *   Can rationality be learned and taught? \n> *   If so, how much improvement is possible? \n> *   How can we be confident we’re seeing a real effect in a rationality intervention, and picking out the right cause? \n> *   What community norms would make this process of bettering ourselves easier? \n> *   Can we effectively collaborate on large-scale problems without sacrificing our freedom of thought and conduct? \n> \n> Above all: What’s missing? What should be in the next generation of rationality primers—the ones that replace this text, improve on its style, test its prescriptions, supplement its content, and branch out in altogether new directions? \n> \n> —Rob Bensinger,  \n> [Beginnings: An Introduction][5]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Raising the Sanity Waterline][6] \n2.  [A Sense That More Is Possible][7] \n3.  [Epistemic Viciousness][8] \n4.  [Schools Proliferating Without Evidence][9] \n5.  [Three Levels of Rationality Verification][10] \n6.  [Why Our Kind Can’t Cooperate][11] \n7.  [Tolerate Tolerance][12] \n8.  [Your Price for Joining][13] \n9.  [Can Humanism Match Religion’s Output?][14] \n10. [Church vs. Taskforce][15] \n11. [Rationality: Common Interest of Many Causes][16] \n12. [Helpless Individuals][17] \n13. [Money: The Unit of Caring][18] \n14. [Purchase Fuzzies and Utilons Separately][19] \n15. [Bystander Apathy][20] \n16. [Collective Apathy and the Internet][21] \n17. [Incremental Progress and the Valley][22] \n18. [Bayesians vs. Barbarians][23] \n19. [Beware of Other-Optimizing][24] \n20. [Practical Advice Backed by Deep Theories][25] \n21. [The Sin of Underconfidence][26] \n22. [Go Forth and Create the Art!][27]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[Final Words][28]"
+  }
+ ]
+}

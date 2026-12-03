@@ -1,0 +1,33 @@
+{
+ "slug": "TheAffectHeuristic",
+ "title": "TheAffectHeuristic",
+ "kind": "article",
+ "book": null,
+ "sequence": null,
+ "prev": null,
+ "next": null,
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "(:redirect Main.The-Affect-Heuristic quiet=1 :)"
+  }
+ ]
+}

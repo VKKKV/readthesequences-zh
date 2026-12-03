@@ -1,0 +1,253 @@
+{
+ "slug": "Raising-The-Sanity-Waterline",
+ "title": "Raising the Sanity Waterline",
+ "kind": "article",
+ "book": "Book-VI-Becoming-Stronger",
+ "sequence": "The-Craft-And-The-Community-Sequence",
+ "prev": "https://www.readthesequences.com/The-Craft-And-The-Community-Sequence",
+ "next": "https://www.readthesequences.com/A-Sense-That-More-Is-Possible",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com/Raising-The-Sanity-Waterline?action=source",
+   "View PmWiki source for “Raising the Sanity Waterline”"
+  ],
+  "2": [
+   "https://www.readthesequences.com/Raising-The-Sanity-Waterline?action=markdown",
+   "View “Raising the Sanity Waterline” in Markdown format"
+  ],
+  "3": [
+   "https://www.readthesequences.com/Talk/Raising-The-Sanity-Waterline",
+   "View the Talk page for “Raising the Sanity Waterline”"
+  ],
+  "4": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/AffectiveDeathSpirals",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/GuardiansOfAynRand",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/CachedThoughts",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/HowToSeemAndBeDeep",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/AschsConformityExperiment",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/WhatIsEvidence",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/OccamsRazor",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/TheBottomLine",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/TheSecondLawOfThermodynamicsAndEnginesOfCognition",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/MysteriousAnswersToMysteriousQuestions",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/MakingBeliefsPayRentInAnticipatedExperiences",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/SemanticStopsigns",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/FakeCausality",
+   ""
+  ],
+  "21": [
+   "https://www.readthesequences.com/ExcludingTheSupernatural",
+   ""
+  ],
+  "22": [
+   "https://www.readthesequences.com/MindProjectionFallacy",
+   ""
+  ],
+  "23": [
+   "https://www.readthesequences.com/ProbabilityIsInTheMind",
+   ""
+  ],
+  "24": [
+   "https://www.readthesequences.com/Reductionism",
+   ""
+  ],
+  "25": [
+   "https://www.readthesequences.com/TheFutilityOfEmergence",
+   ""
+  ],
+  "26": [
+   "https://www.readthesequences.com/BrainBreakthroughItsMadeOfNeurons",
+   ""
+  ],
+  "27": [
+   "https://www.readthesequences.com/AngryAtoms",
+   ""
+  ],
+  "28": [
+   "https://www.readthesequences.com/CrisisOfFaith",
+   ""
+  ],
+  "29": [
+   "https://www.readthesequences.com/DarkSideEpistemology",
+   ""
+  ],
+  "30": [
+   "https://www.greaterwrong.com/lw/xy/the_fun_theory_sequence/",
+   ""
+  ],
+  "31": [
+   "https://www.greaterwrong.com/lw/xc/the_uses_of_fun_theory/",
+   ""
+  ],
+  "32": [
+   "https://www.readthesequences.com/JoyInTheMerelyReal",
+   ""
+  ],
+  "33": [
+   "https://www.greaterwrong.com/lw/sx/inseparably_right_or_joy_in_the_merely_good/",
+   ""
+  ],
+  "34": [
+   "https://www.readthesequences.com/OutsideTheLaboratory",
+   ""
+  ],
+  "35": [
+   "https://www.readthesequences.com/ValueIsFragile",
+   ""
+  ],
+  "36": [
+   "https://www.overcomingbias.com/p/what_evidence_ihtml/comment/16065296",
+   ""
+  ],
+  "37": [
+   "https://www.readthesequences.com/ChangingTheDefinitionOfScience",
+   ""
+  ],
+  "38": [
+   "https://www.greaterwrong.com/lw/1e/raising_the_sanity_waterline#comments",
+   "View Less Wrong discussion thread for “Raising the Sanity Waterline”"
+  ],
+  "39": [
+   "https://www.readthesequences.com/TheCraftAndTheCommunitySequence",
+   ""
+  ],
+  "40": [
+   "https://www.readthesequences.com/Book-VI-BecomingStronger",
+   ""
+  ],
+  "41": [
+   "https://www.readthesequences.com/ASenseThatMoreIsPossible",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "To paraphrase the Black Belt Bayesian: Behind every exciting, dramatic failure, there is a more important story about a larger and less dramatic failure that made the first failure possible."
+  },
+  {
+   "t": "p",
+   "x": "If every trace of religion were magically eliminated from the world tomorrow, then—however much improved the lives of many people would be—we would not even have come close to solving the larger failures of sanity that made religion possible in the first place."
+  },
+  {
+   "t": "p",
+   "x": "We have good cause to spend some of our efforts on trying to eliminate religion directly, because it *is* a direct problem. But religion also serves the function of an asphyxiated canary in a coal mine—religion is a sign, a symptom, of larger problems that don’t go away just because someone loses their religion."
+  },
+  {
+   "t": "p",
+   "x": "Consider this thought experiment—what could you teach people that is not *directly* about religion, that is true and useful as a *general* method of rationality, which would cause them to lose their religions? In fact—imagine that we’re going to go and survey all your students five years later, and see how many of them have lost their religions compared to a control group; if you make the slightest move at fighting religion *directly*, you will invalidate the experiment. You may not make a single mention of religion or any religious belief in your classroom; you may not even hint at it in any obvious way. All your examples must center about real-world cases that have nothing to do with religion."
+  },
+  {
+   "t": "p",
+   "x": "If you can’t fight religion *directly*, what do you teach that raises the *general waterline of sanity* to the point that religion goes underwater?"
+  },
+  {
+   "t": "p",
+   "x": "Here are some such topics I’ve already covered—*not* avoiding all mention of religion, but it could be done:"
+  },
+  {
+   "t": "list",
+   "x": "*   [Affective Death Spirals][8]—plenty of [non-supernaturalist][9] examples. \n*   How to avoid [cached thoughts][10] and [fake wisdom][11]; the pressure of [conformity][12]. \n*   [Evidence][13] and [Occam’s Razor][14]—the rules of probability. \n*   [The Bottom Line][15] / [Engines of Cognition][16]—the causal reasons why Reason works. \n*   [Mysterious Answers to Mysterious Questions][17]—and the whole associated sequence, like [making beliefs pay rent][18] and [curiosity stoppers][19]—have excellent historical examples in vitalism and [phlogiston][20]. \n*   [Non-existence of ontologically fundamental mental things][21]—apply the [Mind Projection Fallacy][22] to [probability][23], move on to [reductionism][24] versus [holism][25], then [brains][26] and [cognitive science][27]. \n*   The many sub-arts of [Crisis of Faith][28]—though you’d better find something else to call this ultimate high master-level technique of *actually updating on evidence*. \n*   [Dark Side Epistemology][29]—teaching this with no mention of religion would be hard, but perhaps you could videotape the interrogation of some snake-oil sales agent as your real-world example. \n*   [Fun Theory][30]—teach as a literary theory of utopian fiction, without the direct application to [theodicy][31]. \n*   [Joy in the Merely Real][32], [naturalistic metaethics][33], et cetera, et cetera, et cetera, and so on."
+  },
+  {
+   "t": "p",
+   "x": "But to look at it another way—"
+  },
+  {
+   "t": "p",
+   "x": "Suppose we have [a scientist who’s still religious][34], either full-blown scriptural-religion, or in the sense of tossing around vague casual endorsements of “spirituality.”"
+  },
+  {
+   "t": "p",
+   "x": "We now know this person is not applying any *technical, explicit* understanding of…"
+  },
+  {
+   "t": "list",
+   "x": "*   ... what constitutes evidence and why; \n*   ... Occam’s Razor; \n*   ... how the above two rules derive from the lawful and causal operation of minds as mapping engines, and do not switch off when you talk about tooth fairies; \n*   … how to tell the difference between a real answer and a curiosity-stopper; \n*   ... how to rethink matters for themselves instead of just repeating things they heard; \n*   ... certain general trends of science over the last three thousand years; \n*   ... the difficult arts of actually updating on new evidence and relinquishing old beliefs; \n*   ... epistemology 101; \n*   ... self-honesty 201; \n*   ... et cetera, et cetera, et cetera, and so on."
+  },
+  {
+   "t": "p",
+   "x": "When you consider it—these are all rather *basic* matters of study, as such things go. A quick introduction to *all* of them (well, except [naturalistic metaethics][35]) would be… a four-credit undergraduate course with no prerequisites?"
+  },
+  {
+   "t": "p",
+   "x": "But there are Nobel laureates who haven’t taken that course! [Richard Smalley][36] if you’re looking for a cheap shot, or [Robert Aumann][37] if you’re looking for a scary shot."
+  },
+  {
+   "t": "p",
+   "x": "And they can’t be isolated exceptions. If all of their professional compatriots had taken that course, then Smalley or Aumann would either have been corrected (as their colleagues kindly took them aside and explained the bare fundamentals) or else regarded with too much pity and concern to win a Nobel Prize. Could you—*realistically* speaking, regardless of fairness—win a Nobel while advocating the existence of Santa Claus?"
+  },
+  {
+   "t": "p",
+   "x": "That’s what the dead canary, religion, is telling us: that the general sanity waterline is currently *really ridiculously low*. Even in the highest halls of science."
+  },
+  {
+   "t": "p",
+   "x": "If we throw out that dead and rotting canary, then our mine may stink a bit less, but the sanity waterline may not rise much higher."
+  },
+  {
+   "t": "p",
+   "x": "This is not to criticize the neo-atheist movement. The harm done by religion is clear and present danger, or rather, current and ongoing disaster. Fighting religion’s directly harmful effects takes precedence over its use as a canary or experimental indicator. But even if Dawkins, and Dennett, and Harris, and Hitchens, should somehow win utterly and absolutely to the last corner of the human sphere, the real work of rationalists will be only just beginning."
+  },
+  {
+   "t": "p",
+   "x": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][38]"
+  },
+  {
+   "t": "p",
+   "x": "[The Craft and the Community (sequence)][39]"
+  }
+ ]
+}

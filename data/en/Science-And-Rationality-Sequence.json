@@ -1,0 +1,121 @@
+{
+ "slug": "Science-And-Rationality-Sequence",
+ "title": "Science and Rationality - Sequence",
+ "kind": "sequence",
+ "book": "Book-IV-Mere-Reality",
+ "sequence": "Science-And-Rationality-Sequence",
+ "prev": "https://www.readthesequences.com/Many-Worlds-One-Best-Guess",
+ "next": "https://www.readthesequences.com/The-Failures-Of-Eld-Science",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/ATechnicalExplanationOfTechnicalExplanation",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/TheWorldAnIntroduction",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/TheFailuresOfEldScience",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/TheDilemmaScienceOrBayes",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/ScienceDoesntTrustYourRationality",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/WhenScienceCantHelp",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/ScienceIsntStrictEnough",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/DoScientistsAlreadyKnowThisStuff",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/NoSafeDefenseNotEvenScience",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/ChangingTheDefinitionOfScience",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/FasterThanScience",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/EinsteinsSpeed",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/ThatAlienMessage",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/MyChildhoodRoleModel",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/EinsteinsSuperpowers",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/ClassProject",
+   ""
+  ],
+  "21": [
+   "https://www.readthesequences.com/ManyWorldsOneBestGuess",
+   ""
+  ],
+  "22": [
+   "https://www.readthesequences.com/Book-IV-MereReality",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Science and Rationality"
+  },
+  {
+   "t": "quote",
+   "x": "> … the sequence “Science and Rationality” [this sequence] and the essay [A Technical Explanation of Technical Explanation][5] tie [the ideas in this book] together and relate them to scientific practice. \n> \n> —Rob Bensinger,  \n> [The World: An Introduction][6]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [The Failures of Eld Science][7] \n2.  [The Dilemma: Science or Bayes?][8] \n3.  [Science Doesn’t Trust Your Rationality][9] \n4.  [When Science Can’t Help][10] \n5.  [Science Isn’t Strict *Enough*][11] \n6.  [Do Scientists Already Know This Stuff?][12] \n7.  [No Safe Defense, Not Even Science][13] \n8.  [Changing the Definition of Science][14] \n9.  [Faster Than Science][15] \n10. [Einstein’s Speed][16] \n11. [That Alien Message][17] \n12. [My Childhood Role Model][18] \n13. [Einstein’s Superpowers][19] \n14. [Class Project][20]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[Many Worlds, One Best Guess][21]"
+  }
+ ]
+}

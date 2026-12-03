@@ -1,0 +1,105 @@
+{
+ "slug": "Yudkowskys-Coming-Of-Age-Sequence",
+ "title": "Yudkowsky’s Coming of Age - Sequence",
+ "kind": "sequence",
+ "book": "Book-VI-Becoming-Stronger",
+ "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+ "prev": "https://www.readthesequences.com/Newcombs-Problem-And-Regret-Of-Rationality",
+ "next": "https://www.readthesequences.com/My-Childhood-Death-Spiral",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/BeginningsAnIntroduction",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/MyChildhoodDeathSpiral",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/MyBestAndWorstMistake",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/RaisedInTechnophilia",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/AProdigyOfRefutation",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/TheSheerFollyOfCallowYouth",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/ThatTinyNoteOfDiscord",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/FightingARearguardActionAgainstTheTruth",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/MyNaturalisticAwakening",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/TheLevelAboveMine",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/TheMagnitudeOfHisOwnFolly",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/BeyondTheReachOfGod",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/MyBayesianEnlightenment",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/Book-VI-BecomingStronger",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Yudkowsky’s Coming of Age"
+  },
+  {
+   "t": "quote",
+   "x": "> “Yudkowsky’s Coming of Age” provides a last in-depth illustration of the dynamics of irrational belief, this time spotlighting the author’s own intellectual history. \n> \n> —Rob Bensinger,  \n> [Beginnings: An Introduction][5]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [My Childhood Death Spiral][6] \n2.  [My Best and Worst Mistake][7] \n3.  [Raised in Technophilia][8] \n4.  [A Prodigy of Refutation][9] \n5.  [The Sheer Folly of Callow Youth][10] \n6.  [That Tiny Note of Discord][11] \n7.  [Fighting a Rearguard Action Against the Truth][12] \n8.  [My Naturalistic Awakening][13] \n9.  [The Level Above Mine][14] \n10. [The Magnitude of His Own Folly][15] \n11. [Beyond the Reach of God][16] \n12. [My Bayesian Enlightenment][17]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[Beginnings: An Introduction][5]"
+  }
+ ]
+}

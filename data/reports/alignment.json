@@ -1,0 +1,6084 @@
+{
+  "A-Fable-Of-Science-And-Politics": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 16,
+        "text": "Making Beliefs Pay Rent (in Anticipated Experiences)"
+      }
+    ]
+  },
+  "A-Humans-Guide-To-Words-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "A Human’s Guide to Words"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Lost Purposes"
+      }
+    ]
+  },
+  "A-Priori": {
+    "matched": 17,
+    "english_paragraphs": 19,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 18,
+        "text": "When Anthropomorphism Became Stupid"
+      }
+    ]
+  },
+  "A-Prodigy-Of-Refutation": {
+    "matched": 16,
+    "english_paragraphs": 18,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 18,
+        "text": "Raised in Technophilia"
+      }
+    ]
+  },
+  "A-Rational-Argument": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "Rationalization"
+      }
+    ]
+  },
+  "A-Sense-That-More-Is-Possible": {
+    "matched": 28,
+    "english_paragraphs": 30,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 28,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 29,
+        "text": "Raising the Sanity Waterline"
+      }
+    ]
+  },
+  "A-Technical-Explanation-Of-Technical-Explanation": {
+    "matched": 210,
+    "english_paragraphs": 217,
+    "unmatched": 7,
+    "low_confidence": [
+      {
+        "block": 14,
+        "score": 0.588,
+        "text": "Payoff = P(winner)= amount of play money allocated to winning color."
+      }
+    ],
+    "sample": [
+      {
+        "block": 18,
+        "text": "Expectation(Payoff) = Σcolors^ ^ P(color) × F(color) = P(blue) × F(blue) + P(green) × F(green) + P(r"
+      },
+      {
+        "block": 27,
+        "text": "- I am scored twice, first on my prediction for P(green1), and second on my prediction for P(blue2|g"
+      },
+      {
+        "block": 28,
+        "text": "- I am scored once for my joint prediction P(green1 and blue2)."
+      }
+    ]
+  },
+  "About": {
+    "matched": 9,
+    "english_paragraphs": 13,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 7,
+        "text": "You can download a zipped archive of this site, for offline viewing."
+      },
+      {
+        "block": 9,
+        "text": "![CC-BY-NC-SA 3.0 license logo][https://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png CC-BY-NC-SA 3"
+      },
+      {
+        "block": 11,
+        "text": "![GFDL logo][https://upload.wikimedia.org/wikipedia/commons/4/42/GFDL_Logo.svg GFDL logo]"
+      }
+    ]
+  },
+  "Absence-Of-Evidence-Is-Evidence-Of-Absence": {
+    "matched": 10,
+    "english_paragraphs": 11,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 11,
+        "text": "Your Strength as a Rationalist"
+      }
+    ]
+  },
+  "Absolute-Authority": {
+    "matched": 26,
+    "english_paragraphs": 27,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 28,
+        "text": "The Fallacy of Gray"
+      }
+    ]
+  },
+  "Adaptation-Executers-Not-Fitness-Maximizers": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 16,
+        "score": 0.609,
+        "text": "—John Tooby and Leda Cosmides,“The Psychological Foundations of Culture”1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 17,
+        "text": "Fake Optimization Criteria"
+      }
+    ]
+  },
+  "Affective-Death-Spirals": {
+    "matched": 14,
+    "english_paragraphs": 15,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 14,
+        "text": "Mere Messiahs"
+      }
+    ]
+  },
+  "Against-Doublethink-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Against Doublethink"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Dark Side Epistemology"
+      }
+    ]
+  },
+  "Against-Rationalization-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Against Rationalization"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Human Evil and Muddled Thinking"
+      }
+    ]
+  },
+  "Amazing-Breakthrough-Day-April-First": {
+    "matched": 13,
+    "english_paragraphs": 15,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 16,
+        "text": "The Beauty of Settled Science"
+      }
+    ]
+  },
+  "An-Alien-God": {
+    "matched": 46,
+    "english_paragraphs": 47,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 46,
+        "text": "The Simple Math of Evolution (sequence)"
+      }
+    ]
+  },
+  "An-Especially-Elegant-Evolutionary-Psychology-Experiment": {
+    "matched": 16,
+    "english_paragraphs": 18,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][16]"
+      },
+      {
+        "block": 19,
+        "text": "Evolutionary Psychology"
+      }
+    ]
+  },
+  "An-Intuitive-Explanation-Of-Bayess-Theorem": {
+    "matched": 115,
+    "english_paragraphs": 130,
+    "unmatched": 15,
+    "low_confidence": [
+      {
+        "block": 37,
+        "score": 0.644,
+        "text": "The symbol “¬” is shorthand for “not,” so ¬pearl reads “not pearl.”"
+      },
+      {
+        "block": 68,
+        "score": 0.6,
+        "text": "and so on. Since { A, B, C, D} contains three degrees of freedom, it follows that the entire set of "
+      },
+      {
+        "block": 76,
+        "score": 0.662,
+        "text": "The odds for women with breast cancer who score positive on all three tests, versus women without br"
+      }
+    ],
+    "sample": [
+      {
+        "block": 19,
+        "text": "- Group 1: 100 women with breast cancer."
+      },
+      {
+        "block": 20,
+        "text": "- Group 2: 9,900 women without breast cancer."
+      },
+      {
+        "block": 22,
+        "text": "- Group A: 80 women with breast cancer and a positive mammo­graphy."
+      }
+    ]
+  },
+  "Anchoring-And-Adjustment": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Seeing With Fresh Eyes (sequence)"
+      }
+    ]
+  },
+  "Angry-Atoms": {
+    "matched": 33,
+    "english_paragraphs": 35,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 33,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 34,
+        "text": "Hand vs. Fingers"
+      }
+    ]
+  },
+  "Anthropomorphic-Optimism": {
+    "matched": 24,
+    "english_paragraphs": 26,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 23,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 25,
+        "text": "The Hidden Complexity of Wishes"
+      }
+    ]
+  },
+  "Applause-Lights": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "I asked:"
+      }
+    ]
+  },
+  "Are-Your-Enemies-Innately-Evil": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 12,
+        "text": "Correspondence Bias"
+      }
+    ]
+  },
+  "Arguing-By-Definition": {
+    "matched": 22,
+    "english_paragraphs": 24,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 23,
+        "text": "Sneaking in Connotations"
+      }
+    ]
+  },
+  "Argument-Screens-Off-Authority": {
+    "matched": 39,
+    "english_paragraphs": 44,
+    "unmatched": 5,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "![diagram: [Night] → [Sprinkler] → [Slippery]][https://www.readthesequences.com/wiki/uploads/Argumen"
+      },
+      {
+        "block": 16,
+        "text": "![diagram: [Night] → [Sprinkler] ← [Slippery]][https://www.readthesequences.com/wiki/uploads/Argumen"
+      },
+      {
+        "block": 18,
+        "text": "![diagram: [Die 1] → [Sum] ← [Die 2]][https://www.readthesequences.com/wiki/uploads/ArgumentScreensO"
+      }
+    ]
+  },
+  "Artificial-Addition": {
+    "matched": 21,
+    "english_paragraphs": 23,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 24,
+        "text": "Ghosts in the Machine"
+      }
+    ]
+  },
+  "Aschs-Conformity-Experiment": {
+    "matched": 19,
+    "english_paragraphs": 21,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 1,
+        "text": "![diagram: four vertical line segments of different lengths, marked X, A, B, and C][https://www.read"
+      },
+      {
+        "block": 21,
+        "text": "Two Cult Koans"
+      }
+    ]
+  },
+  "Availability": {
+    "matched": 11,
+    "english_paragraphs": 11,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "Avoiding-Your-Beliefs-Real-Weak-Points": {
+    "matched": 17,
+    "english_paragraphs": 18,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "A Rational Argument"
+      }
+    ]
+  },
+  "Bayesian-Judo": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Belief in Belief"
+      }
+    ]
+  },
+  "Bayesians-Vs-Barbarians": {
+    "matched": 34,
+    "english_paragraphs": 37,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Previously:"
+      },
+      {
+        "block": 36,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 37,
+        "text": "Incremental Progress and the Valley"
+      }
+    ]
+  },
+  "Beautiful-Probability": {
+    "matched": 35,
+    "english_paragraphs": 37,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 34,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 37,
+        "text": "Is Reality Ugly?"
+      }
+    ]
+  },
+  "Beginnings-An-Introduction": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "❖"
+      }
+    ]
+  },
+  "Belief-As-Attire": {
+    "matched": 5,
+    "english_paragraphs": 6,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 5,
+        "text": "Professing and Cheering"
+      }
+    ]
+  },
+  "Belief-In-Belief": {
+    "matched": 18,
+    "english_paragraphs": 19,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "A Fable of Science and Politics"
+      }
+    ]
+  },
+  "Belief-In-Intelligence": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 16,
+        "text": "Fragile Purposes (sequence)"
+      }
+    ]
+  },
+  "Belief-In-Self-Deception": {
+    "matched": 35,
+    "english_paragraphs": 36,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 36,
+        "score": 0.591,
+        "text": "—Terry Pratchett, Maskerade2"
+      }
+    ],
+    "sample": [
+      {
+        "block": 37,
+        "text": "No, Really, I’ve Deceived Myself"
+      }
+    ]
+  },
+  "Belief-In-The-Implied-Invisible": {
+    "matched": 33,
+    "english_paragraphs": 36,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 5,
+        "text": "No."
+      },
+      {
+        "block": 34,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 35,
+        "text": "GAZP vs. GLUT"
+      }
+    ]
+  },
+  "Beware-Of-Other-Optimizing": {
+    "matched": 22,
+    "english_paragraphs": 24,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 23,
+        "text": "Bayesians vs. Barbarians"
+      }
+    ]
+  },
+  "Beyond-The-Reach-Of-God": {
+    "matched": 50,
+    "english_paragraphs": 52,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 50,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 51,
+        "text": "The Magnitude of His Own Folly"
+      }
+    ]
+  },
+  "Biases-An-Introduction": {
+    "matched": 81,
+    "english_paragraphs": 85,
+    "unmatched": 4,
+    "low_confidence": [
+      {
+        "block": 48,
+        "score": 0.631,
+        "text": "Clicking the green asterisk () at the bottom of an essay will take you to the original version of it"
+      }
+    ],
+    "sample": [
+      {
+        "block": 57,
+        "text": "#### Acknowledgments"
+      },
+      {
+        "block": 60,
+        "text": "❖"
+      },
+      {
+        "block": 74,
+        "text": "26 ↩"
+      }
+    ]
+  },
+  "Bibliography": {
+    "matched": 0,
+    "english_paragraphs": 260,
+    "unmatched": 260,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Albert, David Z. Quantum Mechanics and Experience. Harvard University Press, 1994."
+      },
+      {
+        "block": 1,
+        "text": "Alexander, Scott. “Why I Am Not Rene Descartes.” Slate Star Codex (blog) (2014). ."
+      },
+      {
+        "block": 2,
+        "text": "Allais, Maurice. “Le Comportement de l’Homme Rationnel devant le Risque: Critique des Postulats et A"
+      }
+    ]
+  },
+  "Bind-Yourself-To-Reality": {
+    "matched": 18,
+    "english_paragraphs": 20,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 19,
+        "text": "Joy in Discovery"
+      }
+    ]
+  },
+  "Book-I-Map-And-Territory": {
+    "matched": 0,
+    "english_paragraphs": 2,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 10,
+        "text": "Interlude: The Simple Truth"
+      },
+      {
+        "block": 11,
+        "text": "❖"
+      }
+    ]
+  },
+  "Book-II-How-To-Actually-Change-Your-Mind": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 2,
+        "text": "Rationality: An Introduction"
+      },
+      {
+        "block": 17,
+        "text": "❖"
+      },
+      {
+        "block": 18,
+        "text": "Interlude: The Simple Truth"
+      }
+    ]
+  },
+  "Book-III-The-Machine-In-The-Ghost": {
+    "matched": 0,
+    "english_paragraphs": 5,
+    "unmatched": 5,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 2,
+        "text": "Minds: An Introduction"
+      },
+      {
+        "block": 3,
+        "text": "Interlude: The Power of Intelligence"
+      },
+      {
+        "block": 10,
+        "text": "Interlude: An Intuitive Explanation of Bayes’s Theorem"
+      }
+    ]
+  },
+  "Book-IV-Mere-Reality": {
+    "matched": 0,
+    "english_paragraphs": 4,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 2,
+        "text": "The World: An Introduction"
+      },
+      {
+        "block": 15,
+        "text": "Interlude: A Technical Explanation of Technical Explanation"
+      },
+      {
+        "block": 16,
+        "text": "❖"
+      }
+    ]
+  },
+  "Book-V-Mere-Goodness": {
+    "matched": 0,
+    "english_paragraphs": 4,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 2,
+        "text": "Ends: An Introduction"
+      },
+      {
+        "block": 9,
+        "text": "Interlude: The Twelve Virtues of Rationality"
+      },
+      {
+        "block": 10,
+        "text": "❖"
+      }
+    ]
+  },
+  "Book-VI-Becoming-Stronger": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 2,
+        "text": "Beginnings: An Introduction"
+      },
+      {
+        "block": 9,
+        "text": "❖"
+      },
+      {
+        "block": 10,
+        "text": "Interlude: The Twelve Virtues of Rationality"
+      }
+    ]
+  },
+  "Brain-Breakthrough-Its-Made-Of-Neurons": {
+    "matched": 10,
+    "english_paragraphs": 12,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 10,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][9]"
+      },
+      {
+        "block": 11,
+        "text": "Heat vs. Motion"
+      }
+    ]
+  },
+  "Burdensome-Details": {
+    "matched": 21,
+    "english_paragraphs": 22,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 19,
+        "score": 0.614,
+        "text": "—Pooh-Bah, in Gilbert and Sullivan’s The Mikado1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 22,
+        "text": "Availability"
+      }
+    ]
+  },
+  "But-Theres-Still-A-Chance-Right": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "New Improved Lottery"
+      }
+    ]
+  },
+  "Bystander-Apathy": {
+    "matched": 12,
+    "english_paragraphs": 15,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 3,
+        "text": "Cialdini:2"
+      },
+      {
+        "block": 13,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 16,
+        "text": "Purchase Fuzzies and Utilons Separately"
+      }
+    ]
+  },
+  "Cached-Thoughts": {
+    "matched": 18,
+    "english_paragraphs": 19,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "Do We Believe Everything We’re Told?"
+      }
+    ]
+  },
+  "Can-Humanism-Match-Religions-Output": {
+    "matched": 27,
+    "english_paragraphs": 29,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 27,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][24]"
+      },
+      {
+        "block": 28,
+        "text": "Your Price for Joining"
+      }
+    ]
+  },
+  "Categorizing-Has-Consequences": {
+    "matched": 12,
+    "english_paragraphs": 14,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 12,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 13,
+        "text": "Fallacies of Compression"
+      }
+    ]
+  },
+  "Challenging-The-Difficult-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Challenging the Difficult"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "My Bayesian Enlightenment"
+      }
+    ]
+  },
+  "Changing-The-Definition-Of-Science": {
+    "matched": 8,
+    "english_paragraphs": 10,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 10,
+        "text": "No Safe Defense, Not Even Science"
+      }
+    ]
+  },
+  "Changing-Your-Metaethics": {
+    "matched": 21,
+    "english_paragraphs": 23,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][35]"
+      },
+      {
+        "block": 22,
+        "text": "What Would You Do Without Morality?"
+      }
+    ]
+  },
+  "Chaotic-Inversion": {
+    "matched": 16,
+    "english_paragraphs": 18,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 16,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 17,
+        "text": "Think Like Reality"
+      }
+    ]
+  },
+  "Church-Vs-Taskforce": {
+    "matched": 22,
+    "english_paragraphs": 24,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 23,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      },
+      {
+        "block": 24,
+        "text": "Can Humanism Match Religion’s Output?"
+      }
+    ]
+  },
+  "Class-Project": {
+    "matched": 44,
+    "english_paragraphs": 48,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 6,
+        "text": "Oh, crap."
+      },
+      {
+        "block": 30,
+        "text": "“Yin.”"
+      },
+      {
+        "block": 46,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      }
+    ]
+  },
+  "Collapse-Postulates": {
+    "matched": 17,
+    "english_paragraphs": 21,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 3,
+        "text": "to"
+      },
+      {
+        "block": 5,
+        "text": "to"
+      },
+      {
+        "block": 25,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      }
+    ]
+  },
+  "Collective-Apathy-And-The-Internet": {
+    "matched": 7,
+    "english_paragraphs": 9,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 10,
+        "text": "Bystander Apathy"
+      }
+    ]
+  },
+  "Conditional-Independence-And-Naive-Bayes": {
+    "matched": 49,
+    "english_paragraphs": 52,
+    "unmatched": 3,
+    "low_confidence": [
+      {
+        "block": 21,
+        "score": 0.575,
+        "text": "H(S|Z) = Σj ﻿P(Zj)Σi −P(Si|Zj)log2(P(Si|Zj))﻿."
+      },
+      {
+        "block": 43,
+        "score": 0.537,
+        "text": "Perhaps, given that a thing is “human,” then the probabilities of it speaking, wearing clothes, and "
+      }
+    ],
+    "sample": [
+      {
+        "block": 25,
+        "text": "and"
+      },
+      {
+        "block": 32,
+        "text": "I(X;Y|Z) > 0 ⇒ P(x,y|z) ≠ P(x|z)P(y|z) P(x,y|z) ≠ P(x|z) P(y|z) (P(x,y,z)/P(z)) ≠ P(x|z) (P(y,z)/P(z"
+      },
+      {
+        "block": 47,
+        "text": "[图: diagram: neural network, with one central node (Category), and five peripheral nodes attached to"
+      }
+    ]
+  },
+  "Configurations-And-Amplitude": {
+    "matched": 66,
+    "english_paragraphs": 82,
+    "unmatched": 16,
+    "low_confidence": [
+      {
+        "block": 1,
+        "score": 0.578,
+        "text": "In Figure 1, we see, at A, a half-silvered mirror, and two photon detectors, Detector 1 and Detector"
+      },
+      {
+        "block": 39,
+        "score": 0.519,
+        "text": "The full mirrors behave (as one would expect) like half of a half-silvered mirror—a full mirror just"
+      }
+    ],
+    "sample": [
+      {
+        "block": 19,
+        "text": "and optionally"
+      },
+      {
+        "block": 34,
+        "text": "[图: diagram: one photon source, two half-silvered mirrors, two full mirrors, and two detectors] Figu"
+      },
+      {
+        "block": 38,
+        "text": "“a photon going from A to B” = i × “a photon heading toward A” = (0 − i) . Similarly,"
+      }
+    ]
+  },
+  "Conservation-Of-Expected-Evidence": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Absence of Evidence Is Evidence of Absence"
+      }
+    ]
+  },
+  "Correspondence-Bias": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 14,
+        "text": "The Scales of Justice, the Notebook of Rationality"
+      }
+    ]
+  },
+  "Could-Anything-Be-Right": {
+    "matched": 33,
+    "english_paragraphs": 35,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 32,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][19]"
+      },
+      {
+        "block": 34,
+        "text": "Changing Your Metaethics"
+      }
+    ]
+  },
+  "Created-Already-In-Motion": {
+    "matched": 21,
+    "english_paragraphs": 23,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 29,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 30,
+        "text": "No Universally Compelling Arguments"
+      }
+    ]
+  },
+  "Crisis-Of-Faith": {
+    "matched": 35,
+    "english_paragraphs": 36,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 39,
+        "text": "Leave a Line of Retreat"
+      }
+    ]
+  },
+  "Cultish-Countercultishness": {
+    "matched": 42,
+    "english_paragraphs": 42,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "Dark-Side-Epistemology": {
+    "matched": 33,
+    "english_paragraphs": 33,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "Death-Spirals-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Death Spirals"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "The Genetic Fallacy"
+      }
+    ]
+  },
+  "Decoherence-Is-Falsifiable-And-Testable": {
+    "matched": 55,
+    "english_paragraphs": 56,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 24,
+        "text": "P(B|Ad) ≠ 1 implies P(B|Ac) P(Ad|B) = P(B|Ad) × P(Ad) P(Ac|B) P(B|Ac) P(Ac) P(Ad|B) ≠ P(Ad) . P(Ac|B"
+      }
+    ]
+  },
+  "Decoherence-Is-Simple": {
+    "matched": 61,
+    "english_paragraphs": 63,
+    "unmatched": 2,
+    "low_confidence": [
+      {
+        "block": 59,
+        "score": 0.506,
+        "text": "The many-worlds interpretation of quantum mechanics postulates that there are vast numbers of other "
+      }
+    ],
+    "sample": [
+      {
+        "block": 66,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 67,
+        "text": "Collapse Postulates"
+      }
+    ]
+  },
+  "Detached-Lever-Fallacy": {
+    "matched": 36,
+    "english_paragraphs": 38,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 33,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][19]"
+      },
+      {
+        "block": 37,
+        "text": "Fake Utility Functions"
+      }
+    ]
+  },
+  "Disguised-Queries": {
+    "matched": 19,
+    "english_paragraphs": 21,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 20,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 21,
+        "text": "The Cluster Structure of Thingspace"
+      }
+    ]
+  },
+  "Disputing-Definitions": {
+    "matched": 14,
+    "english_paragraphs": 16,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 23,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 24,
+        "text": "How An Algorithm Feels From Inside"
+      }
+    ]
+  },
+  "Dissolving-The-Question": {
+    "matched": 36,
+    "english_paragraphs": 38,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 36,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][23]"
+      },
+      {
+        "block": 37,
+        "text": "Reductionism 101 (sequence)"
+      }
+    ]
+  },
+  "Distinct-Configurations": {
+    "matched": 52,
+    "english_paragraphs": 58,
+    "unmatched": 6,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 5,
+        "text": "![diagram: one photon source, two half-silvered mirrors, two full-mirrors, two detectors, and a sens"
+      },
+      {
+        "block": 26,
+        "text": "![diagram: one photon source, two half-silvered mirrors, two full-mirrors, and two detectors][https:"
+      },
+      {
+        "block": 31,
+        "text": "![diagram: one photon source, two half-silvered mirrors, two full-mirrors, one blocking object, and "
+      }
+    ]
+  },
+  "Do-Scientists-Already-Know-This-Stuff": {
+    "matched": 25,
+    "english_paragraphs": 28,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "poke alleges:"
+      },
+      {
+        "block": 28,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][24]"
+      },
+      {
+        "block": 29,
+        "text": "Science Isn’t Strict Enough"
+      }
+    ]
+  },
+  "Do-We-Believe-Everything-Were-Told": {
+    "matched": 14,
+    "english_paragraphs": 15,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 14,
+        "text": "Priming and Contamination"
+      }
+    ]
+  },
+  "Dont-Believe-Youll-Self-Deceive": {
+    "matched": 19,
+    "english_paragraphs": 20,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 4,
+        "text": "Or:"
+      }
+    ]
+  },
+  "Doublethink-Choosing-To-Be-Biased": {
+    "matched": 19,
+    "english_paragraphs": 20,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 19,
+        "score": 0.667,
+        "text": "—George Orwell, 19841"
+      }
+    ],
+    "sample": [
+      {
+        "block": 20,
+        "text": "Singlethink"
+      }
+    ]
+  },
+  "Dreams-Of-AI-Design": {
+    "matched": 22,
+    "english_paragraphs": 22,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "Einsteins-Arrogance": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "How Much Evidence Does It Take?"
+      }
+    ]
+  },
+  "Einsteins-Speed": {
+    "matched": 45,
+    "english_paragraphs": 47,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 45,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][19]"
+      },
+      {
+        "block": 47,
+        "text": "Faster Than Science"
+      }
+    ]
+  },
+  "Einsteins-Superpowers": {
+    "matched": 40,
+    "english_paragraphs": 43,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "Item 30:"
+      },
+      {
+        "block": 43,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 45,
+        "text": "My Childhood Role Model"
+      }
+    ]
+  },
+  "Empty-Labels": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 20,
+        "text": "The Argument from Common Usage"
+      }
+    ]
+  },
+  "Ends-An-Introduction": {
+    "matched": 29,
+    "english_paragraphs": 30,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 26,
+        "text": "❖"
+      }
+    ]
+  },
+  "Ends-Dont-Justify-Means-Among-Humans": {
+    "matched": 19,
+    "english_paragraphs": 21,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 24,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 25,
+        "text": "The “Intuitions” Behind “Utilitarianism”"
+      }
+    ]
+  },
+  "Entangled-Truths-Contagious-Lies": {
+    "matched": 15,
+    "english_paragraphs": 16,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "Is That Your True Rejection?"
+      }
+    ]
+  },
+  "Entropy-And-Short-Codes": {
+    "matched": 29,
+    "english_paragraphs": 30,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 4,
+        "score": 0.544,
+        "text": "So if I asked “Is the first symbol 1?” and heard “yes,” then asked “Is the second symbol 1?” and hea"
+      },
+      {
+        "block": 6,
+        "score": 0.688,
+        "text": "Then the entropy of Y would be 1.75 bits, meaning that we can find out its value by asking 1.75 yes-"
+      }
+    ],
+    "sample": [
+      {
+        "block": 13,
+        "text": "= 1.75."
+      }
+    ]
+  },
+  "Epistemic-Viciousness": {
+    "matched": 8,
+    "english_paragraphs": 10,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 11,
+        "text": "A Sense That More Is Possible"
+      }
+    ]
+  },
+  "Ethical-Injunctions": {
+    "matched": 43,
+    "english_paragraphs": 46,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 33,
+        "text": "And in fact…"
+      },
+      {
+        "block": 47,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][24]"
+      },
+      {
+        "block": 49,
+        "text": "Ends Don’t Justify Means (Among Humans)"
+      }
+    ]
+  },
+  "Evaluability-And-Cheap-Holiday-Shopping": {
+    "matched": 25,
+    "english_paragraphs": 27,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "![diagram: two differently-sized cups of ice cream][https://www.readthesequences.com/wiki/uploads/hs"
+      },
+      {
+        "block": 29,
+        "text": "The Affect Heuristic"
+      }
+    ]
+  },
+  "Evaporative-Cooling-Of-Group-Beliefs": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Uncritical Supercriticality"
+      }
+    ]
+  },
+  "Every-Cause-Wants-To-Be-A-Cult": {
+    "matched": 11,
+    "english_paragraphs": 12,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 11,
+        "text": "The Robbers Cave Experiment"
+      }
+    ]
+  },
+  "Evolutionary-Psychology": {
+    "matched": 23,
+    "english_paragraphs": 25,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 23,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 24,
+        "text": "Adaptation-Executers, Not Fitness-Maximizers"
+      }
+    ]
+  },
+  "Evolutions-Are-Stupid-But-Work-Anyway": {
+    "matched": 25,
+    "english_paragraphs": 27,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "(But Work Anyway)"
+      },
+      {
+        "block": 27,
+        "text": "The Wonder of Evolution"
+      }
+    ]
+  },
+  "Evolving-To-Extinction": {
+    "matched": 22,
+    "english_paragraphs": 23,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "No Evolutions for Corporations or Nanodevices"
+      }
+    ]
+  },
+  "Excluding-The-Supernatural": {
+    "matched": 38,
+    "english_paragraphs": 40,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 38,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][25]"
+      },
+      {
+        "block": 39,
+        "text": "Zombies: The Movie"
+      }
+    ]
+  },
+  "Expecting-Short-Inferential-Distances": {
+    "matched": 15,
+    "english_paragraphs": 16,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "Illusion of Transparency: Why No One Understands You"
+      }
+    ]
+  },
+  "Explain-Worship-Ignore": {
+    "matched": 14,
+    "english_paragraphs": 15,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 14,
+        "text": "Making History Available"
+      }
+    ]
+  },
+  "Explaining-Vs-Explaining-Away": {
+    "matched": 28,
+    "english_paragraphs": 31,
+    "unmatched": 3,
+    "low_confidence": [
+      {
+        "block": 12,
+        "score": 0.517,
+        "text": "Empty the haunted air, and gnomed mine—Unweave a rainbow…"
+      }
+    ],
+    "sample": [
+      {
+        "block": 26,
+        "text": "For example:"
+      },
+      {
+        "block": 36,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 38,
+        "text": "Reductionism"
+      }
+    ]
+  },
+  "Extensions-And-Intensions": {
+    "matched": 20,
+    "english_paragraphs": 22,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 23,
+        "text": "Words as Hidden Inferences"
+      }
+    ]
+  },
+  "Failing-To-Learn-From-History": {
+    "matched": 7,
+    "english_paragraphs": 8,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 7,
+        "text": "My Wild and Reckless Youth"
+      }
+    ]
+  },
+  "Fake-Beliefs-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Fake Beliefs"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "The Lens That Sees Its Own Flaws"
+      }
+    ]
+  },
+  "Fake-Causality": {
+    "matched": 22,
+    "english_paragraphs": 25,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 6,
+        "text": "![diagram: [Rain] → [Sidewalk wet] → [Sidewalk slippery]][https://www.readthesequences.com/wiki/uplo"
+      },
+      {
+        "block": 9,
+        "text": "![diagram: [Phlogiston] → [Fire hot and bright]][https://www.readthesequences.com/wiki/uploads/FakeC"
+      },
+      {
+        "block": 24,
+        "text": "Science as Attire"
+      }
+    ]
+  },
+  "Fake-Explanations": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 12,
+        "score": 0.566,
+        "text": "Search for “heat conduction.” Taken from Joachim Verhagen, http://web.archive.org/web/20060424082937"
+      }
+    ],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Mysterious Answers (sequence)"
+      }
+    ]
+  },
+  "Fake-Justification": {
+    "matched": 11,
+    "english_paragraphs": 12,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 11,
+        "text": "Motivated Stopping and Motivating Continuation"
+      }
+    ]
+  },
+  "Fake-Morality": {
+    "matched": 7,
+    "english_paragraphs": 9,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][8]"
+      },
+      {
+        "block": 9,
+        "text": "Fake Selfishness"
+      }
+    ]
+  },
+  "Fake-Optimization-Criteria": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 12,
+        "text": "The Tragedy of Group Selectionism"
+      }
+    ]
+  },
+  "Fake-Preferences-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Fake Preferences"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Ends: An Introduction"
+      }
+    ]
+  },
+  "Fake-Reductionism": {
+    "matched": 18,
+    "english_paragraphs": 21,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "Cheers."
+      },
+      {
+        "block": 20,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      },
+      {
+        "block": 21,
+        "text": "Explaining vs. Explaining Away"
+      }
+    ]
+  },
+  "Fake-Selfishness": {
+    "matched": 6,
+    "english_paragraphs": 8,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 5,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][9]"
+      },
+      {
+        "block": 7,
+        "text": "Not for the Sake of Happiness (Alone)"
+      }
+    ]
+  },
+  "Fake-Utility-Functions": {
+    "matched": 18,
+    "english_paragraphs": 20,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][30]"
+      },
+      {
+        "block": 19,
+        "text": "Fake Morality"
+      }
+    ]
+  },
+  "Fallacies-Of-Compression": {
+    "matched": 17,
+    "english_paragraphs": 19,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 18,
+        "text": "Replace the Symbol with the Substance"
+      }
+    ]
+  },
+  "Faster-Than-Science": {
+    "matched": 30,
+    "english_paragraphs": 32,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 30,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 32,
+        "text": "Changing the Definition of Science"
+      }
+    ]
+  },
+  "Feel-The-Meaning": {
+    "matched": 25,
+    "english_paragraphs": 29,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "![diagram: neural network, with one central node (Category), and five peripheral nodes (Color, Lumin"
+      },
+      {
+        "block": 22,
+        "text": "Rather than:"
+      },
+      {
+        "block": 28,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][16]"
+      }
+    ]
+  },
+  "Feeling-Moral": {
+    "matched": 17,
+    "english_paragraphs": 19,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 20,
+        "text": "Zut Allais!"
+      }
+    ]
+  },
+  "Feeling-Rational": {
+    "matched": 8,
+    "english_paragraphs": 8,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "Fighting-A-Rearguard-Action-Against-The-Truth": {
+    "matched": 22,
+    "english_paragraphs": 24,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 23,
+        "text": "That Tiny Note of Discord"
+      }
+    ]
+  },
+  "Final-Words": {
+    "matched": 96,
+    "english_paragraphs": 100,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 56,
+        "text": "Now what?"
+      },
+      {
+        "block": 59,
+        "text": "And now…"
+      },
+      {
+        "block": 94,
+        "text": "No."
+      }
+    ]
+  },
+  "Focus-Your-Uncertainty": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Noticing Confusion (sequence)"
+      }
+    ]
+  },
+  "Fragile-Purposes-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Fragile Purposes"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Thou Art Godshatter"
+      }
+    ]
+  },
+  "Gazp-Vs-Glut": {
+    "matched": 54,
+    "english_paragraphs": 56,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 54,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 57,
+        "text": "The Generalized Anti-Zombie Principle"
+      }
+    ]
+  },
+  "Ghosts-In-The-Machine": {
+    "matched": 18,
+    "english_paragraphs": 20,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      },
+      {
+        "block": 20,
+        "text": "Optimization and the Intelligence Explosion"
+      }
+    ]
+  },
+  "Glossary": {
+    "matched": 2,
+    "english_paragraphs": 172,
+    "unmatched": 170,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 2,
+        "text": "↑"
+      },
+      {
+        "block": 3,
+        "text": "A · B · C · D · E · F · G · H · I J · K · L · M · N · O · P · Q · R S · T · U · V · W · X · Y · Z"
+      },
+      {
+        "block": 5,
+        "text": "a priori : A sentence that is reasonable to believe even in the absence of any experiential evidence"
+      }
+    ]
+  },
+  "Go-Forth-And-Create-The-Art": {
+    "matched": 22,
+    "english_paragraphs": 24,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][19]"
+      },
+      {
+        "block": 23,
+        "text": "The Sin of Underconfidence"
+      }
+    ]
+  },
+  "Guardians-Of-Ayn-Rand": {
+    "matched": 37,
+    "english_paragraphs": 38,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 38,
+        "score": 0.576,
+        "text": "—Michael Shermer, “The Unlikeliest Cult in History”1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 39,
+        "text": "Guardians of the Gene Pool"
+      }
+    ]
+  },
+  "Guardians-Of-The-Gene-Pool": {
+    "matched": 5,
+    "english_paragraphs": 6,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 5,
+        "text": "Guardians of the Truth"
+      }
+    ]
+  },
+  "Guardians-Of-The-Truth": {
+    "matched": 24,
+    "english_paragraphs": 25,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "Every Cause Wants to Be a Cult"
+      }
+    ]
+  },
+  "Guessing-The-Teachers-Password": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Fake Explanations"
+      }
+    ]
+  },
+  "Hand-Vs-Fingers": {
+    "matched": 17,
+    "english_paragraphs": 22,
+    "unmatched": 5,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 11,
+        "text": "⊢Inside(Room,Hand)"
+      },
+      {
+        "block": 12,
+        "text": "⊢¬Inside(Room,Fingers) ,"
+      },
+      {
+        "block": 14,
+        "text": "⊢Inside(x,Hand) ⇒ Inside(x,Fingers) ."
+      }
+    ]
+  },
+  "Heat-Vs-Motion": {
+    "matched": 26,
+    "english_paragraphs": 28,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 26,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][21]"
+      },
+      {
+        "block": 28,
+        "text": "Angry Atoms"
+      }
+    ]
+  },
+  "Helpless-Individuals": {
+    "matched": 16,
+    "english_paragraphs": 18,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 16,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 17,
+        "text": "Rationality: Common Interest of Many Causes"
+      }
+    ]
+  },
+  "High-Challenge": {
+    "matched": 31,
+    "english_paragraphs": 34,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "Then what?"
+      },
+      {
+        "block": 32,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 33,
+        "text": "Sympathetic Minds"
+      }
+    ]
+  },
+  "Hindsight-Devalues-Science": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 6,
+        "text": "..."
+      }
+    ]
+  },
+  "Hold-Off-On-Proposing-Solutions": {
+    "matched": 9,
+    "english_paragraphs": 10,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 10,
+        "text": "We Change Our Minds Less Often Than We Think"
+      }
+    ]
+  },
+  "How-An-Algorithm-Feels-From-Inside": {
+    "matched": 28,
+    "english_paragraphs": 34,
+    "unmatched": 6,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "![][https://www.readthesequences.com/wiki/uploads/NeuralCategories_diagram_1.svg]"
+      },
+      {
+        "block": 16,
+        "text": "Network 1"
+      },
+      {
+        "block": 18,
+        "text": "![][https://www.readthesequences.com/wiki/uploads/NeuralCategories_diagram_3.svg]"
+      }
+    ]
+  },
+  "How-Much-Evidence-Does-It-Take": {
+    "matched": 14,
+    "english_paragraphs": 15,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 14,
+        "text": "Scientific Evidence, Legal Evidence, Rational Evidence"
+      }
+    ]
+  },
+  "How-To-Convince-Me-That-Two-Plus-Two-Equals-Three": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 4,
+        "score": 0.575,
+        "text": "I can not conceive of a situation that would make 2 + 2 = 4 false. Perhaps for that reason, my belie"
+      },
+      {
+        "block": 12,
+        "score": 0.512,
+        "text": "I admit, I cannot conceive of a “situation” that would make 2 + 2 = 4 false. (There are redefinition"
+      }
+    ],
+    "sample": [
+      {
+        "block": 14,
+        "text": "Absolute Authority"
+      }
+    ]
+  },
+  "How-To-Seem-And-Be-Deep": {
+    "matched": 20,
+    "english_paragraphs": 21,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 20,
+        "text": "The Virtue of Narrowness"
+      }
+    ]
+  },
+  "Hug-The-Query": {
+    "matched": 11,
+    "english_paragraphs": 12,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 11,
+        "text": "Argument Screens Off Authority"
+      }
+    ]
+  },
+  "Human-Evil-And-Muddled-Thinking": {
+    "matched": 13,
+    "english_paragraphs": 13,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "Humans-In-Funny-Suits": {
+    "matched": 28,
+    "english_paragraphs": 31,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 1,
+        "text": "![Captain Kirk fighting the Gorn on Cestus III][https://www.readthesequences.com/wiki/uploads/biggor"
+      },
+      {
+        "block": 29,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 30,
+        "text": "Belief in Intelligence"
+      }
+    ]
+  },
+  "If-Many-Worlds-Had-Come-First": {
+    "matched": 71,
+    "english_paragraphs": 73,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 72,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 73,
+        "text": "Quantum Non-Realism"
+      }
+    ]
+  },
+  "If-You-Demand-Magic-Magic-Wont-Help": {
+    "matched": 25,
+    "english_paragraphs": 28,
+    "unmatched": 3,
+    "low_confidence": [
+      {
+        "block": 28,
+        "score": 0.667,
+        "text": "—Terry Pratchett, Witches Abroad1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 3,
+        "text": "Anyway:"
+      },
+      {
+        "block": 27,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 29,
+        "text": "Bind Yourself to Reality"
+      }
+    ]
+  },
+  "Illusion-Of-Transparency-Why-No-One-Understands-You": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "Planning Fallacy"
+      }
+    ]
+  },
+  "Incremental-Progress-And-The-Valley": {
+    "matched": 30,
+    "english_paragraphs": 33,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "And:"
+      },
+      {
+        "block": 33,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][25]"
+      },
+      {
+        "block": 34,
+        "text": "Collective Apathy and the Internet"
+      }
+    ]
+  },
+  "Infinite-Certainty": {
+    "matched": 20,
+    "english_paragraphs": 21,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "How to Convince Me That 2 + 2 = 3"
+      }
+    ]
+  },
+  "Initiation-Ceremony": {
+    "matched": 49,
+    "english_paragraphs": 53,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 1,
+        "text": "192… 193…"
+      },
+      {
+        "block": 3,
+        "text": "227… 228…"
+      },
+      {
+        "block": 5,
+        "text": "239… 240…"
+      }
+    ]
+  },
+  "Is-Humanism-A-Religion-Substitute": {
+    "matched": 21,
+    "english_paragraphs": 23,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][16]"
+      },
+      {
+        "block": 22,
+        "text": "Amazing Breakthrough Day: April 1st"
+      }
+    ]
+  },
+  "Is-Reality-Ugly": {
+    "matched": 30,
+    "english_paragraphs": 31,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 6,
+        "text": "Score:"
+      }
+    ]
+  },
+  "Is-That-Your-True-Rejection": {
+    "matched": 20,
+    "english_paragraphs": 21,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "Fake Justification"
+      }
+    ]
+  },
+  "Joint-Configurations": {
+    "matched": 25,
+    "english_paragraphs": 32,
+    "unmatched": 7,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 1,
+        "text": "[图: diagram: two photon sources, a half-silvered mirror, and two detectors] Figure 1 Continuing from"
+      },
+      {
+        "block": 7,
+        "text": "- The “B to D” photon is deflected and the “C to D” photon is deflected. This amplitude flows to the"
+      },
+      {
+        "block": 8,
+        "text": "- The “B to D” photon is deflected and the “C to D” photon goes straight. This amplitude flows to th"
+      }
+    ]
+  },
+  "Joy-In-Discovery": {
+    "matched": 22,
+    "english_paragraphs": 24,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 24,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 25,
+        "text": "Joy in the Merely Real"
+      }
+    ]
+  },
+  "Joy-In-The-Merely-Real-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Joy in the Merely Real"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Savannah Poets"
+      }
+    ]
+  },
+  "Joy-In-The-Merely-Real": {
+    "matched": 12,
+    "english_paragraphs": 14,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      },
+      {
+        "block": 16,
+        "text": "Joy in the Merely Real (sequence)"
+      }
+    ]
+  },
+  "Just-Lose-Hope-Already": {
+    "matched": 8,
+    "english_paragraphs": 9,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "The Crackpot Offer"
+      }
+    ]
+  },
+  "Knowing-About-Biases-Can-Hurt-People": {
+    "matched": 13,
+    "english_paragraphs": 15,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Hurt People"
+      },
+      {
+        "block": 15,
+        "text": "Against Rationalization (sequence)"
+      }
+    ]
+  },
+  "Lawful-Truth-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Lawful Truth"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "The World: An Introduction"
+      }
+    ]
+  },
+  "Lawful-Uncertainty": {
+    "matched": 21,
+    "english_paragraphs": 22,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "Positive Bias: Look into the Dark"
+      }
+    ]
+  },
+  "Leaky-Generalizations": {
+    "matched": 22,
+    "english_paragraphs": 24,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      },
+      {
+        "block": 23,
+        "text": "Terminal Values and Instrumental Values"
+      }
+    ]
+  },
+  "Leave-A-Line-Of-Retreat": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 16,
+        "score": 0.597,
+        "text": "—Sun Tzu, The Art of War1"
+      },
+      {
+        "block": 17,
+        "score": 0.544,
+        "text": "—Lois McMaster Bujold, Komarr2"
+      }
+    ],
+    "sample": [
+      {
+        "block": 18,
+        "text": "No One Can Exempt You From Rationality’s Laws"
+      }
+    ]
+  },
+  "Letting-Go-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Letting Go"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Cultish Countercultishness"
+      }
+    ]
+  },
+  "Living-In-Many-Worlds": {
+    "matched": 40,
+    "english_paragraphs": 42,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 41,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 44,
+        "text": "Privileging the Hypothesis"
+      }
+    ]
+  },
+  "Lonely-Dissent": {
+    "matched": 20,
+    "english_paragraphs": 21,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 20,
+        "text": "On Expressing Your Concerns"
+      }
+    ]
+  },
+  "Lost-Purposes": {
+    "matched": 28,
+    "english_paragraphs": 29,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 28,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][26]"
+      }
+    ]
+  },
+  "Lotteries-A-Waste-Of-Hope": {
+    "matched": 7,
+    "english_paragraphs": 8,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 7,
+        "text": "The Third Alternative"
+      }
+    ]
+  },
+  "Magical-Categories": {
+    "matched": 51,
+    "english_paragraphs": 57,
+    "unmatched": 6,
+    "low_confidence": [
+      {
+        "block": 58,
+        "score": 0.536,
+        "text": "—Bill Hibbard (2001), Super-Intelligent Machines1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 17,
+        "text": "and"
+      },
+      {
+        "block": 25,
+        "text": "Dataset 1:"
+      },
+      {
+        "block": 29,
+        "text": "Dataset 2:"
+      }
+    ]
+  },
+  "Make-An-Extraordinary-Effort": {
+    "matched": 24,
+    "english_paragraphs": 26,
+    "unmatched": 2,
+    "low_confidence": [
+      {
+        "block": 2,
+        "score": 0.512,
+        "text": "In important matters, a “strong” effort usually results in only mediocre results. Whenever we are at"
+      },
+      {
+        "block": 26,
+        "score": 0.68,
+        "text": "—Flashing Steel: Mastering Eishin-Ryu Swordsmanship2"
+      }
+    ],
+    "sample": [
+      {
+        "block": 24,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][19]"
+      },
+      {
+        "block": 27,
+        "text": "On Doing the Impossible"
+      }
+    ]
+  },
+  "Making-Beliefs-Pay-Rent-In-Anticipated-Experiences": {
+    "matched": 13,
+    "english_paragraphs": 15,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "(in Anticipated Experiences)"
+      },
+      {
+        "block": 14,
+        "text": "Fake Beliefs (sequence)"
+      }
+    ]
+  },
+  "Making-History-Available": {
+    "matched": 17,
+    "english_paragraphs": 18,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "Failing to Learn from History"
+      }
+    ]
+  },
+  "Many-Worlds-One-Best-Guess": {
+    "matched": 61,
+    "english_paragraphs": 62,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 62,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][33]"
+      }
+    ]
+  },
+  "Mere-Messiahs": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "Superhero Bias"
+      }
+    ]
+  },
+  "Mind-Projection-Fallacy": {
+    "matched": 9,
+    "english_paragraphs": 12,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 1,
+        "text": "![alien monster kidnapping human girl][https://www.readthesequences.com/wiki/uploads/monsterwithgirl"
+      },
+      {
+        "block": 10,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 11,
+        "text": "Righting a Wrong Question"
+      }
+    ]
+  },
+  "Minds-An-Introduction": {
+    "matched": 33,
+    "english_paragraphs": 35,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 30,
+        "text": "❖"
+      },
+      {
+        "block": 38,
+        "text": "Book III: The Machine in the Ghost"
+      }
+    ]
+  },
+  "Money-The-Unit-Of-Caring": {
+    "matched": 20,
+    "english_paragraphs": 23,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "But, well…"
+      },
+      {
+        "block": 21,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 22,
+        "text": "Helpless Individuals"
+      }
+    ]
+  },
+  "Moores-Paradox": {
+    "matched": 15,
+    "english_paragraphs": 16,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "Belief in Self-Deception"
+      }
+    ]
+  },
+  "Morality-As-Fixed-Computation": {
+    "matched": 26,
+    "english_paragraphs": 28,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 29,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 30,
+        "text": "Could Anything Be Right?"
+      }
+    ]
+  },
+  "Motivated-Stopping-And-Motivated-Continuation": {
+    "matched": 10,
+    "english_paragraphs": 11,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 10,
+        "text": "Avoiding Your Belief’s Real Weak Points"
+      }
+    ]
+  },
+  "Mundane-Magic": {
+    "matched": 6,
+    "english_paragraphs": 9,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 7,
+        "text": "And finally,"
+      },
+      {
+        "block": 10,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      },
+      {
+        "block": 11,
+        "text": "If You Demand Magic, Magic Won’t Help"
+      }
+    ]
+  },
+  "Mutual-Information-And-Density-In-Thingspace": {
+    "matched": 44,
+    "english_paragraphs": 49,
+    "unmatched": 5,
+    "low_confidence": [
+      {
+        "block": 24,
+        "score": 0.516,
+        "text": "This distribution obeys the law"
+      },
+      {
+        "block": 28,
+        "score": 0.619,
+        "text": "Since there’s an “unusually high” probability for P(Z1Y2)—defined as a probability higher than the m"
+      }
+    ],
+    "sample": [
+      {
+        "block": 11,
+        "text": "Z1Y1 : 3/16 Z1Y2 : 3/32 Z1Y3 : 3/64 Z1Y4 : 3/64 Z2Y1 : 5/16 Z2Y2 : 5/32 Z2Y3 : 5/64 Z2Y4 : 5/64 . Th"
+      },
+      {
+        "block": 15,
+        "text": "P(Y1) = total probability of all the different ways Y1 can happen = P(Z1Y1) + P(Z2Y1) = 3/16 + 5/16 "
+      },
+      {
+        "block": 25,
+        "text": "Z1Y1 : 12/64 Z1Y2 : 8/64 Z1Y3 : 1/64 Z1Y4 : 3/64 Z2Y1 : 20/64 Z2Y2 : 8/64 Z2Y3 : 7/64 Z2Y4 : 5/64 . "
+      }
+    ]
+  },
+  "My-Bayesian-Enlightenment": {
+    "matched": 42,
+    "english_paragraphs": 43,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 2,
+        "score": 0.519,
+        "text": "If I meet a mathematician on the street, and she says, “I have two children, and at least one of the"
+      }
+    ],
+    "sample": [
+      {
+        "block": 43,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][25]"
+      }
+    ]
+  },
+  "My-Best-And-Worst-Mistake": {
+    "matched": 23,
+    "english_paragraphs": 25,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 23,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 24,
+        "text": "My Childhood Death Spiral"
+      }
+    ]
+  },
+  "My-Childhood-Death-Spiral": {
+    "matched": 20,
+    "english_paragraphs": 22,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 20,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][9]"
+      },
+      {
+        "block": 21,
+        "text": "Yudkowsky’s Coming of Age (sequence)"
+      }
+    ]
+  },
+  "My-Childhood-Role-Model": {
+    "matched": 38,
+    "english_paragraphs": 43,
+    "unmatched": 5,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 1,
+        "text": "![diagram: horizontal line from Village Idiot to Einstein][https://www.readthesequences.com/wiki/upl"
+      },
+      {
+        "block": 3,
+        "text": "![diagram: horizontal line with Mouse, Chimp, Village Idiot, and Einstein near the left; line contin"
+      },
+      {
+        "block": 7,
+        "text": "![diagram: horizontal line with Mouse, Chimp, Village Idiot, Average Human, College Professor, Trans"
+      }
+    ]
+  },
+  "My-Kind-Of-Reflection": {
+    "matched": 2,
+    "english_paragraphs": 4,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 3,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][16]"
+      },
+      {
+        "block": 4,
+        "text": "Where Recursive Justification Hits Bottom"
+      }
+    ]
+  },
+  "My-Naturalistic-Awakening": {
+    "matched": 28,
+    "english_paragraphs": 30,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 27,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 29,
+        "text": "Fighting a Rearguard Action Against the Truth"
+      }
+    ]
+  },
+  "My-Wild-And-Reckless-Youth": {
+    "matched": 15,
+    "english_paragraphs": 16,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "Lawful Uncertainty"
+      }
+    ]
+  },
+  "Mysterious-Answers-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Mysterious Answers"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Hindsight Devalues Science"
+      }
+    ]
+  },
+  "Mysterious-Answers-To-Mysterious-Questions": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 5,
+        "text": "![diagram: [Élan vital!] → [Hand moves]][https://www.readthesequences.com/wiki/uploads/MysteriousAns"
+      },
+      {
+        "block": 18,
+        "text": "Semantic Stopsigns"
+      }
+    ]
+  },
+  "Neural-Categories": {
+    "matched": 24,
+    "english_paragraphs": 29,
+    "unmatched": 5,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 3,
+        "text": "![diagram: neural network, with five nodes (Color, Luminance, Interior, Texture, Shape), all connect"
+      },
+      {
+        "block": 5,
+        "text": "![diagram: neural network, with five nodes (Lifespan, Feathers, Blood, Legs, Nails), all connected t"
+      },
+      {
+        "block": 17,
+        "text": "![diagram: neural network, with one central node (Category), and five peripheral nodes (Color, Lumin"
+      }
+    ]
+  },
+  "New-Improved-Lottery": {
+    "matched": 8,
+    "english_paragraphs": 9,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "Lotteries: A Waste of Hope"
+      }
+    ]
+  },
+  "Newcombs-Problem-And-Regret-Of-Rationality": {
+    "matched": 52,
+    "english_paragraphs": 54,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 50,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][28]"
+      },
+      {
+        "block": 58,
+        "text": "When (Not) to Use Probabilities"
+      }
+    ]
+  },
+  "No-Evolutions-For-Corporations-Or-Nanodevices": {
+    "matched": 22,
+    "english_paragraphs": 23,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 9,
+        "score": 0.512,
+        "text": "[Getting rid of Darwinian evolution is] like trying to get rid of gravitation. So long as there are "
+      }
+    ],
+    "sample": [
+      {
+        "block": 24,
+        "text": "Evolutions Are Stupid (But Work Anyway)"
+      }
+    ]
+  },
+  "No-One-Can-Exempt-You-From-Rationalitys-Laws": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 12,
+        "text": "The Meditation on Curiosity"
+      }
+    ]
+  },
+  "No-Really-Ive-Deceived-Myself": {
+    "matched": 9,
+    "english_paragraphs": 10,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "Doublethink (Choosing to be Biased)"
+      }
+    ]
+  },
+  "No-Safe-Defense-Not-Even-Science": {
+    "matched": 51,
+    "english_paragraphs": 53,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 51,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 52,
+        "text": "Do Scientists Already Know This Stuff?"
+      }
+    ]
+  },
+  "No-Universally-Compelling-Arguments": {
+    "matched": 28,
+    "english_paragraphs": 30,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 27,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][19]"
+      },
+      {
+        "block": 29,
+        "text": "My Kind of Reflection"
+      }
+    ]
+  },
+  "Not-For-The-Sake-Of-Happiness-Alone": {
+    "matched": 19,
+    "english_paragraphs": 21,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 20,
+        "text": "Fake Preferences (sequence)"
+      }
+    ]
+  },
+  "Noticing-Confusion-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Noticing Confusion"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Applause Lights"
+      }
+    ]
+  },
+  "Occams-Razor": {
+    "matched": 19,
+    "english_paragraphs": 20,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "Einstein’s Arrogance"
+      }
+    ]
+  },
+  "Of-Lies-And-Black-Swan-Blowups": {
+    "matched": 3,
+    "english_paragraphs": 4,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 3,
+        "text": "Entangled Truths, Contagious Lies"
+      }
+    ]
+  },
+  "On-Doing-The-Impossible": {
+    "matched": 50,
+    "english_paragraphs": 52,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 51,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][19]"
+      },
+      {
+        "block": 52,
+        "text": "Use the Try Harder, Luke"
+      }
+    ]
+  },
+  "On-Expressing-Your-Concerns": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 12,
+        "text": "Asch’s Conformity Experiment"
+      }
+    ]
+  },
+  "One-Argument-Against-An-Army": {
+    "matched": 11,
+    "english_paragraphs": 12,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 11,
+        "text": "Update Yourself Incrementally"
+      }
+    ]
+  },
+  "One-Life-Against-The-World": {
+    "matched": 8,
+    "english_paragraphs": 10,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 10,
+        "text": "Scope Insensitivity"
+      }
+    ]
+  },
+  "Optimization-And-The-Intelligence-Explosion": {
+    "matched": 36,
+    "english_paragraphs": 38,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 36,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 37,
+        "text": "Humans in Funny Suits"
+      }
+    ]
+  },
+  "Original-Seeing": {
+    "matched": 2,
+    "english_paragraphs": 3,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 3,
+        "text": "The “Outside the Box” Box"
+      }
+    ]
+  },
+  "Outside-The-Laboratory": {
+    "matched": 17,
+    "english_paragraphs": 19,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][9]"
+      },
+      {
+        "block": 20,
+        "text": "Beautiful Probability"
+      }
+    ]
+  },
+  "Overly-Convenient-Excuses-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Overly Convenient Excuses"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Rationality: An Introduction"
+      }
+    ]
+  },
+  "Perpetual-Motion-Beliefs": {
+    "matched": 26,
+    "english_paragraphs": 28,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 27,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][16]"
+      },
+      {
+        "block": 28,
+        "text": "The Second Law of Thermodynamics, and Engines of Cognition"
+      }
+    ]
+  },
+  "Physicalism-201-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Physicalism 201"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Initiation Ceremony"
+      }
+    ]
+  },
+  "Planning-Fallacy": {
+    "matched": 23,
+    "english_paragraphs": 25,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "Ibid. ↩"
+      },
+      {
+        "block": 26,
+        "text": "Burdensome Details"
+      }
+    ]
+  },
+  "Policy-Debates-Should-Not-Appear-One-Sided": {
+    "matched": 15,
+    "english_paragraphs": 16,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "Politics is the Mind-Killer"
+      }
+    ]
+  },
+  "Politics-And-Rationality-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Politics and Rationality"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Your Rationality Is My Business"
+      }
+    ]
+  },
+  "Politics-Is-The-Mind-Killer": {
+    "matched": 8,
+    "english_paragraphs": 9,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "Politics and Rationality (sequence)"
+      }
+    ]
+  },
+  "Positive-Bias-Look-Into-The-Dark": {
+    "matched": 17,
+    "english_paragraphs": 18,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 16,
+        "text": ""
+      }
+    ]
+  },
+  "Practical-Advice-Backed-By-Deep-Theories": {
+    "matched": 14,
+    "english_paragraphs": 16,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][19]"
+      },
+      {
+        "block": 16,
+        "text": "Beware of Other-Optimizing"
+      }
+    ]
+  },
+  "Predictably-Wrong-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Predictably Wrong"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Book I: Map and Territory | Rationality: From AI to Zombies"
+      }
+    ]
+  },
+  "Pretending-To-Be-Wise": {
+    "matched": 19,
+    "english_paragraphs": 20,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "Bayesian Judo"
+      }
+    ]
+  },
+  "Priming-And-Contamination": {
+    "matched": 16,
+    "english_paragraphs": 18,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 4,
+        "text": "Green"
+      },
+      {
+        "block": 17,
+        "text": "Anchoring and Adjustment"
+      }
+    ]
+  },
+  "Privileging-The-Hypothesis": {
+    "matched": 20,
+    "english_paragraphs": 22,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 20,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 21,
+        "text": "Decoherence is Falsifiable and Testable"
+      }
+    ]
+  },
+  "Probability-Is-In-The-Mind": {
+    "matched": 38,
+    "english_paragraphs": 38,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "Professing-And-Cheering": {
+    "matched": 10,
+    "english_paragraphs": 11,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 10,
+        "text": "Religion’s Claim to be Non-Disprovable"
+      }
+    ]
+  },
+  "Psychic-Powers": {
+    "matched": 16,
+    "english_paragraphs": 18,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 5,
+        "text": "You’re right."
+      },
+      {
+        "block": 19,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      }
+    ]
+  },
+  "Purchase-Fuzzies-And-Utilons-Separately": {
+    "matched": 15,
+    "english_paragraphs": 18,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Previously:"
+      },
+      {
+        "block": 18,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 19,
+        "text": "Money: The Unit of Caring"
+      }
+    ]
+  },
+  "Qualitatively-Confused": {
+    "matched": 22,
+    "english_paragraphs": 24,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      },
+      {
+        "block": 26,
+        "text": "The Quotation is Not the Referent"
+      }
+    ]
+  },
+  "Quantified-Humanism-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Quantified Humanism"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "The Gift We Give to Tomorrow"
+      }
+    ]
+  },
+  "Quantum-Explanations": {
+    "matched": 35,
+    "english_paragraphs": 38,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "Furthermore:"
+      },
+      {
+        "block": 36,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 37,
+        "text": "Quantum Physics and Many Worlds (sequence)"
+      }
+    ]
+  },
+  "Quantum-Non-Realism": {
+    "matched": 52,
+    "english_paragraphs": 57,
+    "unmatched": 5,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "And again:"
+      },
+      {
+        "block": 17,
+        "text": "to"
+      },
+      {
+        "block": 19,
+        "text": "to"
+      }
+    ]
+  },
+  "Quantum-Physics-And-Many-Worlds-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Quantum Physics and Many Worlds"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Psychic Powers"
+      }
+    ]
+  },
+  "Raised-In-Technophilia": {
+    "matched": 28,
+    "english_paragraphs": 31,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 24,
+        "text": "And then…"
+      },
+      {
+        "block": 29,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][19]"
+      },
+      {
+        "block": 30,
+        "text": "My Best and Worst Mistake"
+      }
+    ]
+  },
+  "Raising-The-Sanity-Waterline": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][38]"
+      },
+      {
+        "block": 18,
+        "text": "The Craft and the Community (sequence)"
+      }
+    ]
+  },
+  "Rationality-An-Introduction": {
+    "matched": 52,
+    "english_paragraphs": 53,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 47,
+        "text": "❖"
+      }
+    ]
+  },
+  "Rationality-And-The-English-Language": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "Hug the Query"
+      }
+    ]
+  },
+  "Rationality-Common-Interest-Of-Many-Causes": {
+    "matched": 14,
+    "english_paragraphs": 16,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 14,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 15,
+        "text": "Church vs. Taskforce"
+      }
+    ]
+  },
+  "Rationalization": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "What Evidence Filtered Evidence?"
+      }
+    ]
+  },
+  "Reductionism-101-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Reductionism 101"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Searching for Bayes-Structure"
+      }
+    ]
+  },
+  "Reductionism": {
+    "matched": 33,
+    "english_paragraphs": 35,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 34,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 35,
+        "text": "Chaotic Inversion"
+      }
+    ]
+  },
+  "Reductive-Reference": {
+    "matched": 31,
+    "english_paragraphs": 33,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 32,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 33,
+        "text": "A Priori"
+      }
+    ]
+  },
+  "Religions-Claim-To-Be-Non-Disprovable": {
+    "matched": 15,
+    "english_paragraphs": 16,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "Pretending to be Wise"
+      }
+    ]
+  },
+  "Replace-The-Symbol-With-The-Substance": {
+    "matched": 22,
+    "english_paragraphs": 24,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 24,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 25,
+        "text": "Taboo Your Words"
+      }
+    ]
+  },
+  "Resist-The-Happy-Death-Spiral": {
+    "matched": 25,
+    "english_paragraphs": 27,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 27,
+        "text": "but not by:"
+      },
+      {
+        "block": 29,
+        "text": "Affective Death Spirals"
+      }
+    ]
+  },
+  "Reversed-Stupidity-Is-Not-Intelligence": {
+    "matched": 10,
+    "english_paragraphs": 11,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 10,
+        "score": 0.554,
+        "text": "—H. Beam Piper, Police Operation1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 12,
+        "text": "Are Your Enemies Innately Evil?"
+      }
+    ]
+  },
+  "Righting-A-Wrong-Question": {
+    "matched": 19,
+    "english_paragraphs": 22,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 1,
+        "text": "Compare:"
+      },
+      {
+        "block": 23,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 24,
+        "text": "Wrong Questions"
+      }
+    ]
+  },
+  "Savannah-Poets": {
+    "matched": 34,
+    "english_paragraphs": 35,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 34,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      }
+    ]
+  },
+  "Say-Not-Complexity": {
+    "matched": 19,
+    "english_paragraphs": 20,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "The Futility of Emergence"
+      }
+    ]
+  },
+  "Scarcity": {
+    "matched": 13,
+    "english_paragraphs": 15,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][16]"
+      },
+      {
+        "block": 16,
+        "text": "Is Humanism a Religion Substitute?"
+      }
+    ]
+  },
+  "Schools-Proliferating-Without-Evidence": {
+    "matched": 17,
+    "english_paragraphs": 19,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 19,
+        "text": "Epistemic Viciousness"
+      }
+    ]
+  },
+  "Science-And-Rationality-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Science and Rationality"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Many Worlds, One Best Guess"
+      }
+    ]
+  },
+  "Science-As-Attire": {
+    "matched": 7,
+    "english_paragraphs": 8,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 7,
+        "text": "Guessing the Teacher’s Password"
+      }
+    ]
+  },
+  "Science-As-Curiosity-Stopper": {
+    "matched": 23,
+    "english_paragraphs": 24,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 23,
+        "text": "Explain/Worship/Ignore?"
+      }
+    ]
+  },
+  "Science-Doesnt-Trust-Your-Rationality": {
+    "matched": 23,
+    "english_paragraphs": 25,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 26,
+        "text": "The Dilemma: Science or Bayes?"
+      }
+    ]
+  },
+  "Science-Isnt-Strict-Enough": {
+    "matched": 27,
+    "english_paragraphs": 29,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 29,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      },
+      {
+        "block": 30,
+        "text": "When Science Can’t Help"
+      }
+    ]
+  },
+  "Scientific-Evidence-Legal-Evidence-Rational-Evidence": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 12,
+        "text": "What Is Evidence?"
+      }
+    ]
+  },
+  "Scope-Insensitivity": {
+    "matched": 13,
+    "english_paragraphs": 15,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 6,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][16]"
+      },
+      {
+        "block": 14,
+        "text": "Quantified Humanism (sequence)"
+      }
+    ]
+  },
+  "Searching-For-Bayes-Structure": {
+    "matched": 22,
+    "english_paragraphs": 23,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 25,
+        "score": 0.689,
+        "text": "—Roger Zelazny, Prince of Chaos1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 24,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][22]"
+      }
+    ]
+  },
+  "Seeing-With-Fresh-Eyes-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Seeing with Fresh Eyes"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Don’t Believe You’ll Self-Deceive"
+      }
+    ]
+  },
+  "Semantic-Stopsigns": {
+    "matched": 22,
+    "english_paragraphs": 23,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "Fake Causality"
+      }
+    ]
+  },
+  "Serious-Stories": {
+    "matched": 73,
+    "english_paragraphs": 77,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 55,
+        "text": "But perhaps…"
+      },
+      {
+        "block": 75,
+        "text": "I don’t know."
+      },
+      {
+        "block": 76,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      }
+    ]
+  },
+  "Shut-Up-And-Do-The-Impossible": {
+    "matched": 68,
+    "english_paragraphs": 71,
+    "unmatched": 3,
+    "low_confidence": [
+      {
+        "block": 59,
+        "score": 0.526,
+        "text": "There’s no super-clever special trick to it. I just did it the hard way."
+      }
+    ],
+    "sample": [
+      {
+        "block": 37,
+        "text": "“No.”"
+      },
+      {
+        "block": 71,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][22]"
+      },
+      {
+        "block": 72,
+        "text": "Make an Extraordinary Effort"
+      }
+    ]
+  },
+  "Similarity-Clusters": {
+    "matched": 9,
+    "english_paragraphs": 11,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][8]"
+      },
+      {
+        "block": 10,
+        "text": "Extensions and Intensions"
+      }
+    ]
+  },
+  "Singlethink": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Against Doublethink (sequence)"
+      }
+    ]
+  },
+  "Sneaking-In-Connotations": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [
+      {
+        "block": 13,
+        "score": 0.525,
+        "text": "“But he is a wiggin,” Danny said patiently. “He’s got green eyes and black hair, right? Just you wat"
+      }
+    ],
+    "sample": [
+      {
+        "block": 16,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 17,
+        "text": "Categorizing Has Consequences"
+      }
+    ]
+  },
+  "Something-To-Protect": {
+    "matched": 40,
+    "english_paragraphs": 42,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 42,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 44,
+        "text": "Ethical Injunctions"
+      }
+    ]
+  },
+  "Sorting-Pebbles-Into-Correct-Heaps": {
+    "matched": 16,
+    "english_paragraphs": 18,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 16,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][9]"
+      },
+      {
+        "block": 17,
+        "text": "Created Already in Motion"
+      }
+    ]
+  },
+  "Stranger-Than-History": {
+    "matched": 4,
+    "english_paragraphs": 5,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 6,
+        "text": "Original Seeing"
+      }
+    ]
+  },
+  "Superexponential-Conceptspace-And-Simple-Words": {
+    "matched": 46,
+    "english_paragraphs": 53,
+    "unmatched": 7,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 5,
+        "text": "Sky: {Sunny, Cloudy, Rainy} AirTemp: {Warm, Cold} Humidity: {Normal, High} Wind: {Strong, Weak}. We’"
+      },
+      {
+        "block": 6,
+        "text": "+ Sky: Sunny; AirTemp: Warm; Humidity: High; Wind: Strong. − Sky: Rainy; AirTemp: Cold; Humidity: Hi"
+      },
+      {
+        "block": 14,
+        "text": "- Maintain the set of the most general hypotheses that fit the data—those that positively classify a"
+      }
+    ]
+  },
+  "Superhero-Bias": {
+    "matched": 20,
+    "english_paragraphs": 21,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 20,
+        "score": 0.644,
+        "text": "—Adam Warren, Empowered, Vol. 11"
+      }
+    ],
+    "sample": [
+      {
+        "block": 21,
+        "text": "The Halo Effect"
+      }
+    ]
+  },
+  "Superstimuli-And-The-Collapse-Of-Western-Civilization": {
+    "matched": 16,
+    "english_paragraphs": 18,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 16,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 17,
+        "text": "An Especially Elegant Evolutionary Psychology Experiment"
+      }
+    ]
+  },
+  "Sympathetic-Minds": {
+    "matched": 29,
+    "english_paragraphs": 31,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 29,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 30,
+        "text": "The True Prisoner’s Dilemma"
+      }
+    ]
+  },
+  "Taboo-Your-Words": {
+    "matched": 14,
+    "english_paragraphs": 16,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 19,
+        "text": "Empty Labels"
+      }
+    ]
+  },
+  "Terminal-Values-And-Instrumental-Values": {
+    "matched": 44,
+    "english_paragraphs": 47,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "So you say,"
+      },
+      {
+        "block": 47,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 48,
+        "text": "Artificial Addition"
+      }
+    ]
+  },
+  "That-Alien-Message": {
+    "matched": 62,
+    "english_paragraphs": 66,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 20,
+        "text": "Years pass."
+      },
+      {
+        "block": 32,
+        "text": "My moral?"
+      },
+      {
+        "block": 64,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      }
+    ]
+  },
+  "That-Tiny-Note-Of-Discord": {
+    "matched": 32,
+    "english_paragraphs": 34,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 37,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 38,
+        "text": "The Sheer Folly of Callow Youth"
+      }
+    ]
+  },
+  "The-Affect-Heuristic": {
+    "matched": 19,
+    "english_paragraphs": 20,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "Death Spirals (sequence)"
+      }
+    ]
+  },
+  "The-Allais-Paradox": {
+    "matched": 26,
+    "english_paragraphs": 28,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 27,
+        "text": "One Life Against the World"
+      }
+    ]
+  },
+  "The-Argument-From-Common-Usage": {
+    "matched": 25,
+    "english_paragraphs": 27,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 26,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 27,
+        "text": "Feel the Meaning"
+      }
+    ]
+  },
+  "The-Beauty-Of-Settled-Science": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 16,
+        "text": "Mundane Magic"
+      }
+    ]
+  },
+  "The-Bottom-Line": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 12,
+        "text": "One Argument Against An Army"
+      }
+    ]
+  },
+  "The-Cluster-Structure-Of-Thingspace": {
+    "matched": 20,
+    "english_paragraphs": 22,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 20,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][8]"
+      },
+      {
+        "block": 21,
+        "text": "Typicality and Asymmetrical Similarity"
+      }
+    ]
+  },
+  "The-Crackpot-Offer": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 16,
+        "text": "The Importance of Saying “Oops”"
+      }
+    ]
+  },
+  "The-Craft-And-The-Community-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "The Craft and the Community"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Final Words"
+      }
+    ]
+  },
+  "The-Design-Space-Of-Minds-In-General": {
+    "matched": 20,
+    "english_paragraphs": 22,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 5,
+        "text": "![diagram: the design space of minds in general][https://www.readthesequences.com/wiki/uploads/TheDe"
+      },
+      {
+        "block": 21,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      }
+    ]
+  },
+  "The-Dilemma-Science-Or-Bayes": {
+    "matched": 28,
+    "english_paragraphs": 31,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "No."
+      },
+      {
+        "block": 33,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 34,
+        "text": "The Failures of Eld Science"
+      }
+    ]
+  },
+  "The-Failures-Of-Eld-Science": {
+    "matched": 77,
+    "english_paragraphs": 81,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 45,
+        "text": "“Yes, sensei!”"
+      },
+      {
+        "block": 47,
+        "text": "“Yes, sensei!”"
+      },
+      {
+        "block": 79,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][8]"
+      }
+    ]
+  },
+  "The-Fallacy-Of-Gray": {
+    "matched": 21,
+    "english_paragraphs": 22,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "But There’s Still a Chance, Right?"
+      }
+    ]
+  },
+  "The-Futility-Of-Emergence": {
+    "matched": 12,
+    "english_paragraphs": 13,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 16,
+        "text": "Mysterious Answers to Mysterious Questions"
+      }
+    ]
+  },
+  "The-Generalized-Anti-Zombie-Principle": {
+    "matched": 46,
+    "english_paragraphs": 48,
+    "unmatched": 2,
+    "low_confidence": [
+      {
+        "block": 48,
+        "score": 0.619,
+        "text": "—René Descartes, Discours de la Méthode1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 47,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 49,
+        "text": "Zombie Responses"
+      }
+    ]
+  },
+  "The-Genetic-Fallacy": {
+    "matched": 15,
+    "english_paragraphs": 15,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "The-Gift-We-Give-To-Tomorrow": {
+    "matched": 61,
+    "english_paragraphs": 64,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "“Good.”"
+      },
+      {
+        "block": 28,
+        "text": "Hell no. But—"
+      },
+      {
+        "block": 63,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][22]"
+      }
+    ]
+  },
+  "The-Halo-Effect": {
+    "matched": 16,
+    "english_paragraphs": 18,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "Ibid. ↩"
+      },
+      {
+        "block": 18,
+        "text": "Unbounded Scales, Huge Jury Awards, and Futurism"
+      }
+    ]
+  },
+  "The-Hidden-Complexity-Of-Wishes": {
+    "matched": 33,
+    "english_paragraphs": 35,
+    "unmatched": 2,
+    "low_confidence": [
+      {
+        "block": 18,
+        "score": 0.519,
+        "text": "—The Open-Source Wish Project, Wish For Immortality 1.1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 35,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 36,
+        "text": "Leaky Generalizations"
+      }
+    ]
+  },
+  "The-Importance-Of-Saying-Oops": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Letting Go (sequence)"
+      }
+    ]
+  },
+  "The-Intuitions-Behind-Utilitarianism": {
+    "matched": 49,
+    "english_paragraphs": 51,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 50,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 52,
+        "text": "Feeling Moral"
+      }
+    ]
+  },
+  "The-Lens-That-Sees-Its-Own-Flaws": {
+    "matched": 12,
+    "english_paragraphs": 12,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "The-Level-Above-Mine": {
+    "matched": 24,
+    "english_paragraphs": 27,
+    "unmatched": 3,
+    "low_confidence": [
+      {
+        "block": 7,
+        "score": 0.506,
+        "text": "Wow… it’s like Jaynes is a thousand-year-old vampire."
+      }
+    ],
+    "sample": [
+      {
+        "block": 18,
+        "text": "Or…"
+      },
+      {
+        "block": 26,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 27,
+        "text": "My Naturalistic Awakening"
+      }
+    ]
+  },
+  "The-Logical-Fallacy-Of-Generalization-From-Fictional-Evidence": {
+    "matched": 31,
+    "english_paragraphs": 32,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 35,
+        "text": "Stranger than History"
+      }
+    ]
+  },
+  "The-Magnitude-Of-His-Own-Folly": {
+    "matched": 47,
+    "english_paragraphs": 49,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 47,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 48,
+        "text": "The Level Above Mine"
+      }
+    ]
+  },
+  "The-Meditation-On-Curiosity": {
+    "matched": 18,
+    "english_paragraphs": 22,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "If the box contains a diamond, I desire to believe that the box contains a diamond;"
+      },
+      {
+        "block": 18,
+        "text": "If the box does not contain a diamond, I desire to believe that the box does not contain a diamond;"
+      },
+      {
+        "block": 19,
+        "text": "Let me not become attached to beliefs I may not want."
+      }
+    ]
+  },
+  "The-Outside-The-Box-Box": {
+    "matched": 15,
+    "english_paragraphs": 16,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "Cached Thoughts"
+      }
+    ]
+  },
+  "The-Parable-Of-Hemlock": {
+    "matched": 26,
+    "english_paragraphs": 28,
+    "unmatched": 2,
+    "low_confidence": [
+      {
+        "block": 17,
+        "score": 0.535,
+        "text": "All men are mortal. Socrates is a man. Therefore Socrates is mortal."
+      }
+    ],
+    "sample": [
+      {
+        "block": 27,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][13]"
+      },
+      {
+        "block": 28,
+        "text": "The Parable of the Dagger"
+      }
+    ]
+  },
+  "The-Parable-Of-The-Dagger": {
+    "matched": 17,
+    "english_paragraphs": 19,
+    "unmatched": 2,
+    "low_confidence": [
+      {
+        "block": 6,
+        "score": 0.526,
+        "text": "Either this box contains an angry frog, or the box with a false inscription contains an angry frog, "
+      }
+    ],
+    "sample": [
+      {
+        "block": 20,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][9]"
+      },
+      {
+        "block": 22,
+        "text": "A Human’s Guide to Words (sequence)"
+      }
+    ]
+  },
+  "The-Power-Of-Intelligence": {
+    "matched": 19,
+    "english_paragraphs": 19,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "The-Proper-Use-Of-Doubt": {
+    "matched": 11,
+    "english_paragraphs": 12,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 12,
+        "text": "Just Lose Hope Already"
+      }
+    ]
+  },
+  "The-Proper-Use-Of-Humility": {
+    "matched": 17,
+    "english_paragraphs": 18,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "Overly Convenient Excuses (sequence)"
+      }
+    ]
+  },
+  "The-Quotation-Is-Not-The-Referent": {
+    "matched": 17,
+    "english_paragraphs": 19,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 18,
+        "text": "Probability is in the Mind"
+      }
+    ]
+  },
+  "The-Ritual": {
+    "matched": 32,
+    "english_paragraphs": 33,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 32,
+        "text": "Crisis of Faith"
+      }
+    ]
+  },
+  "The-Robbers-Cave-Experiment": {
+    "matched": 20,
+    "english_paragraphs": 22,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 1,
+        "text": "Me neither."
+      },
+      {
+        "block": 21,
+        "text": "When None Dare Urge Restraint"
+      }
+    ]
+  },
+  "The-Sacred-Mundane": {
+    "matched": 19,
+    "english_paragraphs": 21,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 19,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 21,
+        "text": "Scarcity"
+      }
+    ]
+  },
+  "The-Scales-Of-Justice-The-Notebook-Of-Rationality": {
+    "matched": 9,
+    "english_paragraphs": 10,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "Policy Debates Should Not Appear One-Sided"
+      }
+    ]
+  },
+  "The-Second-Law-Of-Thermodynamics-And-Engines-Of-Cognition": {
+    "matched": 51,
+    "english_paragraphs": 52,
+    "unmatched": 1,
+    "low_confidence": [
+      {
+        "block": 15,
+        "score": 0.662,
+        "text": "That, in a nutshell, is how a refrigerator works."
+      },
+      {
+        "block": 21,
+        "score": 0.688,
+        "text": "Then you could have a physical process that would actually decrease entropy, because no matter where"
+      },
+      {
+        "block": 40,
+        "score": 0.688,
+        "text": "Because Maxwell’s demon knows the exact state of Y, this is mutual information between M and Y. The "
+      }
+    ],
+    "sample": [
+      {
+        "block": 6,
+        "text": "Yes, really."
+      }
+    ]
+  },
+  "The-Sheer-Folly-Of-Callow-Youth": {
+    "matched": 41,
+    "english_paragraphs": 44,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "No."
+      },
+      {
+        "block": 43,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][17]"
+      },
+      {
+        "block": 45,
+        "text": "A Prodigy of Refutation"
+      }
+    ]
+  },
+  "The-Simple-Math-Of-Evolution-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "The Simple Math of Evolution"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "The Power of Intelligence"
+      }
+    ]
+  },
+  "The-Simple-Truth": {
+    "matched": 196,
+    "english_paragraphs": 197,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 197,
+        "text": "“Science” as Curiosity-Stopper"
+      }
+    ]
+  },
+  "The-Sin-Of-Underconfidence": {
+    "matched": 30,
+    "english_paragraphs": 32,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 30,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][22]"
+      },
+      {
+        "block": 31,
+        "text": "Practical Advice Backed by Deep Theories"
+      }
+    ]
+  },
+  "The-Third-Alternative": {
+    "matched": 11,
+    "english_paragraphs": 12,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 12,
+        "text": "The Proper Use of Humility"
+      }
+    ]
+  },
+  "The-Tragedy-Of-Group-Selectionism": {
+    "matched": 25,
+    "english_paragraphs": 26,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "Evolving to Extinction"
+      }
+    ]
+  },
+  "The-True-Prisoners-Dilemma": {
+    "matched": 34,
+    "english_paragraphs": 35,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 26,
+        "text": "1 : C 1 : D 2 : C (+2 billion human lives saved, +2 paperclips gained) (+3 billion lives, +0 papercl"
+      }
+    ]
+  },
+  "The-Twelve-Virtues-Of-Rationality": {
+    "matched": 24,
+    "english_paragraphs": 26,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 26,
+        "text": "Newcomb’s Problem and Regret of Rationality"
+      }
+    ]
+  },
+  "The-Virtue-Of-Narrowness": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "The Logical Fallacy of Generalization from Fictional Evidence"
+      }
+    ]
+  },
+  "The-Wonder-Of-Evolution": {
+    "matched": 21,
+    "english_paragraphs": 22,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 22,
+        "text": "An Alien God"
+      }
+    ]
+  },
+  "The-World-An-Introduction": {
+    "matched": 33,
+    "english_paragraphs": 34,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 24,
+        "text": "❖"
+      }
+    ]
+  },
+  "Think-Like-Reality": {
+    "matched": 8,
+    "english_paragraphs": 10,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 9,
+        "text": "Qualitatively Confused"
+      }
+    ]
+  },
+  "Thirty-Seven-Ways-That-Words-Can-Be-Wrong": {
+    "matched": 7,
+    "english_paragraphs": 9,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 8,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][36]"
+      },
+      {
+        "block": 9,
+        "text": "Variable Question Fallacies"
+      }
+    ]
+  },
+  "Thou-Art-Godshatter": {
+    "matched": 31,
+    "english_paragraphs": 32,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 31,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      }
+    ]
+  },
+  "Thou-Art-Physics": {
+    "matched": 27,
+    "english_paragraphs": 33,
+    "unmatched": 6,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 3,
+        "text": "![diagram: causal network, with (Me) and (Physics) both pointing to (Future)][https://www.readtheseq"
+      },
+      {
+        "block": 9,
+        "text": "![diagram: causal network, with (Me) enclosed in (Physics), while pointing to (Future) which is outs"
+      },
+      {
+        "block": 10,
+        "text": "Or better yet:"
+      }
+    ]
+  },
+  "Three-Levels-Of-Rationality-Verification": {
+    "matched": 17,
+    "english_paragraphs": 20,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "Think!"
+      },
+      {
+        "block": 20,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 21,
+        "text": "Schools Proliferating Without Evidence"
+      }
+    ]
+  },
+  "To-Spread-Science-Keep-It-Secret": {
+    "matched": 25,
+    "english_paragraphs": 27,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][21]"
+      },
+      {
+        "block": 26,
+        "text": "The Sacred Mundane"
+      }
+    ]
+  },
+  "Tolerate-Tolerance": {
+    "matched": 13,
+    "english_paragraphs": 15,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 14,
+        "text": "Why Our Kind Can’t Cooperate"
+      }
+    ]
+  },
+  "Truly-Part-Of-You": {
+    "matched": 25,
+    "english_paragraphs": 26,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "“Science” as Curiosity-Stopper"
+      }
+    ]
+  },
+  "Trying-To-Try": {
+    "matched": 24,
+    "english_paragraphs": 26,
+    "unmatched": 2,
+    "low_confidence": [
+      {
+        "block": 24,
+        "score": 0.562,
+        "text": "No! Try not! Do, or do not. There is no try."
+      },
+      {
+        "block": 26,
+        "score": 0.545,
+        "text": "—Steven Brust, The Paths of the Dead1"
+      }
+    ],
+    "sample": [
+      {
+        "block": 25,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][15]"
+      },
+      {
+        "block": 27,
+        "text": "Tsuyoku vs. the Egalitarian Instinct"
+      }
+    ]
+  },
+  "Tsuyoku-Naritai-I-Want-To-Become-Stronger": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 16,
+        "text": "Challenging the Difficult (sequence)"
+      }
+    ]
+  },
+  "Tsuyoku-Vs-The-Egalitarian-Instinct": {
+    "matched": 11,
+    "english_paragraphs": 13,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 11,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][8]"
+      },
+      {
+        "block": 12,
+        "text": "Tsuyoku Naritai! (I Want to Become Stronger)"
+      }
+    ]
+  },
+  "Two-Cult-Koans": {
+    "matched": 24,
+    "english_paragraphs": 25,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 24,
+        "text": "Guardians of Ayn Rand"
+      }
+    ]
+  },
+  "Two-Place-And-One-Place-Words": {
+    "matched": 40,
+    "english_paragraphs": 43,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "y = plus(2)"
+      },
+      {
+        "block": 41,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 42,
+        "text": "Sorting Pebbles into Correct Heaps"
+      }
+    ]
+  },
+  "Typicality-And-Asymmetrical-Similarity": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 10,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 16,
+        "text": "Similarity Clusters"
+      }
+    ]
+  },
+  "Unbounded-Scales-Huge-Jury-Awards-And-Futurism": {
+    "matched": 16,
+    "english_paragraphs": 17,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 17,
+        "text": "Evaluability (and Cheap Holiday Shopping)"
+      }
+    ]
+  },
+  "Uncritical-Supercriticality": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 10,
+        "text": "If…"
+      },
+      {
+        "block": 18,
+        "text": "Resist the Happy Death Spiral"
+      }
+    ]
+  },
+  "Universal-Fire": {
+    "matched": 15,
+    "english_paragraphs": 18,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 2,
+        "text": "No."
+      },
+      {
+        "block": 15,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][9]"
+      },
+      {
+        "block": 17,
+        "text": "Lawful Truth (sequence)"
+      }
+    ]
+  },
+  "Universal-Law": {
+    "matched": 10,
+    "english_paragraphs": 12,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 10,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][8]"
+      },
+      {
+        "block": 11,
+        "text": "Universal Fire"
+      }
+    ]
+  },
+  "Update-Yourself-Incrementally": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "Knowing About Biases Can Hurt People"
+      }
+    ]
+  },
+  "Use-The-Try-Harder-Luke": {
+    "matched": 5,
+    "english_paragraphs": 7,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 7,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][9]"
+      },
+      {
+        "block": 8,
+        "text": "Trying to Try"
+      }
+    ]
+  },
+  "Value-Is-Fragile": {
+    "matched": 47,
+    "english_paragraphs": 49,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 47,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][26]"
+      },
+      {
+        "block": 48,
+        "text": "Serious Stories"
+      }
+    ]
+  },
+  "Value-Theory-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Value Theory"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "The Design Space of Minds-in-General"
+      }
+    ]
+  },
+  "Variable-Question-Fallacies": {
+    "matched": 20,
+    "english_paragraphs": 22,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 21,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 22,
+        "text": "Words as Mental Paintbrush Handles"
+      }
+    ]
+  },
+  "We-Change-Our-Minds-Less-Often-Than-We-Think": {
+    "matched": 8,
+    "english_paragraphs": 9,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 9,
+        "text": "How to Seem (and Be) Deep"
+      }
+    ]
+  },
+  "What-Do-I-Mean-By-Rationality": {
+    "matched": 31,
+    "english_paragraphs": 33,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "I mean:"
+      },
+      {
+        "block": 33,
+        "text": "Predictably Wrong (sequence)"
+      }
+    ]
+  },
+  "What-Evidence-Filtered-Evidence": {
+    "matched": 11,
+    "english_paragraphs": 12,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "The Bottom Line"
+      }
+    ]
+  },
+  "What-Is-Evidence": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 15,
+        "text": "Focus Your Uncertainty"
+      }
+    ]
+  },
+  "What-Would-You-Do-Without-Morality": {
+    "matched": 10,
+    "english_paragraphs": 12,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 10,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 11,
+        "text": "2-Place and 1-Place Words"
+      }
+    ]
+  },
+  "Whats-A-Bias-Again": {
+    "matched": 12,
+    "english_paragraphs": 12,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "When-Anthropomorphism-Became-Stupid": {
+    "matched": 23,
+    "english_paragraphs": 27,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 20,
+        "text": "It is written:"
+      },
+      {
+        "block": 24,
+        "text": "Now we know."
+      },
+      {
+        "block": 25,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      }
+    ]
+  },
+  "When-None-Dare-Urge-Restraint": {
+    "matched": 15,
+    "english_paragraphs": 17,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 4,
+        "text": "and then"
+      },
+      {
+        "block": 16,
+        "text": "Evaporative Cooling of Group Beliefs"
+      }
+    ]
+  },
+  "When-Not-To-Use-Probabilities": {
+    "matched": 37,
+    "english_paragraphs": 39,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 37,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 38,
+        "text": "Something to Protect"
+      }
+    ]
+  },
+  "When-Science-Cant-Help": {
+    "matched": 29,
+    "english_paragraphs": 31,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 29,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][18]"
+      },
+      {
+        "block": 32,
+        "text": "Science Doesn’t Trust Your Rationality"
+      }
+    ]
+  },
+  "Where-Philosophy-Meets-Science": {
+    "matched": 30,
+    "english_paragraphs": 32,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 30,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 31,
+        "text": "If Many-Worlds Had Come First"
+      }
+    ]
+  },
+  "Where-Recursive-Justification-Hits-Bottom": {
+    "matched": 65,
+    "english_paragraphs": 68,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 30,
+        "text": "Versus saying:"
+      },
+      {
+        "block": 70,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][26]"
+      },
+      {
+        "block": 71,
+        "text": "Value Theory (sequence)"
+      }
+    ]
+  },
+  "Where-To-Draw-The-Boundary": {
+    "matched": 23,
+    "english_paragraphs": 25,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 25,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][16]"
+      },
+      {
+        "block": 26,
+        "text": "Arguing “By Definition”"
+      }
+    ]
+  },
+  "Why-Our-Kind-Cant-Cooperate": {
+    "matched": 61,
+    "english_paragraphs": 63,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 61,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][24]"
+      },
+      {
+        "block": 62,
+        "text": "Three Levels of Rationality Verification"
+      }
+    ]
+  },
+  "Why-Truth-And": {
+    "matched": 10,
+    "english_paragraphs": 10,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "Words-As-Hidden-Inferences": {
+    "matched": 18,
+    "english_paragraphs": 20,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 18,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][11]"
+      },
+      {
+        "block": 19,
+        "text": "The Parable of Hemlock"
+      }
+    ]
+  },
+  "Words-As-Mental-Paintbrush-Handles": {
+    "matched": 21,
+    "english_paragraphs": 23,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 20,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][10]"
+      },
+      {
+        "block": 22,
+        "text": "Conditional Independence, and Naive Bayes"
+      }
+    ]
+  },
+  "Wrong-Questions": {
+    "matched": 14,
+    "english_paragraphs": 16,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 14,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][12]"
+      },
+      {
+        "block": 15,
+        "text": "Dissolving the Question"
+      }
+    ]
+  },
+  "You-Can-Face-Reality": {
+    "matched": 0,
+    "english_paragraphs": 1,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 1,
+        "text": "The Proper Use of Doubt"
+      }
+    ]
+  },
+  "Your-Price-For-Joining": {
+    "matched": 26,
+    "english_paragraphs": 28,
+    "unmatched": 2,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 26,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][14]"
+      },
+      {
+        "block": 27,
+        "text": "Tolerate Tolerance"
+      }
+    ]
+  },
+  "Your-Rationality-Is-My-Business": {
+    "matched": 12,
+    "english_paragraphs": 12,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  },
+  "Your-Strength-As-A-Rationalist": {
+    "matched": 13,
+    "english_paragraphs": 14,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 13,
+        "text": "OccamsRazor"
+      }
+    ]
+  },
+  "Yudkowskys-Coming-Of-Age-Sequence": {
+    "matched": 0,
+    "english_paragraphs": 3,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 0,
+        "text": "Yudkowsky’s Coming of Age"
+      },
+      {
+        "block": 3,
+        "text": "❖"
+      },
+      {
+        "block": 4,
+        "text": "Beginnings: An Introduction"
+      }
+    ]
+  },
+  "Zero-And-One-Are-Not-Probabilities": {
+    "matched": 23,
+    "english_paragraphs": 24,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 23,
+        "text": "Infinite Certainty"
+      }
+    ]
+  },
+  "Zombie-Responses": {
+    "matched": 26,
+    "english_paragraphs": 29,
+    "unmatched": 3,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 34,
+        "text": "Oops."
+      },
+      {
+        "block": 35,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][20]"
+      },
+      {
+        "block": 36,
+        "text": "Zombies! Zombies?"
+      }
+    ]
+  },
+  "Zombies-The-Movie": {
+    "matched": 92,
+    "english_paragraphs": 96,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 37,
+        "text": "Chalmers: Yes."
+      },
+      {
+        "block": 63,
+        "text": "Officer 2: Um…"
+      },
+      {
+        "block": 94,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][8]"
+      }
+    ]
+  },
+  "Zombies-Zombies": {
+    "matched": 121,
+    "english_paragraphs": 125,
+    "unmatched": 4,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 110,
+        "text": "Oh, come on!"
+      },
+      {
+        "block": 115,
+        "text": "Compare to:"
+      },
+      {
+        "block": 127,
+        "text": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][41]"
+      }
+    ]
+  },
+  "Zut-Allais": {
+    "matched": 37,
+    "english_paragraphs": 38,
+    "unmatched": 1,
+    "low_confidence": [],
+    "sample": [
+      {
+        "block": 41,
+        "text": "The Allais Paradox"
+      }
+    ]
+  },
+  "_": {
+    "matched": 18,
+    "english_paragraphs": 18,
+    "unmatched": 0,
+    "low_confidence": [],
+    "sample": []
+  }
+}

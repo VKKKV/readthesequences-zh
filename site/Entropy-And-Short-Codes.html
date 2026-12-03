@@ -1,0 +1,193 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Entropy, and Short Codes  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/Entropy-And-Short-Codes?action=source" target="blank" title="View PmWiki source for “Entropy, and Short Codes”">Source</a><a class="wikilink" href="https://www.readthesequences.com/Entropy-And-Short-Codes?action=markdown" target="blank" title="View “Entropy, and Short Codes” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Entropy-And-Short-Codes" rel="nofollow" title="View the Talk page for “Entropy, and Short Codes”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Entropy, and Short Codes</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>(If you aren’t familiar with Bayesian inference, this may be a good time to read <a class="wikilink" href="An-Intuitive-Explanation-Of-Bayess-Theorem.html">An Intuitive Explanation of Bayes’s Theorem</a>.)
+</p><p class="zh-translation" lang="zh-CN">(如果你不熟悉贝叶斯推断，现在也许是个好时机去读<a href="An-Intuitive-Explanation-Of-Bayess-Theorem.html">《贝叶斯定理的直观解释》</a>。)</p>
+<p>Suppose you have a system <em>X</em> that’s equally likely to be in any of 8 possible states:
+</p><p class="zh-translation" lang="zh-CN">假设你有一个系统 <em>X</em>，它同样可能处于 8 个可能状态中的任何一个：</p>
+<p class="equation" style="text-align: center;"> {<em>X</em><sub>1</sub>, <em>X</em><sub>2</sub>, <em>X</em><sub>3</sub>, <em>X</em><sub>4</sub>, <em>X</em><sub>5</sub>, <em>X</em><sub>6</sub>, <em>X</em><sub>7</sub>, <em>X</em><sub>8</sub>}.
+</p><p class="zh-translation" lang="zh-CN">{*X*1, *X*2, *X*3, *X*4, *X*5, *X*6, *X*7, *X*8}。</p>
+<p>There’s an extraordinarily ubiquitous quantity—in physics, mathematics, and even biology—called <em>entropy</em>; and the entropy of <em>X</em> is 3 bits. This means that, on average, we’ll have to ask 3 yes-or-no questions to find out <em>X</em>’s value. For example, someone could tell us <em>X</em>’s value using this code:
+</p><p class="zh-translation" lang="zh-CN">有一个极其普遍的量——在物理学、数学甚至生物学中都存在——叫做*熵*；<em>X</em> 的熵是 3 比特。这意味着，我们平均要问 3 个是非问题才能弄清 <em>X</em> 的值。例如，有人可以用下面这套编码告诉我们 <em>X</em> 的值：</p>
+<table border="0" class="spaced_table"><tr><td valign="top"> <em>X</em><sub>1</sub> : 001
+</td><td valign="top"> <em>X</em><sub>2</sub> : 010
+</td><td valign="top"> <em>X</em><sub>3</sub> : 011
+</td><td valign="top"> <em>X</em><sub>4</sub> : 100
+</td></tr><tr><td valign="top"> <em>X</em><sub>5</sub> : 101
+</td><td valign="top"> <em>X</em><sub>6</sub> : 110
+</td><td valign="top"> <em>X</em><sub>7</sub> : 111
+</td><td valign="top"> <em>X</em><sub>8</sub> : 000.
+</td></tr></table>
+<p>So if I asked “Is the first symbol 1?” and heard “yes,” then asked “Is the second symbol 1?” and heard “no,” then asked “Is the third symbol 1?” and heard “no,” I would know that <em>X</em> was in state 4.
+</p><p class="zh-translation" lang="zh-CN">*X*1 : 001<br/>
+*X*2 : 010<br/>
+*X*3 : 011<br/>
+*X*4 : 100<br/>
+*X*5 : 101<br/>
+*X*6 : 110<br/>
+*X*7 : 111<br/>
+*X*8 : 000.<br/>
+<br/>
+所以，如果我问“第一个符号是 1 吗？”听到“是”，接着问“第二个符号是 1 吗？”听到“否”，再问“第三个符号是 1 吗？”听到“否”，我就会知道 <em>X</em> 处于状态 4。</p>
+<p>Now suppose that the system <em>Y</em> has four possible states with the following probabilities:
+</p><p class="zh-translation" lang="zh-CN">现在假设系统 <em>Y</em> 有四个可能状态，概率如下：</p>
+<table border="0" class="spaced_table"><tr><td valign="top"> <em>Y</em><sub>1</sub> : <span class="fraction">1/2</span> (50%)
+</td><td valign="top"> <em>Y</em><sub>2</sub> : <span class="fraction">1/4</span> (25%)
+</td></tr><tr><td valign="top"> <em>Y</em><sub>3</sub> : <span class="fraction">1/8</span> (12.5%)
+</td><td valign="top"> <em>Y</em><sub>4</sub> : <span class="fraction">1/8</span> (12.5%).
+</td></tr></table>
+<p>Then the entropy of <em>Y</em> would be 1.75 bits, meaning that we can find out its value by asking 1.75 yes-or-no questions.
+</p><p class="zh-translation" lang="zh-CN">*Y*1 : 1/2 (50%)<br/>
+*Y*2 : 1/4 (25%)<br/>
+*Y*3 : 1/8 (12.5%)<br/>
+*Y*4 : 1/8 (12.5%).<br/>
+<br/>
+那么 <em>Y</em> 的熵就是 1.75 比特，意味着我们可以通过问 1.75 个是非问题来弄清它的值。</p>
+<p>What does it mean to talk about asking one and three-fourths of a question? Imagine that we designate the states of Y using the following code:
+</p><p class="zh-translation" lang="zh-CN">所谓问一个又四分之三个问题，是什么意思？想象我们用下面这套编码来指称 Y 的各个状态：</p>
+<table border="0" class="spaced_table"><tr><td valign="top"> <em>Y</em><sub>1</sub> : 1
+</td><td valign="top"> <em>Y</em><sub>2</sub> : 01
+</td><td valign="top"> <em>Y</em><sub>3</sub> : 001
+</td><td valign="top"> <em>Y</em><sub>4</sub> : 000.
+</td></tr></table>
+<p>First you ask, “Is the first symbol 1?” If the answer is “yes,” you’re done: <em>Y</em> is in state 1. This happens half the time, so 50% of the time, it takes 1 yes-or-no question to find out <em>Y</em>’s state.
+</p><p class="zh-translation" lang="zh-CN">*Y*1 : 1<br/>
+*Y*2 : 01<br/>
+*Y*3 : 001<br/>
+*Y*4 : 000.<br/>
+<br/>
+你先问：“第一个符号是 1 吗？”如果回答“是”，那就完了：<em>Y</em> 处于状态 1。这种情况占一半，所以有 50% 的时候，只需 1 个是非问题就能弄清 <em>Y</em> 的状态。</p>
+<p>Suppose that instead the answer is “No.” Then you ask, “Is the second symbol 1?” If the answer is “yes,” you’re done: <em>Y</em> is in state 2. The system <em>Y</em> is in state 2 with probability <span class="fraction">1/4</span>, and each time <em>Y</em> is in state 2 we discover this fact using two yes-or-no questions, so 25% of the time it takes 2 questions to discover <em>Y</em>’s state.
+</p><p class="zh-translation" lang="zh-CN">假设回答是“否”。那你就问：“第二个符号是 1 吗？”如果回答“是”，那就完了：<em>Y</em> 处于状态 2。系统 <em>Y</em> 处于状态 2 的概率是 1/4，而每次 <em>Y</em> 处于状态 2，我们都要用两个是非问题才能发现这一事实，所以有 25% 的时候需要 2 个问题才能弄清 <em>Y</em> 的状态。</p>
+<p>If the answer is “No” twice in a row, you ask “Is the third symbol 1?” If “yes,” you’re done and <em>Y</em> is in state 3; if “no,” you’re done and <em>Y</em> is in state 4. The <span class="fraction">1/8</span> of the time that <em>Y</em> is in state 3, it takes three questions; and the <span class="fraction">1/8</span> of the time that <em>Y</em> is in state 4, it takes three questions.
+</p><p class="zh-translation" lang="zh-CN">如果连续两次回答“否”，你就问“第三个符号是 1 吗？”如果“是”，那就完了，<em>Y</em> 处于状态 3；如果“否”，那就完了，<em>Y</em> 处于状态 4。<em>Y</em> 处于状态 3 的那 1/8 时候，需要三个问题；<em>Y</em> 处于状态 4 的那 1/8 时候，也需要三个问题。</p>
+<p class="equation" style="padding-left: 3em;"> (<span class="fraction">1/2</span> × 1) + (<span class="fraction">1/4</span> × 2) + (<span class="fraction">1/8</span> × 3) + (<span class="fraction">1/8</span> × 3)
+</p><p class="zh-translation" lang="zh-CN">(1/2 × 1) + (1/4 × 2) + (1/8 × 3) + (1/8 × 3)</p>
+<p style="padding-left: 3em;"> = 0.5 + 0.5 + 0.375 + 0.375
+</p><p class="zh-translation" lang="zh-CN">= 0.5 + 0.5 + 0.375 + 0.375</p>
+<p style="padding-left: 3em;"> = 1.75.
+</p>
+<p>The general formula for the entropy <span class="equation"><em>H</em>(<em>S</em>)</span> of a system <em>S</em> is the sum, over all <span class="equation"><em>S<sub>i</sub></em>, of −<em>P</em>(<em>S<sub>i</sub></em>)log<sub>2</sub>(<em>P</em>(<em>S<sub>i</sub></em>))</span>.
+</p><p class="zh-translation" lang="zh-CN">系统 <em>S</em> 的熵 <em>H</em>(<em>S</em>) 的一般公式是：对所有 <em>Si</em> 求和，项为 −<em>P</em>(<em>Si</em>)log2(<em>P</em>(<em>Si</em>))。</p>
+<p>For example, the log (base 2) of <span class="fraction">1/8</span> is −3. So −(<span class="fraction">1/8</span> × −3) = 0.375 is the contribution of state <em>S</em><sub>4</sub> to the total entropy: <span class="fraction">1/8</span> of the time, we have to ask 3 questions.
+</p><p class="zh-translation" lang="zh-CN">例如，以 2 为底 1/8 的对数是 −3。所以 −(1/8 × −3) = 0.375 是状态 *S*4 对总熵的贡献：有 1/8 的时候，我们得问 3 个问题。</p>
+<p>You can’t always devise a perfect code for a system, but if you have to tell someone the state of arbitrarily many copies of <em>S</em> in a single message, you can get arbitrarily close to a perfect code. (Google “arithmetic coding” for a simple method.)
+</p><p class="zh-translation" lang="zh-CN">你并不总能为一个系统设计出完美的编码，但如果你必须在一条消息里告诉别人任意多个 <em>S</em> 副本的状态，你可以任意接近完美编码。（搜索“arithmetic coding”，可以找到一种简单方法。）</p>
+<p>Now, you might ask: “Why not use the code 10 for <em>Y</em><sub>4</sub>, instead of 000? Wouldn’t that let us transmit messages more quickly?”
+</p><p class="zh-translation" lang="zh-CN">现在你可能会问：“为什么不用编码 10 来表示 *Y*4，而要用 000？这样不是能让我们更快地传输消息吗？”</p>
+<p>But if you use the code 10 for <em>Y</em><sub>4</sub>, then when someone answers “Yes” to the question “Is the first symbol 1?,” you won’t know yet whether the system state is <em>Y</em><sub>1</sub> (1) or <em>Y</em><sub>4</sub> (10). In fact, if you change the code this way, the whole system falls apart—because if you hear “1001,” you don’t know if it means “<em>Y</em><sub>4</sub>, followed by <em>Y</em><sub>2</sub>” or “<em>Y</em><sub>1</sub>, followed by <em>Y</em><sub>3</sub>.”
+</p><p class="zh-translation" lang="zh-CN">但如果你用编码 10 表示 *Y*4，那么当有人对“第一个符号是 1 吗？”回答“是”时，你还不知道系统状态是 *Y*1(1)还是 *Y*4(10)。事实上，如果你这样改编码，整个系统就瓦解了——因为如果你听到“1001”，你不知道它指的是“*Y*4，接着 *Y*2”，还是“*Y*1，接着 *Y*3”。</p>
+<p>The moral is that <em>short words are a conserved resource</em>.
+</p><p class="zh-translation" lang="zh-CN">教训是：<em>短词是一种守恒的资源</em>。</p>
+<p>The key to creating a good code—a code that transmits messages as compactly as possible—is to reserve short words for things that you’ll need to say frequently, and use longer words for things that you won’t need to say as often.
+</p><p class="zh-translation" lang="zh-CN">创造好编码——尽可能紧凑地传输消息的编码——的关键，是把短词留给那些你需要频繁说的事物，把较长的词留给那些你不必那么常说的事物。</p>
+<p>When you take this art to its limit, the length of the message you need to describe something corresponds exactly or almost exactly to its probability. This is the Minimum Description Length or Minimum Message Length formalization of <a class="wikilink" href="Occams-Razor.html">Occam’s Razor</a>.
+</p><p class="zh-translation" lang="zh-CN">把这门艺术推到极限，你描述某事物所需消息的长度，就恰好或几乎恰好对应于它的概率。这就是<a href="Occams-Razor.html">奥卡姆剃刀</a>的最小描述长度或最小消息长度形式化。</p>
+<p>And so even the <em>labels</em> that we use for words are not quite arbitrary. The sounds that we attach to our concepts can be better or worse, wiser or more foolish. Even apart from considerations of <a class="wikilink" href="The-Argument-From-Common-Usage.html">common usage</a>!
+</p><p class="zh-translation" lang="zh-CN">所以，即使是我们为词语所用的*标签*，也并非完全任意。我们附着在概念上的声音，可以更好或更糟，更明智或更愚蠢。哪怕完全不考虑<a href="The-Argument-From-Common-Usage.html">共同用法</a>！</p>
+<p>I say all this, because the idea that “You can <em>X</em> any way you like” is a huge obstacle to learning how to <em>X</em> wisely. “It’s a free country; I have <a class="urllink" href="http://www.overcomingbias.com/2006/12/you_are_never_e.html" rel="nofollow">a right to my own opinion</a>” obstructs the art of finding truth. “I can define a word any way I like” obstructs the art of <a class="wikilink" href="Where-To-Draw-The-Boundary.html">carving reality at its joints</a>. And even the sensible-sounding “The labels we attach to words are arbitrary” obstructs awareness of compactness. Prosody too, for that matter—Tolkien once observed what a beautiful sound the phrase “cellar door” makes; that is the kind of awareness it takes to use language like Tolkien.
+</p><p class="zh-translation" lang="zh-CN">我说这些，是因为“你可以随心所欲地 <em>X</em>”这种想法，是学会明智地 <em>X</em> 的巨大障碍。“这是个自由国家；我有<a href="http://www.overcomingbias.com/2006/12/you_are_never_e.html" rel="noopener" target="_blank">坚持自己观点的权利</a>”阻碍了寻找真理的艺术。“我可以随心所欲地定义词语”阻碍了<a href="Where-To-Draw-The-Boundary.html">沿着现实的关节切割现实</a>的艺术。甚至听起来很合理的“我们附着在词语上的标签是任意的”，也阻碍了对紧凑性的觉察。韵律亦然——托尔金曾指出，“cellar door”这个短语的声音多么优美；要用像托尔金那样的语言，就需要这种觉察力。</p>
+<p>The length of words also plays a nontrivial role in the cognitive science of language:
+</p><p class="zh-translation" lang="zh-CN">词的长度在语言的认知科学中也扮演着不可忽视的角色：</p>
+<p>Consider the phrases “recliner,” “chair,” and “furniture.” Recliner is a more specific category than chair; furniture is a more general category than chair. But the vast majority of chairs have a common use—you use the same sort of motor actions to sit down in them, and you sit down in them for the same sort of purpose (to take your weight off your feet while you eat, or read, or type, or rest). Recliners do not depart from this theme. “Furniture,” on the other hand, includes things like beds and tables which have different uses, and call up different motor functions, from chairs.
+</p><p class="zh-translation" lang="zh-CN">考虑“躺椅”“椅子”和“家具”这几个词。躺椅是比椅子更具体的类别；家具是比椅子更一般的类别。但绝大多数椅子有一个共同用途——你用同一类动作坐进去，并且为了同一类目的坐进去（在吃饭、阅读、打字或休息时让脚不再承重）。躺椅并没有偏离这个主题。而“家具”则包括床和桌子之类的东西，它们的用途与椅子不同，唤起的运动功能也与椅子不同。</p>
+<p>In the terminology of cognitive psychology, “chair” is a <em>basic-level category</em>.
+</p><p class="zh-translation" lang="zh-CN">用认知心理学的术语来说，“椅子”是一个*基本层次类别*。</p>
+<p>People have a tendency to talk, and presumably think, at the basic level of categorization—to draw the boundary around “chairs,” rather than around the more specific category “recliner,” or the more general category “furniture.” People are more likely to say “You can sit in that chair” than “You can sit in that recliner” or “You can sit in that furniture.”
+</p><p class="zh-translation" lang="zh-CN">人们倾向于在基本层次上进行言说，而且大概也在这个层次上思考——把边界划在“椅子”周围，而不是划在更具体的类别“躺椅”或更一般的类别“家具”周围。人们更可能说“你可以坐那把椅子”，而不是“你可以坐那把躺椅”或“你可以坐那件家具”。</p>
+<p>And it is no coincidence that the word for “chair” contains fewer syllables than either “recliner” or “furniture.” Basic-level categories, in general, tend to have short names; and nouns with short names tend to refer to basic-level categories. Not a perfect rule, of course, but a definite tendency. Frequent use goes along with short words; short words go along with frequent use.
+</p><p class="zh-translation" lang="zh-CN">而“椅子”这个词的音节比“躺椅”或“家具”都少，这并非巧合。一般说来，基本层次类别往往有短名字；而名字短的名词往往指基本层次类别。当然，这不是一条完美的规则，但是一种明确的倾向。频繁使用伴随着短词；短词伴随着频繁使用。</p>
+<p>Or as Douglas Hofstadter put it, there’s a reason why the English language uses “the” to mean “the” and “antidisestablishmentarianism” to mean “antidisestablishmentarianism” instead of antidisestablishmentarianism other way around.
+</p><p class="zh-translation" lang="zh-CN">或者，如道格拉斯·霍夫施塔特(Douglas Hofstadter)所说：英语用“the”表示“the”，用“antidisestablishmentarianism”表示“antidisestablishmentarianism”，而不是反过来用 antidisestablishmentarianism 表示“the”——这是有原因的。</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/o1/entropy_and_short_codes#comments" rel="nofollow" title="View Less Wrong discussion thread for “Entropy, and Short Codes”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Where-To-Draw-The-Boundary.html">Where to Draw the Boundary?</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-III-The-Machine-In-The-Ghost.html">Book</a>
+</p>
+<p><a class="wikilink" href="A-Humans-Guide-To-Words-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Mutual-Information-And-Density-In-Thingspace.html">Mutual Information, and Density in Thingspace</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

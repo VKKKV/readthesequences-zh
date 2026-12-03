@@ -1,0 +1,245 @@
+{
+ "slug": "Book-V-Mere-Goodness",
+ "title": "Book V: Mere Goodness | Rationality: From AI to Zombies",
+ "kind": "book",
+ "book": null,
+ "sequence": null,
+ "prev": null,
+ "next": "https://www.readthesequences.com/Ends-An-Introduction",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/Biases-An-Introduction",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/Ends-An-Introduction",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/Fake-Preferences-Sequence",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/NotForTheSakeOfHappinessAlone",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/FakeSelfishness",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/FakeMorality",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/FakeUtilityFunctions",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/DetachedLeverFallacy",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/DreamsOfAIDesign",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/TheDesignSpaceOfMindsInGeneral",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/Value-Theory-Sequence",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/WhereRecursiveJustificationHitsBottom",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/MyKindOfReflection",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/NoUniversallyCompellingArguments",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/CreatedAlreadyInMotion",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/SortingPebblesIntoCorrectHeaps",
+   ""
+  ],
+  "21": [
+   "https://www.readthesequences.com/TwoPlaceAndOnePlaceWords",
+   ""
+  ],
+  "22": [
+   "https://www.readthesequences.com/WhatWouldYouDoWithoutMorality",
+   ""
+  ],
+  "23": [
+   "https://www.readthesequences.com/ChangingYourMetaethics",
+   ""
+  ],
+  "24": [
+   "https://www.readthesequences.com/CouldAnythingBeRight",
+   ""
+  ],
+  "25": [
+   "https://www.readthesequences.com/MoralityAsFixedComputation",
+   ""
+  ],
+  "26": [
+   "https://www.readthesequences.com/MagicalCategories",
+   ""
+  ],
+  "27": [
+   "https://www.readthesequences.com/TheTruePrisonersDilemma",
+   ""
+  ],
+  "28": [
+   "https://www.readthesequences.com/SympatheticMinds",
+   ""
+  ],
+  "29": [
+   "https://www.readthesequences.com/HighChallenge",
+   ""
+  ],
+  "30": [
+   "https://www.readthesequences.com/SeriousStories",
+   ""
+  ],
+  "31": [
+   "https://www.readthesequences.com/ValueIsFragile",
+   ""
+  ],
+  "32": [
+   "https://www.readthesequences.com/TheGiftWeGiveToTomorrow",
+   ""
+  ],
+  "33": [
+   "https://www.readthesequences.com/Quantified-Humanism-Sequence",
+   ""
+  ],
+  "34": [
+   "https://www.readthesequences.com/ScopeInsensitivity",
+   ""
+  ],
+  "35": [
+   "https://www.readthesequences.com/OneLifeAgainstTheWorld",
+   ""
+  ],
+  "36": [
+   "https://www.readthesequences.com/TheAllaisParadox",
+   ""
+  ],
+  "37": [
+   "https://www.readthesequences.com/ZutAllais",
+   ""
+  ],
+  "38": [
+   "https://www.readthesequences.com/FeelingMoral",
+   ""
+  ],
+  "39": [
+   "https://www.readthesequences.com/TheIntuitionsBehindUtilitarianism",
+   ""
+  ],
+  "40": [
+   "https://www.readthesequences.com/EndsDontJustifyMeansAmongHumans",
+   ""
+  ],
+  "41": [
+   "https://www.readthesequences.com/EthicalInjunctions",
+   ""
+  ],
+  "42": [
+   "https://www.readthesequences.com/SomethingToProtect",
+   ""
+  ],
+  "43": [
+   "https://www.readthesequences.com/WhenNotToUseProbabilities",
+   ""
+  ],
+  "44": [
+   "https://www.readthesequences.com/NewcombsProblemAndRegretOfRationality",
+   ""
+  ],
+  "45": [
+   "https://www.readthesequences.com/The-Twelve-Virtues-Of-Rationality",
+   ""
+  ],
+  "46": [
+   "https://www.readthesequences.com/A-Technical-Explanation-Of-Technical-Explanation",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "h1",
+   "x": "# Mere Goodness"
+  },
+  {
+   "t": "quote",
+   "x": "> What makes something *valuable*—morally, or aesthetically, or prudentially? These three sequences ask how we can justify, revise, and naturalize our values and desires. The aim will be to find a way to understand our goals without compromising our efforts to actually achieve them. Here the biggest challenge is knowing when to trust your messy, complicated case-by-case impulses about what’s right and wrong, and when to replace them with simple exceptionless prin­ciples. \n> \n> —Rob Bensinger,  \n> [Biases: An Introduction][5]"
+  },
+  {
+   "t": "p",
+   "x": "[Ends: An Introduction][6]"
+  },
+  {
+   "t": "h3",
+   "x": "### U  \n[Fake Preferences][7]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Not for the Sake of Happiness (Alone)][8] \n2.  [Fake Selfishness][9] \n3.  [Fake Morality][10] \n4.  [Fake Utility Functions][11] \n5.  [Detached Lever Fallacy][12] \n6.  [Dreams of AI Design][13] \n7.  [The Design Space of Minds-in-General][14]"
+  },
+  {
+   "t": "h3",
+   "x": "### V  \n[Value Theory][15]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Where Recursive Justification Hits Bottom][16] \n2.  [My Kind of Reflection][17] \n3.  [No Universally Compelling Arguments][18] \n4.  [Created Already in Motion][19] \n5.  [Sorting Pebbles into Correct Heaps][20] \n6.  [2-Place and 1-Place Words][21] \n7.  [What Would You Do Without Morality?][22] \n8.  [Changing Your Metaethics][23] \n9.  [Could Anything Be Right?][24] \n10. [Morality as Fixed Computation][25] \n11. [Magical Categories][26] \n12. [The True Prisoner’s Dilemma][27] \n13. [Sympathetic Minds][28] \n14. [High Challenge][29] \n15. [Serious Stories][30] \n16. [Value is Fragile][31] \n17. [The Gift We Give to Tomorrow][32]"
+  },
+  {
+   "t": "h3",
+   "x": "### W  \n[Quantified Humanism][33]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Scope Insensitivity][34] \n2.  [One Life Against the World][35] \n3.  [The Allais Paradox][36] \n4.  [Zut Allais!][37] \n5.  [Feeling Moral][38] \n6.  [The “Intuitions” Behind “Utilitarianism”][39] \n7.  [Ends Don’t Justify Means (Among Humans)][40] \n8.  [Ethical Injunctions][41] \n9.  [Something to Protect][42] \n10. [When (Not) to Use Probabilities][43] \n11. [Newcomb’s Problem and Regret of Rationality][44]"
+  },
+  {
+   "t": "p",
+   "x": "[*Interlude:* The Twelve Virtues of Rationality][45]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[*Interlude:* A Technical Explanation of Technical Explanation][46]"
+  }
+ ]
+}

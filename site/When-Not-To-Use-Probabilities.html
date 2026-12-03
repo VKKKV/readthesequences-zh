@@ -1,0 +1,169 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>When (Not) to Use Probabilities  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/When-Not-To-Use-Probabilities?action=source" target="blank" title="View PmWiki source for “When (Not) to Use Probabilities”">Source</a><a class="wikilink" href="https://www.readthesequences.com/When-Not-To-Use-Probabilities?action=markdown" target="blank" title="View “When (Not) to Use Probabilities” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/When-Not-To-Use-Probabilities" rel="nofollow" title="View the Talk page for “When (Not) to Use Probabilities”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>When (Not) to Use Probabilities</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>It may come as a surprise to some readers that I do not always advocate using probabilities.
+</p><p class="zh-translation" lang="zh-CN">有些读者也许会感到意外：我并不总是主张使用概率。</p>
+<p>Or rather, I don’t always advocate that human beings, trying to solve their problems, should try to <em>make up</em> verbal probabilities, and then apply the laws of probability theory or decision theory to whatever number they just made up, and then use the result as their final belief or decision.
+</p><p class="zh-translation" lang="zh-CN">更准确地说，我并不总是主张：人类在试图解决自己的问题时，应当试着*编造*出口头概率，然后把概率论或决策论的法则套用到自己刚编出来的那个数字上，再把结果当作最终的信念或决策。</p>
+<p><a class="wikilink" href="Beautiful-Probability.html">The laws of probability are laws, not suggestions</a>, but often the true Law is too difficult for us humans to compute. If P ≠ NP and the universe has no source of exponential computing power, then there are evidential updates too difficult for even a superintelligence to compute—even though the probabilities would be quite well-defined, if we could afford to calculate them.
+</p><p class="zh-translation" lang="zh-CN"><a href="Beautiful-Probability.html">概率的法则就是法则，不是建议</a>，但真正的法则往往太难，我们人类算不出来。如果 P ≠ NP，而且宇宙中没有指数级算力的来源，那么有些证据更新连超级智能也难以计算——尽管只要算得起，那些概率本可以定义得相当清楚。</p>
+<p>So sometimes you don’t apply probability theory. Especially if you’re human, and your brain has evolved with all sorts of useful algorithms for uncertain reasoning, that <em>don’t</em> involve verbal probability assignments.
+</p><p class="zh-translation" lang="zh-CN">所以，有时你并不应用概率论。尤其是当你身为人类，而你的大脑已经进化出各种用于不确定推理的有用算法，而这些算法*并不*涉及口头的概率赋值。</p>
+<p>Not sure where a flying ball will land? I don’t advise trying to formulate a probability distribution over its landing spots, performing deliberate Bayesian updates on your glances at the ball, and calculating the expected utility of all possible strings of motor instructions to your muscles. Trying to catch a flying ball, you’re probably better off with your brain’s built-in mechanisms than using deliberative verbal reasoning to invent or manipulate probabilities.
+</p><p class="zh-translation" lang="zh-CN">不确定飞来的球会落在哪里？我不建议你试着为它的落点构造一个概率分布，对自己瞥向球的每一眼做刻意的贝叶斯更新，再计算所有可能的肌肉运动指令序列的期望效用。要接住飞来的球，你大脑内置的机制大概比用审慎的言语推理去发明或摆弄概率更管用。</p>
+<p>But this doesn’t mean you’re going <em>beyond</em> probability theory or <em>above</em> probability theory.
+</p><p class="zh-translation" lang="zh-CN">但这并不意味着你*超越*了概率论，或*凌驾*于概率论之上。</p>
+<p>The Dutch book arguments still apply. If I offer you a choice of gambles ($10,000 if the ball lands in this square, versus $10,000 if I roll a die and it comes up 6), and you answer in a way that does not allow consistent probabilities to be assigned, then you will accept combinations of gambles that are certain losses, or reject gambles that are certain gains…
+</p><p class="zh-translation" lang="zh-CN">荷兰赌（Dutch book）论证仍然适用。如果我给你一组赌局让你选（球落在这个方块上赔你 10,000 美元，对比我掷骰子掷出 6 点赔你 10,000 美元），而你的回答无法被赋予一组自洽的概率，那么你就会接受某些组合起来必定亏损的赌局，或拒绝某些组合起来必定获利的赌局……</p>
+<p>Which still doesn’t mean that you should try to use deliberative verbal reasoning. I would expect that for professional baseball players, at least, it’s more important to catch the ball than to assign consistent probabilities. Indeed, if you tried to make up probabilities, the <em>verbal</em> probabilities might not even be very good ones, compared to some gut-level feeling—some wordless representation of uncertainty in the back of your mind.
+</p><p class="zh-translation" lang="zh-CN">这仍然不意味着你应当尝试使用审慎的言语推理。我猜想，至少对职业棒球运动员来说，接住球比赋予自洽的概率更重要。事实上，如果你试着编造概率，那些*口头*概率与你心底某种直觉——某种无言的不确定性表征——相比，甚至可能并不怎么好。</p>
+<p>There is nothing privileged about uncertainty that is expressed in words, unless the verbal parts of your brain <em>do</em>, in fact, happen to work better on the problem.
+</p><p class="zh-translation" lang="zh-CN">用词语表达的不确定性并没有什么特权地位，除非你大脑中司言语的部分*确实*恰好更擅长处理那个问题。</p>
+<p>And while accurate maps of the same territory will necessarily be consistent among themselves, not all consistent maps are accurate. It is more important to be accurate than to be consistent, and more important to catch the ball than to be consistent.
+</p><p class="zh-translation" lang="zh-CN">而且，同一疆域的准确地图彼此之间必然自洽，但并非所有自洽的地图都准确。准确比自洽更重要，接住球比自洽更重要。</p>
+<p>In fact, I generally advise against <em>making up</em> probabilities, unless it seems like you have some decent basis for them. This only fools you into believing that you are more Bayesian than you actually are.
+</p><p class="zh-translation" lang="zh-CN">事实上，我通常建议不要*编造*概率，除非你似乎有某种像样的依据。编造概率只会骗你自己相信你比实际更贝叶斯。</p>
+<p>To be specific, I would advise, in most cases, against using non-numerical procedures to create what appear to be numerical probabilities. Numbers should come from numbers.
+</p><p class="zh-translation" lang="zh-CN">具体来说，在大多数情况下，我会建议不要用非数值的程序去制造看起来像数值概率的东西。数字应当来自数字。</p>
+<p>Now there <em>are</em> benefits from trying to translate your gut feelings of uncertainty into verbal probabilities. It may help you spot problems like the <a class="urllink" href="https://www.greaterwrong.com/lw/ji/conjunction_fallacy/" rel="nofollow">conjunction fallacy</a>. It may help you spot internal inconsistencies—though it may not show you any way to remedy them.
+</p><p class="zh-translation" lang="zh-CN">不过，试着把直觉中的不确定性转译成口头概率，*确实*有好处。它可能帮你发现<a href="https://www.greaterwrong.com/lw/ji/conjunction_fallacy/" rel="noopener" target="_blank">合取谬误</a>之类的问题。它可能帮你发现自己内部的不一致——尽管它未必能告诉你任何补救的办法。</p>
+<p>But you shouldn’t go around thinking that if you translate your gut feeling into “one in a thousand,” then, on occasions when you emit these verbal words, the corresponding event will happen around one in a thousand times. Your brain is not so well-calibrated. If instead you do something nonverbal with your gut feeling of uncertainty, you may be better off, because at least you’ll be <em>using</em> the gut feeling the way it was meant to be used.
+</p><p class="zh-translation" lang="zh-CN">但你不该到处以为：如果你把直觉转译成「千分之一」，那么每当你说出这些词时，相应事件就会以大约千分之一的频率发生。你的大脑并没有校准得那么好。反过来，如果你对直觉中的不确定性做某种非言语的处理，你也许过得更好，因为至少你是按直觉本来的用途在*使用*它。</p>
+<p>This specific topic came up recently in the context of the Large Hadron Collider, and an <a class="urllink" href="http://www.global-catastrophic-risks.com/abstracts/ab_hillerbrand_ord_sandberg.html" rel="nofollow">argument given</a> at the Global Catastrophic Risks conference:
+</p><p class="zh-translation" lang="zh-CN">这个话题最近在大型强子对撞机（Large Hadron Collider）的语境下被提起，还有人在全球灾难性风险（Global Catastrophic Risks）会议上<a href="http://www.global-catastrophic-risks.com/abstracts/ab_hillerbrand_ord_sandberg.html" rel="noopener" target="_blank">提出了一个论证</a>：</p>
+<p>That we couldn’t be sure that there was no error in the papers which showed from multiple angles that the LHC couldn’t possibly destroy the world. And moreover, the theory used in the papers might be wrong. And in either case, there was still a chance the LHC <em>could</em> destroy the world. And therefore, it ought not to be turned on.
+</p><p class="zh-translation" lang="zh-CN">即：我们无法确定，那些从多个角度表明大型强子对撞机不可能毁灭世界的论文里没有错误。而且，论文所用的理论也可能是错的。而无论哪种情况，大型强子对撞机*仍有可能*毁灭世界。因此，它不应当被启动。</p>
+<p>Now if the argument had been given in <em>just</em> this way, I would not have objected to its epistemology.
+</p><p class="zh-translation" lang="zh-CN">如果这个论证*仅仅*以这种方式提出，我不会反对它的认识论。</p>
+<p>But the speaker actually purported to assign a probability of at least 1 in 1,000 that the theory, model, or calculations in the LHC paper were wrong; and a probability of at least 1 in 1,000 that, if the theory or model or calculations were wrong, the LHC would destroy the world.
+</p><p class="zh-translation" lang="zh-CN">但发言者实际上声称，要给「大型强子对撞机论文中的理论、模型或计算出错」赋予至少千分之一的概率；还要给「如果理论、模型或计算出错，大型强子对撞机会毁灭世界」赋予至少千分之一的概率。</p>
+<p>After all, it’s surely not so improbable that future generations will reject the theory used in the LHC paper, or reject the model, or maybe just find an error. And if the LHC paper is wrong, then who knows what might happen as a result?
+</p><p class="zh-translation" lang="zh-CN">毕竟，后代人推翻大型强子对撞机论文所用的理论、或推翻那个模型、或只是发现一处错误，肯定并非那么不可能。而如果论文错了，谁知道结果会发生什么？</p>
+<p>So that is an argument—but to assign <em>numbers</em> to it?
+</p><p class="zh-translation" lang="zh-CN">所以，那是一个论证——但还要给它赋予*数字*？</p>
+<p>I object to the air of authority given to these numbers pulled out of thin air. I generally feel that if you can’t use probabilistic tools to shape your feelings of uncertainty, you ought not to dignify them by calling them probabilities.
+</p><p class="zh-translation" lang="zh-CN">我反对给这些凭空拽出来的数字披上权威的气息。我总体上觉得，如果你不能用概率工具来塑造你对不确定性的感受，你就不该把它们抬举为「概率」。</p>
+<p>The alternative I would propose, in this particular case, is to <a class="urllink" href="https://www.greaterwrong.com/lw/se/should_we_ban_physics/" rel="nofollow">debate the general rule of banning physics experiments</a> because you cannot be absolutely certain of the arguments that say they are safe.
+</p><p class="zh-translation" lang="zh-CN">在这个具体案例中，我建议的替代做法是<a href="https://www.greaterwrong.com/lw/se/should_we_ban_physics/" rel="noopener" target="_blank">就「禁止物理实验」这一通则展开辩论</a>，理由是你无法对「它们是安全的」那些论证做到绝对确定。</p>
+<p>I hold that if you phrase it this way, then your mind, by considering frequencies of events, is likely to bring in more consequences of the decision, and remember more relevant historical cases.
+</p><p class="zh-translation" lang="zh-CN">我认为，如果你这样表述，你的心智在考虑事件频率时，就更可能纳入这项决策的更多后果，并回忆起更多相关的历史案例。</p>
+<p>If you debate just the one case of the LHC, and assign specific probabilities, it (1) gives very shaky reasoning an undue air of authority, (2) obscures the general consequences of applying similar rules, and even (3) creates the illusion that we might come to a different decision if someone else published a new physics paper that decreased the probabilities.
+</p><p class="zh-translation" lang="zh-CN">如果你只辩论大型强子对撞机这一个案例，并赋予具体的概率，那么这（1）给极不可靠的推理披上不该有的权威气息，（2）掩盖了应用类似通则的一般后果，甚至（3）制造出一种错觉，仿佛只要别人发表一篇新物理论文、把概率降低，我们就可能做出不同的决定。</p>
+<p>The authors at the Global Catastrophic Risk conference seemed to be suggesting that we could just do a bit more analysis of the LHC and <em>then</em> switch it on. This struck me as the most disingenuous part of the argument. Once you admit the argument “Maybe the analysis could be wrong, and who knows what happens then,” there is no possible physics paper that can ever get rid of it.
+</p><p class="zh-translation" lang="zh-CN">全球灾难性风险会议上的作者们似乎在暗示：我们只要对大型强子对撞机再多做一些分析，*然后*启动它就行。我觉得这是整个论证中最不诚实的地方。一旦你承认「也许分析会出错，谁知道到时候会发生什么」这个论证，就没有任何物理论文能把它消除掉。</p>
+<p>No matter what other physics papers had been published previously, the authors would have used the same argument <em>and made up the same numerical probabilities</em> at the Global Catastrophic Risk conference. I cannot be sure of this statement, of course, but it has a probability of 75%.
+</p><p class="zh-translation" lang="zh-CN">无论此前发表过哪些别的物理论文，这些作者在全球灾难性风险会议上都会使用同一个论证，<em>并编造出同样的数值概率</em>。当然，我无法对此断言确信，但它有 75% 的概率。</p>
+<p>In general a rationalist tries to make their minds function at the best achievable power output; sometimes this involves <em>talking</em> about verbal probabilities, and sometimes it does not, but always the laws of probability theory <em>govern</em>.
+</p><p class="zh-translation" lang="zh-CN">一般来说，理性主义者努力让自己的心智以可达到的最佳功率输出运转；有时这涉及*谈论*口头概率，有时则不涉及，但概率论的法则始终*支配*一切。</p>
+<p>If all you have is a gut feeling of uncertainty, then you should probably stick with those algorithms that make use of gut feelings of uncertainty, because your built-in algorithms may do better than your clumsy attempts to put things into words.
+</p><p class="zh-translation" lang="zh-CN">如果你所拥有的只是直觉上的不确定性，那你大概应当坚持使用那些利用直觉不确定性的算法，因为你内置的算法可能比你笨拙地把事情诉诸文字做得更好。</p>
+<p>Now it may be that by reasoning thusly, I may find myself inconsistent. For example, I would be substantially more alarmed about a lottery device with a well-defined chance of 1 in 1,000,000 of destroying the world, than I am about the Large Hadron Collider being switched on.
+</p><p class="zh-translation" lang="zh-CN">不过，按这种方式推理，我可能会发现自己并不自洽。例如，一台有明确定义的百万分之一概率毁灭世界的彩票装置，会让我比大型强子对撞机被启动时警觉得多。</p>
+<p>On the other hand, if you asked me whether I could make one million statements of authority equal to “The Large Hadron Collider will not destroy the world,” and be wrong, on average, around once, then I would have to say no.
+</p><p class="zh-translation" lang="zh-CN">另一方面，如果你问我，我能否做出一百万个等同于「大型强子对撞机不会毁灭世界」的权威断言，而平均只错大约一次，那我只能说不。</p>
+<p>What should I do about this inconsistency? I’m not sure, but I’m certainly not going to wave a magic wand to make it go away. That’s like finding an inconsistency in a pair of maps you own, and quickly scribbling some alterations to make sure they’re consistent.
+</p><p class="zh-translation" lang="zh-CN">我该怎么处理这种不一致？我不确定，但我肯定不会挥一挥魔杖让它消失。那就像发现你拥有的两张地图彼此不一致，就赶紧涂改几笔，好让它们自洽。</p>
+<p>I would also, by the way, be substantially more worried about a lottery device with a 1 in 1,000,000,000 chance of destroying the world, than a device which destroyed the world if the Judeo-Christian God existed. But I would not suppose that I could make one billion statements, one after the other, fully independent and equally fraught as “There is no God,” and be wrong on average around once.
+</p><p class="zh-translation" lang="zh-CN">顺便说一句，一台有十亿分之一概率毁灭世界的彩票装置，也会让我比一台「若犹太-基督教上帝存在就毁灭世界」的装置担心得多。但我不会以为，我能接连做出十亿个完全独立、且与「上帝不存在」同等沉重的断言，而平均只错大约一次。</p>
+<p>I can’t say I’m <em>happy</em> with this state of epistemic affairs, but I’m not going to modify it until I can see myself moving in the direction of <em>greater accuracy and real-world effectiveness</em>, not just moving in the direction of greater self-consistency. <a class="wikilink" href="Something-To-Protect.html">The goal is to win</a>, after all. If I make up a probability that is not shaped by probabilistic tools, if I make up a number that is not created by numerical methods, then maybe I am just defeating my built-in algorithms that would do better by reasoning in their native modes of uncertainty.
+</p><p class="zh-translation" lang="zh-CN">我不能说我对这种认识论状况感到*满意*，但在看到自己朝着*更高的准确性和现实有效性*前进之前——而不只是朝着更自洽前进——我不会去改动它。毕竟，<a href="Something-To-Protect.html">目标是赢</a>。如果我编造一个并非由概率工具塑造的概率，如果我编造一个并非由数值方法创造的数字，那么我也许只是在打败自己那些若以本来的不确定性模式去推理会做得更好的内置算法。</p>
+<p>Of course this is not a license to ignore probabilities that are well-founded. Any numerical founding at all is likely to be better than a vague feeling of uncertainty; humans are terrible statisticians. But pulling a number <em>entirely</em> out of your butt, that is, using a non-numerical procedure to produce a number, is nearly no foundation at all; and in that case you probably are better off sticking with the vague feelings of uncertainty.
+</p><p class="zh-translation" lang="zh-CN">当然，这并不是无视那些有充分依据的概率的许可证。任何数值上的依据，哪怕再少，都可能胜过一个模糊的不确定感；人类是糟糕的统计学家。但把数字*完全*从屁股里拽出来，也就是用非数值的程序制造一个数字，那几乎等于毫无依据；在这种情况下，你大概还是坚持模糊的不确定感更好。</p>
+<p>Which is why my writing generally uses words like “maybe” and “probably” and “surely” instead of assigning made-up numerical probabilities like “40%” and “70%” and “95%.” Think of how silly that would look. I think it actually <em>would</em> be silly; I think I would do worse thereby.
+</p><p class="zh-translation" lang="zh-CN">这就是为什么我的写作一般用「也许」「大概」「肯定」这类词，而不是赋予「40%」「70%」「95%」这种编造出来的数值概率。想想那会显得多傻。我觉得那实际上*确实*很傻；我觉得那样做我反而会更糟。</p>
+<p>I am not the kind of straw Bayesian who says that you should make up probabilities to avoid being subject to Dutch books. I am the sort of Bayesian who says that in practice, humans end up subject to Dutch books because they aren’t powerful enough to avoid them; and moreover it’s more important to catch the ball than to avoid Dutch books. The math is like <em>underlying</em> physics, inescapably governing, but too expensive to calculate.
+</p><p class="zh-translation" lang="zh-CN">我不是那种稻草人式的贝叶斯主义者，说你应该编造概率以免受制于荷兰赌。我是那种贝叶斯主义者，说在实践中，人类最终会受制于荷兰赌，因为他们不够强大，无法避免；而且，接住球比避免荷兰赌更重要。数学就像*底层的*物理，无可逃避地支配着一切，但计算成本太高。</p>
+<p>Nor is there any point in a ritual of cognition that <em>mimics</em> the surface forms of the math, but fails to produce systematically better decision-making. That would be a <a class="wikilink" href="Lost-Purposes.html">lost purpose</a>; this is not the true art of living under the law.
+</p><p class="zh-translation" lang="zh-CN">同样，一种只*模仿*数学表面形式、却不能系统性地改善决策的认知仪式，也毫无意义。那将是一种<a href="Lost-Purposes.html">丢失的目的</a>；这不是在法则之下生活的真正艺术。</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/sg/when_not_to_use_probabilities#comments" rel="nofollow" title="View Less Wrong discussion thread for “When (Not) to Use Probabilities”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Something-To-Protect.html">Something to Protect</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-V-Mere-Goodness.html">Book</a>
+</p>
+<p><a class="wikilink" href="Quantified-Humanism-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Newcombs-Problem-And-Regret-Of-Rationality.html">Newcomb’s Problem and Regret of Rationality</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

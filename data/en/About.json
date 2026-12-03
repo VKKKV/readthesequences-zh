@@ -1,0 +1,109 @@
+{
+ "slug": "About",
+ "title": "About | Rationality: From AI to Zombies",
+ "kind": "page",
+ "book": null,
+ "sequence": null,
+ "prev": "https://www.readthesequences.com/Bibliography",
+ "next": null,
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com/",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "4": [
+   "https://intelligence.org/",
+   ""
+  ],
+  "5": [
+   "http://yudkowsky.net/",
+   ""
+  ],
+  "6": [
+   "https://intelligence.org/rationality-ai-zombies/",
+   ""
+  ],
+  "7": [
+   "https://libera.chat/",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/wiki/uploads/readthesequences_dot_com.zip",
+   ""
+  ],
+  "9": [
+   "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/Glossary",
+   ""
+  ],
+  "11": [
+   "https://en.wikipedia.org/wiki/GNU%20Free%20Documentation%20License#Compatibility_with_Creative_Commons_licensing_terms",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Eliezer Yudkowsky is a Research Fellow at the  \n[Machine Intelligence Research Institute][4]."
+  },
+  {
+   "t": "p",
+   "x": "Written by [Eliezer Yudkowsky][5]"
+  },
+  {
+   "t": "p",
+   "x": "Published in 2015 by the  \nMachine Intelligence Research Institute  \nBerkeley 94704  \nUnited States of America"
+  },
+  {
+   "t": "p",
+   "x": "[intelligence.org][4]"
+  },
+  {
+   "t": "p",
+   "x": "[Download the official e-book version][6]"
+  },
+  {
+   "t": "p",
+   "x": "HTML version by Said Achmiz"
+  },
+  {
+   "t": "p",
+   "x": "To report bugs, typos, or other problems,   \nor if you have any questions or comments about this site,   \ncontact Obormot on the [Libera.Chat][7] IRC network,   \nor email said *at* saidachmiz *dot* net."
+  },
+  {
+   "t": "p",
+   "x": "You can download [a zipped archive of this site][8],   \nfor offline viewing."
+  },
+  {
+   "t": "p",
+   "x": "Released under the [Creative Commons  \nAttribution-NonCommercial-ShareAlike 3.0 Unported license][9]."
+  },
+  {
+   "t": "p",
+   "x": "![CC-BY-NC-SA 3.0 license logo][https://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png CC-BY-NC-SA 3.0 license logo]"
+  },
+  {
+   "t": "p",
+   "x": "The [Glossary][10] (by Rob Bensinger and community contributors;  \nnew layout and design by Said Achmiz) is released under the  \n[GNU Free Documentation License][11]."
+  },
+  {
+   "t": "p",
+   "x": "![GFDL logo][https://upload.wikimedia.org/wikipedia/commons/4/42/GFDL_Logo.svg GFDL logo]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  }
+ ]
+}

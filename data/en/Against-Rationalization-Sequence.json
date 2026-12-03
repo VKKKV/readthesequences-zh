@@ -1,0 +1,125 @@
+{
+ "slug": "Against-Rationalization-Sequence",
+ "title": "Against Rationalization - Sequence",
+ "kind": "sequence",
+ "book": "Book-II-How-To-Actually-Change-Your-Mind",
+ "sequence": "Against-Rationalization-Sequence",
+ "prev": "https://www.readthesequences.com/Human-Evil-And-Muddled-Thinking",
+ "next": "https://www.readthesequences.com/Knowing-About-Biases-Can-Hurt-People",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/Against-Doublethink-Sequence",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/Seeing-With-Fresh-Eyes-Sequence",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/Rationality-An-Introduction",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/Knowing-About-Biases-Can-Hurt-People",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/Update-Yourself-Incrementally",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/One-Argument-Against-An-Army",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/The-Bottom-Line",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/What-Evidence-Filtered-Evidence",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/Rationalization",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/A-Rational-Argument",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/Avoiding-Your-Beliefs-Real-Weak-Points",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/Motivated-Stopping-And-Motivated-Continuation",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/Fake-Justification",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/Is-That-Your-True-Rejection",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/Entangled-Truths-Contagious-Lies",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/Of-Lies-And-Black-Swan-Blowups",
+   ""
+  ],
+  "21": [
+   "https://www.readthesequences.com/Dark-Side-Epistemology",
+   ""
+  ],
+  "22": [
+   "https://www.readthesequences.com/Human-Evil-And-Muddled-Thinking",
+   ""
+  ],
+  "23": [
+   "https://www.readthesequences.com/Book-II-How-To-Actually-Change-Your-Mind",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Against Rationalization"
+  },
+  {
+   "t": "quote",
+   "x": "> Much of our reasoning process is really rationalization—story-telling that makes our current beliefs feel more coherent and justified, without necessarily improving their accuracy. “Against Rationalization” [this sequence] speaks to this problem, followed by “[Against Doublethink][5]” (on self-deception) and “[Seeing with Fresh Eyes][6]” (on the challenge of recognizing evidence that doesn’t fit our expectations and assumptions). \n> \n> —Rob Bensinger,  \n> [Rationality: An Introduction][7]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Knowing About Biases Can Hurt People][8] \n2.  [Update Yourself Incrementally][9] \n3.  [One Argument Against An Army][10] \n4.  [The Bottom Line][11] \n5.  [What Evidence Filtered Evidence?][12] \n6.  [Rationalization][13] \n7.  [A Rational Argument][14] \n8.  [Avoiding Your Belief’s Real Weak Points][15] \n9.  [Motivated Stopping and Motivating Continuation][16] \n10. [Fake Justification][17] \n11. [Is That Your True Rejection?][18] \n12. [Entangled Truths, Contagious Lies][19] \n13. [Of Lies and Black Swan Blowups][20] \n14. [Dark Side Epistemology][21]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[Human Evil and Muddled Thinking][22]"
+  }
+ ]
+}

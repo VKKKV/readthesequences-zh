@@ -1,0 +1,125 @@
+{
+ "slug": "Mysterious-Answers-Sequence",
+ "title": "Mysterious Answers - Sequence",
+ "kind": "sequence",
+ "book": "Book-I-Map-And-Territory",
+ "sequence": "Mysterious-Answers-Sequence",
+ "prev": "https://www.readthesequences.com/Hindsight-Devalues-Science",
+ "next": "https://www.readthesequences.com/Fake-Explanations",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/Biases-An-Introduction",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/Fake-Explanations",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/Guessing-The-Teachers-Password",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/Science-As-Attire",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/Fake-Causality",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/Semantic-Stopsigns",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/Mysterious-Answers-To-Mysterious-Questions",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/The-Futility-Of-Emergence",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/Say-Not-Complexity",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/Positive-Bias-Look-Into-The-Dark",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/Lawful-Uncertainty",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/My-Wild-And-Reckless-Youth",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/Failing-To-Learn-From-History",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/Making-History-Available",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/Explain-Worship-Ignore",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/Science-As-Curiosity-Stopper",
+   ""
+  ],
+  "21": [
+   "https://www.readthesequences.com/Truly-Part-Of-You",
+   ""
+  ],
+  "22": [
+   "https://www.readthesequences.com/Hindsight-Devalues-Science",
+   ""
+  ],
+  "23": [
+   "https://www.readthesequences.com/Book-I-Map-And-Territory",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Mysterious Answers"
+  },
+  {
+   "t": "quote",
+   "x": "> “Mysterious Answers” … asks whether science resolves these problems for us. Scientists base their models on repeatable experiments, not speculation or hearsay. And science has an excellent track record compared to anecdote, religion, and… pretty much everything else. Do we still need to worry about “fake” beliefs, confirmation bias, hindsight bias, and the like when we’re working with a community of people who want to explain phenomena, not just tell appealing stories? \n> \n> —Rob Bensinger,  \n> [Biases: An Introduction][5]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Fake Explanations][6] \n2.  [Guessing the Teacher’s Password][7] \n3.  [Science as Attire][8] \n4.  [Fake Causality][9] \n5.  [Semantic Stopsigns][10] \n6.  [Mysterious Answers to Mysterious Questions][11] \n7.  [The Futility of Emergence][12] \n8.  [Say Not “Complexity”][13] \n9.  [Positive Bias: Look into the Dark][14] \n10. [Lawful Uncertainty][15] \n11. [My Wild and Reckless Youth][16] \n12. [Failing to Learn from History][17] \n13. [Making History Available][18] \n14. [Explain/Worship/Ignore?][19] \n15. [“Science” as Curiosity-Stopper][20] \n16. [Truly Part of You][21]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[Hindsight Devalues Science][22]"
+  }
+ ]
+}

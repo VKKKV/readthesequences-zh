@@ -1,0 +1,129 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Fallacies of Compression  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/Fallacies-Of-Compression?action=source" target="blank" title="View PmWiki source for “Fallacies of Compression”">Source</a><a class="wikilink" href="https://www.readthesequences.com/Fallacies-Of-Compression?action=markdown" target="blank" title="View “Fallacies of Compression” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Fallacies-Of-Compression" rel="nofollow" title="View the Talk page for “Fallacies of Compression”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Fallacies of Compression</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>“The map is not the territory,” as the saying goes. The only life-size, atomically detailed, 100% accurate map of California is California. But California has important regularities, such as the shape of its highways, that can be described using vastly less information—not to mention vastly less <em>physical material</em>—than it would take to describe every atom within the state borders. Hence the <em>other</em> saying: “The map is not the territory, but you can’t fold up the territory and put it in your glove compartment.”
+</p><p class="zh-translation" lang="zh-CN">俗话说，「地图不是疆域」。唯一一张与加利福尼亚等大、精确到原子、100% 准确的地图，就是加利福尼亚本身。但加利福尼亚有一些重要的规律性，比如其公路的形状，可以用远远更少的信息来描述——更不用说远远更少的*物理材料*——远少于描述州界内每一个原子所需的信息。于是有了*另一句*俗话：「地图不是疆域，但你不能把疆域折起来放进汽车手套箱。」</p>
+<p>A paper map of California, at a scale of 10 kilometers to 1 centimeter (a million to one), doesn’t have room to show the distinct position of two fallen leaves lying a centimeter apart on the sidewalk. Even if the map tried to show the leaves, the leaves would appear as the same point on the map; or rather the map would need a feature size of 10 nanometers, which is a finer resolution than most book printers handle, not to mention human eyes.
+</p><p class="zh-translation" lang="zh-CN">一张比例尺为 10 公里比 1 厘米（一百万比一）的加利福尼亚纸质地图，没有余裕显示人行道上相隔一厘米的两片落叶各自不同的位置。即使地图试图显示这两片叶子，它们也会在地图上呈现为同一个点；更确切地说，地图需要 10 纳米大小的要素尺寸，这比大多数书籍印刷机所能处理的分辨率更精细，更不用说人眼了。</p>
+<p>Reality is very large—just the part we can see is billions of lightyears across. But your map of reality is written on a few pounds of neurons, folded up to fit inside your skull. I don’t mean to be insulting, but your skull is tiny. Comparatively speaking.
+</p><p class="zh-translation" lang="zh-CN">现实非常之大——仅我们能看到的部分就横跨数十亿光年。但你对现实的地图写在几磅神经元上，折叠起来塞进你的颅骨里。我不是想冒犯你，但你的颅骨确实很小。相对而言。</p>
+<p>Inevitably, then, certain things that are distinct in reality, will be compressed into the same point on your map.
+</p><p class="zh-translation" lang="zh-CN">那么，现实中有区别的某些事物，就不可避免地会被压缩到你地图上的同一个点。</p>
+<p>But what this <a class="wikilink" href="How-An-Algorithm-Feels-From-Inside.html">feels like from inside</a> is not that you say, “Oh, look, I’m compressing two things into one point on my map.” What it <em>feels</em> like from inside is that there is just <em>one</em> thing, and you are seeing it.
+</p><p class="zh-translation" lang="zh-CN">但这件事<a href="How-An-Algorithm-Feels-From-Inside.html">从内部感觉起来</a>，并不是你在说：「哦，看，我把两样东西压缩成了地图上的一个点。」从内部*感觉*起来是：那里只有*一样*东西，而你正看着它。</p>
+<p>A sufficiently young child, or a sufficiently ancient Greek philosopher, would not know that there were such things as “acoustic vibrations” or “auditory experiences.” There would just be a single thing that happened when a tree fell; a single event called “sound.”
+</p><p class="zh-translation" lang="zh-CN">一个足够年幼的孩子，或一位足够古老的希腊哲学家，不会知道有「声波振动」或「听觉经验」这样的东西存在。树倒下时只发生了一样东西；一个单一的事件，叫作「声音」。</p>
+<p>To realize that there are <em>two</em> distinct events, underlying <em>one</em> point on your map, is an essentially <em>scientific</em> challenge—a big, difficult scientific challenge.
+</p><p class="zh-translation" lang="zh-CN">要意识到在*一个*地图点之下有*两个*不同的事件，本质上是一项*科学*挑战——一项重大而困难的科学挑战。</p>
+<p>Sometimes fallacies of compression result from confusing two known things under the same label—you know about acoustic vibrations, and you know about auditory processing in brains, but you call them both “sound” and so confuse yourself. But the more dangerous fallacy of compression arises from having <em>no idea whatsoever</em> that two distinct entities even <em>exist</em>. There is just one mental folder in the filing system, labeled “sound,” and everything thought about “sound” drops into that one folder. It’s not that there are two folders with the same label; there’s just a single folder. By default, the map is compressed; why would the brain create two mental buckets where one would serve?
+</p><p class="zh-translation" lang="zh-CN">有时，压缩的谬误来自在同一标签下混淆两样已知的东西——你知道声波振动，也知道大脑中的听觉处理，但你两者都叫「声音」，于是把自己搞糊涂了。但更危险的压缩谬误，源于*完全不知道*有两个不同的实体*存在*。归档系统里只有一个心智文件夹，标签是「声音」，一切关于「声音」的思考都掉进那一个文件夹。并不是有两个标签相同的文件夹；而是只有一个文件夹。默认情况下，地图就是被压缩的；一个桶够用，大脑为什么要造两个心智桶？</p>
+<p>Or think of a mystery novel in which the detective’s critical insight is that one of the suspects has an identical twin. In the course of the detective’s ordinary work, their job is just to observe that Carol is wearing red, that she has black hair, that her sandals are leather—but all these are <em>facts about</em> Carol. It’s easy enough to question an individual fact, like WearsRed(Carol) or BlackHair(Carol). Maybe BlackHair(Carol) is false. Maybe Carol dyes her hair. Maybe BrownHair(Carol). But it takes a subtler detective to wonder if the Carol in WearsRed(Carol) and BlackHair(Carol)—the Carol file into which their observations drop—should be split into <em>two</em> files. Maybe there are two Carols, so that the Carol who wore red is not the same woman as the Carol who had black hair.
+</p><p class="zh-translation" lang="zh-CN">或者想想一部推理小说，侦探的关键洞见是：嫌疑人之一有一个同卵双胞胎。在侦探的日常工作过程中，其职责只是观察到卡罗尔穿着红衣、她有一头黑发、她的凉鞋是皮革的——但这些都是*关于卡罗尔的事实*。质疑单个事实很容易，比如「穿红衣（卡罗尔）」或「黑发（卡罗尔）」。也许「黑发（卡罗尔）」是假的。也许卡罗尔染了头发。也许「棕发（卡罗尔）」。但要想到：「穿红衣（卡罗尔）」和「黑发（卡罗尔）」里的那个卡罗尔——他们的观察所落入的那个卡罗尔档案——是否应被拆成*两个*档案，则需要一位更细致的侦探。也许有两个卡罗尔，于是穿红衣的卡罗尔并不是有黑发的那个卡罗尔。</p>
+<p>Here it is the very act of <em>creating</em> two different buckets that is the stroke of genius insight. ’Tis easier to question one’s facts than one’s ontology.
+</p><p class="zh-translation" lang="zh-CN">在这里，正是*创造*两个不同桶的这一动作本身，才是天才洞见的一击。质疑自己的事实，比质疑自己的本体论要容易。</p>
+<p>The map of reality contained in a human brain, unlike a paper map of California, can expand dynamically when we write down more detailed descriptions. But what this feels like from inside is not so much zooming in on a map, as fissioning an indivisible atom—taking <em>one thing</em> (it felt like one thing) and splitting it into two or more things.
+</p><p class="zh-translation" lang="zh-CN">人脑所包含的现实地图，不同于加利福尼亚的纸质地图，当我们写下更详细的描述时，它可以动态地扩张。但这件事从内部感觉起来，与其说是放大一张地图，不如说是裂变一个不可分的原子——把*一样东西*（感觉上是一样东西）分裂成两样或更多东西。</p>
+<p>Often this manifests in the creation of new words, like “acoustic vibrations” and “auditory experiences” instead of just “sound.” Something about creating the new name seems to allocate the new bucket. The detective is liable to start calling one of their suspects “Carol-2” or “the Other Carol” almost as soon as they realize that there are two Carols.
+</p><p class="zh-translation" lang="zh-CN">这常常表现为创造新词，比如用「声波振动」和「听觉经验」而不只是「声音」。创造新名称这件事本身，似乎就分配了新桶。侦探几乎在意识到有两个卡罗尔的同时，就很可能开始把其中一个嫌疑人叫作「卡罗尔二号」或「另一个卡罗尔」。</p>
+<p>But expanding the map isn’t always as simple as generating new city names. It is a stroke of scientific insight to realize that such things as acoustic vibrations, or auditory experiences, even <em>exist</em>.
+</p><p class="zh-translation" lang="zh-CN">但扩张地图并不总是像生成新城市名那样简单。意识到声波振动或听觉经验这类东西竟然*存在*，本身就是科学洞见的一击。</p>
+<p>The obvious modern-day illustration would be words like “intelligence” or “consciousness.” Every now and then one sees a press release claiming that a research study has “explained consciousness” because a team of neurologists investigated a 40Hz electrical rhythm that might have something to do with cross-modality binding of sensory information, or because they investigated the reticular activating system that keeps humans awake. That’s an extreme example, and the usual failures are more subtle, but they are of the same kind. The part of “consciousness” that people find most interesting is reflectivity, self-awareness, realizing that the person I see in the mirror is “me”; that and the hard problem of subjective experience <a class="urllink" href="http://consc.net/papers/facing.pdf" rel="nofollow">as distinguished by David Chalmers</a>. We also label “conscious” the state of being awake, rather than asleep, in our daily cycle. But they are all different concepts going under the same name, and the underlying phenomena are different scientific puzzles. You can explain being awake without explaining reflectivity or subjectivity.
+</p><p class="zh-translation" lang="zh-CN">显而易见的现代例证是「智能」或「意识」这类词。时不时就能看到一份新闻稿，宣称某项研究「解释了意识」，因为一个神经学家团队研究了一种 40Hz 的电节律，它可能与感官信息的跨模态绑定有关；或者因为他们研究了维持人类清醒的网状激活系统。这是一个极端的例子，通常的失败更微妙，但属于同一类。人们觉得「意识」中最有趣的部分是反身性、自我意识，即意识到我在镜中看到的那个人是「我」；还有<a href="http://consc.net/papers/facing.pdf" rel="noopener" target="_blank">大卫·查尔默斯(David Chalmers)所区分出的</a>主观经验的难问题。我们也把日常周期中清醒而非睡眠的状态标为「有意识」。但这些都是同一个名称下的不同概念，其背后的现象是不同的科学难题。你可以解释清醒，而不解释反身性或主体性。</p>
+<p>Fallacies of compression also underlie the bait-and-switch technique in philosophy—you argue about “consciousness” under one definition (like the ability to think about thinking) and then apply the conclusions to “consciousness” under a different definition (like subjectivity). Of course it may be that the two are the same thing, but if so, genuinely <em>understanding</em> this fact would require <em>first</em> a conceptual split and <em>then</em> a genius stroke of reunification.
+</p><p class="zh-translation" lang="zh-CN">压缩的谬误也是哲学中调包手法的底子——你在一种定义下（比如思考思考的能力）论证「意识」，然后把结论套用到另一种定义下的「意识」（比如主体性）上。当然，两者也许是同一样东西，但若果真如此，真正*理解*这一事实将要求*先*做概念上的拆分，*再*来一次统一的天才一击。</p>
+<p>Expanding your map is (I say again) a <em>scientific</em> challenge: part of the art of science, the skill of inquiring into the world. (And of course you cannot solve a scientific challenge by appealing to dictionaries, nor master a complex skill of inquiry by saying “I can define a word any way I like.”) Where you see a single confusing thing, with protean and self-contradictory attributes, it is a good guess that your map is cramming too much into one point—you need to pry it apart and allocate some new buckets. This is not like <em>defining</em> the single thing you see, but it <em>does</em> often follow from figuring out how to talk about the thing without using a single mental handle.
+</p><p class="zh-translation" lang="zh-CN">扩张你的地图（我再说一遍）是一项*科学*挑战：是科学艺术的一部分，是探究世界的技能。（当然，你不能靠诉诸词典来解决科学挑战，也不能靠说「我可以按任何方式定义一个词」来掌握一项复杂的探究技能。）当你看到一个令人困惑的单一事物，具有变化多端且自相矛盾的属性时，一个很好的猜测是：你的地图把太多东西塞进了一个点——你需要把它撬开，分配一些新桶。这不像是在*定义*你看到的那个单一事物，但它*确实*常常来自：弄清楚如何不用单一的心智把手来谈论那个事物。</p>
+<p>So the skill of prying apart the map is linked to the <a class="wikilink" href="Replace-The-Symbol-With-The-Substance.html">rationalist version of Taboo</a>, and to the wise use of words; because words often represent the points on our map, the labels under which we file our propositions and the buckets into which we drop our information. Avoiding a single word, or allocating new ones, is often part of the skill of expanding the map.
+</p><p class="zh-translation" lang="zh-CN">所以，撬开地图的技能与<a href="Replace-The-Symbol-With-The-Substance.html">理性主义版本的 Taboo</a>相关联，也与明智地使用词语相关联；因为词语常常代表我们地图上的点、我们归档命题所用的标签、我们投放信息所用的桶。避开单个词，或分配新词，常常是扩张地图这项技能的一部分。</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/nw/fallacies_of_compression#comments" rel="nofollow" title="View Less Wrong discussion thread for “Fallacies of Compression”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Replace-The-Symbol-With-The-Substance.html">Replace the Symbol with the Substance</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-III-The-Machine-In-The-Ghost.html">Book</a>
+</p>
+<p><a class="wikilink" href="A-Humans-Guide-To-Words-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Categorizing-Has-Consequences.html">Categorizing Has Consequences</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

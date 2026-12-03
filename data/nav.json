@@ -1,0 +1,3433 @@
+{
+ "books": [
+  {
+   "slug": "Book-I-Map-And-Territory",
+   "title": "Book I: Map and Territory | Rationality: From AI to Zombies",
+   "sequences": [
+    {
+     "slug": "Predictably-Wrong-Sequence",
+     "title": "Predictably Wrong",
+     "articles": [
+      "What-Do-I-Mean-By-Rationality",
+      "Feeling-Rational",
+      "Why-Truth-And",
+      "Whats-A-Bias-Again",
+      "Availability",
+      "Burdensome-Details",
+      "Planning-Fallacy",
+      "Illusion-Of-Transparency-Why-No-One-Understands-You",
+      "Expecting-Short-Inferential-Distances",
+      "The-Lens-That-Sees-Its-Own-Flaws"
+     ]
+    },
+    {
+     "slug": "Fake-Beliefs-Sequence",
+     "title": "Fake Beliefs",
+     "articles": [
+      "Making-Beliefs-Pay-Rent-In-Anticipated-Experiences",
+      "A-Fable-Of-Science-And-Politics",
+      "Belief-In-Belief",
+      "Bayesian-Judo",
+      "Pretending-To-Be-Wise",
+      "Religions-Claim-To-Be-Non-Disprovable",
+      "Professing-And-Cheering",
+      "Belief-As-Attire",
+      "Applause-Lights"
+     ]
+    },
+    {
+     "slug": "Noticing-Confusion-Sequence",
+     "title": "Noticing Confusion",
+     "articles": [
+      "Focus-Your-Uncertainty",
+      "What-Is-Evidence",
+      "Scientific-Evidence-Legal-Evidence-Rational-Evidence",
+      "How-Much-Evidence-Does-It-Take",
+      "Einsteins-Arrogance",
+      "Occams-Razor",
+      "Your-Strength-As-A-Rationalist",
+      "Absence-Of-Evidence-Is-Evidence-Of-Absence",
+      "Conservation-Of-Expected-Evidence",
+      "Hindsight-Devalues-Science"
+     ]
+    },
+    {
+     "slug": "Mysterious-Answers-Sequence",
+     "title": "Mysterious Answers",
+     "articles": [
+      "Fake-Explanations",
+      "Guessing-The-Teachers-Password",
+      "Science-As-Attire",
+      "Fake-Causality",
+      "Semantic-Stopsigns",
+      "Mysterious-Answers-To-Mysterious-Questions",
+      "The-Futility-Of-Emergence",
+      "Say-Not-Complexity",
+      "Positive-Bias-Look-Into-The-Dark",
+      "Lawful-Uncertainty",
+      "My-Wild-And-Reckless-Youth",
+      "Failing-To-Learn-From-History",
+      "Making-History-Available",
+      "Explain-Worship-Ignore",
+      "Science-As-Curiosity-Stopper",
+      "Truly-Part-Of-You"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "Book-II-How-To-Actually-Change-Your-Mind",
+   "title": "Book II: How to Actually Change Your Mind | Rationality: From AI to Zombies",
+   "sequences": [
+    {
+     "slug": "Overly-Convenient-Excuses-Sequence",
+     "title": "Overly Convenient Excuses",
+     "articles": [
+      "The-Proper-Use-Of-Humility",
+      "The-Third-Alternative",
+      "Lotteries-A-Waste-Of-Hope",
+      "New-Improved-Lottery",
+      "But-Theres-Still-A-Chance-Right",
+      "The-Fallacy-Of-Gray",
+      "Absolute-Authority",
+      "How-To-Convince-Me-That-Two-Plus-Two-Equals-Three",
+      "Infinite-Certainty",
+      "Zero-And-One-Are-Not-Probabilities",
+      "Your-Rationality-Is-My-Business"
+     ]
+    },
+    {
+     "slug": "Politics-And-Rationality-Sequence",
+     "title": "Politics and Rationality",
+     "articles": [
+      "Politics-Is-The-Mind-Killer",
+      "Policy-Debates-Should-Not-Appear-One-Sided",
+      "The-Scales-Of-Justice-The-Notebook-Of-Rationality",
+      "Correspondence-Bias",
+      "Are-Your-Enemies-Innately-Evil",
+      "Reversed-Stupidity-Is-Not-Intelligence",
+      "Argument-Screens-Off-Authority",
+      "Hug-The-Query",
+      "Rationality-And-The-English-Language",
+      "Human-Evil-And-Muddled-Thinking"
+     ]
+    },
+    {
+     "slug": "Against-Rationalization-Sequence",
+     "title": "Against Rationalization",
+     "articles": [
+      "Knowing-About-Biases-Can-Hurt-People",
+      "Update-Yourself-Incrementally",
+      "One-Argument-Against-An-Army",
+      "The-Bottom-Line",
+      "What-Evidence-Filtered-Evidence",
+      "Rationalization",
+      "A-Rational-Argument",
+      "Avoiding-Your-Beliefs-Real-Weak-Points",
+      "Motivated-Stopping-And-Motivated-Continuation",
+      "Fake-Justification",
+      "Is-That-Your-True-Rejection",
+      "Entangled-Truths-Contagious-Lies",
+      "Of-Lies-And-Black-Swan-Blowups",
+      "Dark-Side-Epistemology"
+     ]
+    },
+    {
+     "slug": "Against-Doublethink-Sequence",
+     "title": "Against Doublethink",
+     "articles": [
+      "Singlethink",
+      "Doublethink-Choosing-To-Be-Biased",
+      "No-Really-Ive-Deceived-Myself",
+      "Belief-In-Self-Deception",
+      "Moores-Paradox",
+      "Dont-Believe-Youll-Self-Deceive"
+     ]
+    },
+    {
+     "slug": "Seeing-With-Fresh-Eyes-Sequence",
+     "title": "Seeing with Fresh Eyes",
+     "articles": [
+      "Anchoring-And-Adjustment",
+      "Priming-And-Contamination",
+      "Do-We-Believe-Everything-Were-Told",
+      "Cached-Thoughts",
+      "The-Outside-The-Box-Box",
+      "Original-Seeing",
+      "Stranger-Than-History",
+      "The-Logical-Fallacy-Of-Generalization-From-Fictional-Evidence",
+      "The-Virtue-Of-Narrowness",
+      "How-To-Seem-And-Be-Deep",
+      "We-Change-Our-Minds-Less-Often-Than-We-Think",
+      "Hold-Off-On-Proposing-Solutions",
+      "The-Genetic-Fallacy"
+     ]
+    },
+    {
+     "slug": "Death-Spirals-Sequence",
+     "title": "Death Spirals",
+     "articles": [
+      "The-Affect-Heuristic",
+      "Evaluability-And-Cheap-Holiday-Shopping",
+      "Unbounded-Scales-Huge-Jury-Awards-And-Futurism",
+      "The-Halo-Effect",
+      "Superhero-Bias",
+      "Mere-Messiahs",
+      "Affective-Death-Spirals",
+      "Resist-The-Happy-Death-Spiral",
+      "Uncritical-Supercriticality",
+      "Evaporative-Cooling-Of-Group-Beliefs",
+      "When-None-Dare-Urge-Restraint",
+      "The-Robbers-Cave-Experiment",
+      "Every-Cause-Wants-To-Be-A-Cult",
+      "Guardians-Of-The-Truth",
+      "Guardians-Of-The-Gene-Pool",
+      "Guardians-Of-Ayn-Rand",
+      "Two-Cult-Koans",
+      "Aschs-Conformity-Experiment",
+      "On-Expressing-Your-Concerns",
+      "Lonely-Dissent",
+      "Cultish-Countercultishness"
+     ]
+    },
+    {
+     "slug": "Letting-Go-Sequence",
+     "title": "Letting Go",
+     "articles": [
+      "The-Importance-Of-Saying-Oops",
+      "The-Crackpot-Offer",
+      "Just-Lose-Hope-Already",
+      "The-Proper-Use-Of-Doubt",
+      "You-Can-Face-Reality",
+      "The-Meditation-On-Curiosity",
+      "No-One-Can-Exempt-You-From-Rationalitys-Laws",
+      "Leave-A-Line-Of-Retreat",
+      "Crisis-Of-Faith",
+      "The-Ritual"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "Book-III-The-Machine-In-The-Ghost",
+   "title": "Book III: The Machine in the Ghost | Rationality: From AI to Zombies",
+   "sequences": [
+    {
+     "slug": "The-Simple-Math-Of-Evolution-Sequence",
+     "title": "The Simple Math of Evolution",
+     "articles": [
+      "An-Alien-God",
+      "The-Wonder-Of-Evolution",
+      "Evolutions-Are-Stupid-But-Work-Anyway",
+      "No-Evolutions-For-Corporations-Or-Nanodevices",
+      "Evolving-To-Extinction",
+      "The-Tragedy-Of-Group-Selectionism",
+      "Fake-Optimization-Criteria",
+      "Adaptation-Executers-Not-Fitness-Maximizers",
+      "Evolutionary-Psychology",
+      "An-Especially-Elegant-Evolutionary-Psychology-Experiment",
+      "Superstimuli-And-The-Collapse-Of-Western-Civilization",
+      "Thou-Art-Godshatter"
+     ]
+    },
+    {
+     "slug": "Fragile-Purposes-Sequence",
+     "title": "Fragile Purposes",
+     "articles": [
+      "Belief-In-Intelligence",
+      "Humans-In-Funny-Suits",
+      "Optimization-And-The-Intelligence-Explosion",
+      "Ghosts-In-The-Machine",
+      "Artificial-Addition",
+      "Terminal-Values-And-Instrumental-Values",
+      "Leaky-Generalizations",
+      "The-Hidden-Complexity-Of-Wishes",
+      "Anthropomorphic-Optimism",
+      "Lost-Purposes"
+     ]
+    },
+    {
+     "slug": "A-Humans-Guide-To-Words-Sequence",
+     "title": "A Human’s Guide to Words",
+     "articles": [
+      "The-Parable-Of-The-Dagger",
+      "The-Parable-Of-Hemlock",
+      "Words-As-Hidden-Inferences",
+      "Extensions-And-Intensions",
+      "Similarity-Clusters",
+      "Typicality-And-Asymmetrical-Similarity",
+      "The-Cluster-Structure-Of-Thingspace",
+      "Disguised-Queries",
+      "Neural-Categories",
+      "How-An-Algorithm-Feels-From-Inside",
+      "Disputing-Definitions",
+      "Feel-The-Meaning",
+      "The-Argument-From-Common-Usage",
+      "Empty-Labels",
+      "Taboo-Your-Words",
+      "Replace-The-Symbol-With-The-Substance",
+      "Fallacies-Of-Compression",
+      "Categorizing-Has-Consequences",
+      "Sneaking-In-Connotations",
+      "Arguing-By-Definition",
+      "Where-To-Draw-The-Boundary",
+      "Entropy-And-Short-Codes",
+      "Mutual-Information-And-Density-In-Thingspace",
+      "Superexponential-Conceptspace-And-Simple-Words",
+      "Conditional-Independence-And-Naive-Bayes",
+      "Words-As-Mental-Paintbrush-Handles",
+      "Variable-Question-Fallacies",
+      "Thirty-Seven-Ways-That-Words-Can-Be-Wrong"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "Book-IV-Mere-Reality",
+   "title": "Book IV: Mere Reality | Rationality: From AI to Zombies",
+   "sequences": [
+    {
+     "slug": "Lawful-Truth-Sequence",
+     "title": "Lawful Truth",
+     "articles": [
+      "Universal-Fire",
+      "Universal-Law",
+      "Is-Reality-Ugly",
+      "Beautiful-Probability",
+      "Outside-The-Laboratory",
+      "The-Second-Law-Of-Thermodynamics-And-Engines-Of-Cognition",
+      "Perpetual-Motion-Beliefs",
+      "Searching-For-Bayes-Structure"
+     ]
+    },
+    {
+     "slug": "Reductionism-101-Sequence",
+     "title": "Reductionism 101",
+     "articles": [
+      "Dissolving-The-Question",
+      "Wrong-Questions",
+      "Righting-A-Wrong-Question",
+      "Mind-Projection-Fallacy",
+      "Probability-Is-In-The-Mind",
+      "The-Quotation-Is-Not-The-Referent",
+      "Qualitatively-Confused",
+      "Think-Like-Reality",
+      "Chaotic-Inversion",
+      "Reductionism",
+      "Explaining-Vs-Explaining-Away",
+      "Fake-Reductionism",
+      "Savannah-Poets"
+     ]
+    },
+    {
+     "slug": "Joy-In-The-Merely-Real-Sequence",
+     "title": "Joy in the Merely Real",
+     "articles": [
+      "Joy-In-The-Merely-Real",
+      "Joy-In-Discovery",
+      "Bind-Yourself-To-Reality",
+      "If-You-Demand-Magic-Magic-Wont-Help",
+      "Mundane-Magic",
+      "The-Beauty-Of-Settled-Science",
+      "Amazing-Breakthrough-Day-April-First",
+      "Is-Humanism-A-Religion-Substitute",
+      "Scarcity",
+      "The-Sacred-Mundane",
+      "To-Spread-Science-Keep-It-Secret",
+      "Initiation-Ceremony"
+     ]
+    },
+    {
+     "slug": "Physicalism-201-Sequence",
+     "title": "Physicalism 201",
+     "articles": [
+      "Hand-Vs-Fingers",
+      "Angry-Atoms",
+      "Heat-Vs-Motion",
+      "Brain-Breakthrough-Its-Made-Of-Neurons",
+      "When-Anthropomorphism-Became-Stupid",
+      "A-Priori",
+      "Reductive-Reference",
+      "Zombies-Zombies",
+      "Zombie-Responses",
+      "The-Generalized-Anti-Zombie-Principle",
+      "Gazp-Vs-Glut",
+      "Belief-In-The-Implied-Invisible",
+      "Zombies-The-Movie",
+      "Excluding-The-Supernatural",
+      "Psychic-Powers"
+     ]
+    },
+    {
+     "slug": "Quantum-Physics-And-Many-Worlds-Sequence",
+     "title": "Quantum Physics and Many Worlds",
+     "articles": [
+      "Quantum-Explanations",
+      "Configurations-And-Amplitude",
+      "Joint-Configurations",
+      "Distinct-Configurations",
+      "Collapse-Postulates",
+      "Decoherence-Is-Simple",
+      "Decoherence-Is-Falsifiable-And-Testable",
+      "Privileging-The-Hypothesis",
+      "Living-In-Many-Worlds",
+      "Quantum-Non-Realism",
+      "If-Many-Worlds-Had-Come-First",
+      "Where-Philosophy-Meets-Science",
+      "Thou-Art-Physics",
+      "Many-Worlds-One-Best-Guess"
+     ]
+    },
+    {
+     "slug": "Science-And-Rationality-Sequence",
+     "title": "Science and Rationality",
+     "articles": [
+      "The-Failures-Of-Eld-Science",
+      "The-Dilemma-Science-Or-Bayes",
+      "Science-Doesnt-Trust-Your-Rationality",
+      "When-Science-Cant-Help",
+      "Science-Isnt-Strict-Enough",
+      "Do-Scientists-Already-Know-This-Stuff",
+      "No-Safe-Defense-Not-Even-Science",
+      "Changing-The-Definition-Of-Science",
+      "Faster-Than-Science",
+      "Einsteins-Speed",
+      "That-Alien-Message",
+      "My-Childhood-Role-Model",
+      "Einsteins-Superpowers",
+      "Class-Project"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "Book-V-Mere-Goodness",
+   "title": "Book V: Mere Goodness | Rationality: From AI to Zombies",
+   "sequences": [
+    {
+     "slug": "Fake-Preferences-Sequence",
+     "title": "Fake Preferences",
+     "articles": [
+      "Not-For-The-Sake-Of-Happiness-Alone",
+      "Fake-Selfishness",
+      "Fake-Morality",
+      "Fake-Utility-Functions",
+      "Detached-Lever-Fallacy",
+      "Dreams-Of-AI-Design",
+      "The-Design-Space-Of-Minds-In-General"
+     ]
+    },
+    {
+     "slug": "Value-Theory-Sequence",
+     "title": "Value Theory",
+     "articles": [
+      "Where-Recursive-Justification-Hits-Bottom",
+      "My-Kind-Of-Reflection",
+      "No-Universally-Compelling-Arguments",
+      "Created-Already-In-Motion",
+      "Sorting-Pebbles-Into-Correct-Heaps",
+      "Two-Place-And-One-Place-Words",
+      "What-Would-You-Do-Without-Morality",
+      "Changing-Your-Metaethics",
+      "Could-Anything-Be-Right",
+      "Morality-As-Fixed-Computation",
+      "Magical-Categories",
+      "The-True-Prisoners-Dilemma",
+      "Sympathetic-Minds",
+      "High-Challenge",
+      "Serious-Stories",
+      "Value-Is-Fragile",
+      "The-Gift-We-Give-To-Tomorrow"
+     ]
+    },
+    {
+     "slug": "Quantified-Humanism-Sequence",
+     "title": "Quantified Humanism",
+     "articles": [
+      "Scope-Insensitivity",
+      "One-Life-Against-The-World",
+      "The-Allais-Paradox",
+      "Zut-Allais",
+      "Feeling-Moral",
+      "The-Intuitions-Behind-Utilitarianism",
+      "Ends-Dont-Justify-Means-Among-Humans",
+      "Ethical-Injunctions",
+      "Something-To-Protect",
+      "When-Not-To-Use-Probabilities",
+      "Newcombs-Problem-And-Regret-Of-Rationality"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "Book-VI-Becoming-Stronger",
+   "title": "Book VI: Becoming Stronger | Rationality: From AI to Zombies",
+   "sequences": [
+    {
+     "slug": "Yudkowskys-Coming-Of-Age-Sequence",
+     "title": "Yudkowsky’s Coming of Age",
+     "articles": [
+      "My-Childhood-Death-Spiral",
+      "My-Best-And-Worst-Mistake",
+      "Raised-In-Technophilia",
+      "A-Prodigy-Of-Refutation",
+      "The-Sheer-Folly-Of-Callow-Youth",
+      "That-Tiny-Note-Of-Discord",
+      "Fighting-A-Rearguard-Action-Against-The-Truth",
+      "My-Naturalistic-Awakening",
+      "The-Level-Above-Mine",
+      "The-Magnitude-Of-His-Own-Folly",
+      "Beyond-The-Reach-Of-God",
+      "My-Bayesian-Enlightenment"
+     ]
+    },
+    {
+     "slug": "Challenging-The-Difficult-Sequence",
+     "title": "Challenging the Difficult",
+     "articles": [
+      "Tsuyoku-Naritai-I-Want-To-Become-Stronger",
+      "Tsuyoku-Vs-The-Egalitarian-Instinct",
+      "Trying-To-Try",
+      "Use-The-Try-Harder-Luke",
+      "On-Doing-The-Impossible",
+      "Make-An-Extraordinary-Effort",
+      "Shut-Up-And-Do-The-Impossible",
+      "Final-Words"
+     ]
+    },
+    {
+     "slug": "The-Craft-And-The-Community-Sequence",
+     "title": "The Craft and the Community",
+     "articles": [
+      "Raising-The-Sanity-Waterline",
+      "A-Sense-That-More-Is-Possible",
+      "Epistemic-Viciousness",
+      "Schools-Proliferating-Without-Evidence",
+      "Three-Levels-Of-Rationality-Verification",
+      "Why-Our-Kind-Cant-Cooperate",
+      "Tolerate-Tolerance",
+      "Your-Price-For-Joining",
+      "Can-Humanism-Match-Religions-Output",
+      "Church-Vs-Taskforce",
+      "Rationality-Common-Interest-Of-Many-Causes",
+      "Helpless-Individuals",
+      "Money-The-Unit-Of-Caring",
+      "Purchase-Fuzzies-And-Utilons-Separately",
+      "Bystander-Apathy",
+      "Collective-Apathy-And-The-Internet",
+      "Incremental-Progress-And-The-Valley",
+      "Bayesians-Vs-Barbarians",
+      "Beware-Of-Other-Optimizing",
+      "Practical-Advice-Backed-By-Deep-Theories",
+      "The-Sin-Of-Underconfidence",
+      "Go-Forth-And-Create-The-Art"
+     ]
+    }
+   ]
+  }
+ ],
+ "order": [
+  {
+   "slug": "_",
+   "role": "preface",
+   "prev": null,
+   "next": "Biases-An-Introduction"
+  },
+  {
+   "slug": "Biases-An-Introduction",
+   "role": "preface",
+   "prev": "_",
+   "next": "Predictably-Wrong-Sequence"
+  },
+  {
+   "slug": "Predictably-Wrong-Sequence",
+   "role": "sequence",
+   "book": "Book-I-Map-And-Territory",
+   "seq_title": "Predictably Wrong",
+   "prev": "Biases-An-Introduction",
+   "next": "What-Do-I-Mean-By-Rationality"
+  },
+  {
+   "slug": "What-Do-I-Mean-By-Rationality",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "Predictably-Wrong-Sequence",
+   "next": "Feeling-Rational"
+  },
+  {
+   "slug": "Feeling-Rational",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "What-Do-I-Mean-By-Rationality",
+   "next": "Why-Truth-And"
+  },
+  {
+   "slug": "Why-Truth-And",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "Feeling-Rational",
+   "next": "Whats-A-Bias-Again"
+  },
+  {
+   "slug": "Whats-A-Bias-Again",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "Why-Truth-And",
+   "next": "Availability"
+  },
+  {
+   "slug": "Availability",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "Whats-A-Bias-Again",
+   "next": "Burdensome-Details"
+  },
+  {
+   "slug": "Burdensome-Details",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "Availability",
+   "next": "Planning-Fallacy"
+  },
+  {
+   "slug": "Planning-Fallacy",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "Burdensome-Details",
+   "next": "Illusion-Of-Transparency-Why-No-One-Understands-You"
+  },
+  {
+   "slug": "Illusion-Of-Transparency-Why-No-One-Understands-You",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "Planning-Fallacy",
+   "next": "Expecting-Short-Inferential-Distances"
+  },
+  {
+   "slug": "Expecting-Short-Inferential-Distances",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "Illusion-Of-Transparency-Why-No-One-Understands-You",
+   "next": "The-Lens-That-Sees-Its-Own-Flaws"
+  },
+  {
+   "slug": "The-Lens-That-Sees-Its-Own-Flaws",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Predictably-Wrong-Sequence",
+   "prev": "Expecting-Short-Inferential-Distances",
+   "next": "Fake-Beliefs-Sequence"
+  },
+  {
+   "slug": "Fake-Beliefs-Sequence",
+   "role": "sequence",
+   "book": "Book-I-Map-And-Territory",
+   "seq_title": "Fake Beliefs",
+   "prev": "The-Lens-That-Sees-Its-Own-Flaws",
+   "next": "Making-Beliefs-Pay-Rent-In-Anticipated-Experiences"
+  },
+  {
+   "slug": "Making-Beliefs-Pay-Rent-In-Anticipated-Experiences",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Fake-Beliefs-Sequence",
+   "prev": "Fake-Beliefs-Sequence",
+   "next": "A-Fable-Of-Science-And-Politics"
+  },
+  {
+   "slug": "A-Fable-Of-Science-And-Politics",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Fake-Beliefs-Sequence",
+   "prev": "Making-Beliefs-Pay-Rent-In-Anticipated-Experiences",
+   "next": "Belief-In-Belief"
+  },
+  {
+   "slug": "Belief-In-Belief",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Fake-Beliefs-Sequence",
+   "prev": "A-Fable-Of-Science-And-Politics",
+   "next": "Bayesian-Judo"
+  },
+  {
+   "slug": "Bayesian-Judo",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Fake-Beliefs-Sequence",
+   "prev": "Belief-In-Belief",
+   "next": "Pretending-To-Be-Wise"
+  },
+  {
+   "slug": "Pretending-To-Be-Wise",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Fake-Beliefs-Sequence",
+   "prev": "Bayesian-Judo",
+   "next": "Religions-Claim-To-Be-Non-Disprovable"
+  },
+  {
+   "slug": "Religions-Claim-To-Be-Non-Disprovable",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Fake-Beliefs-Sequence",
+   "prev": "Pretending-To-Be-Wise",
+   "next": "Professing-And-Cheering"
+  },
+  {
+   "slug": "Professing-And-Cheering",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Fake-Beliefs-Sequence",
+   "prev": "Religions-Claim-To-Be-Non-Disprovable",
+   "next": "Belief-As-Attire"
+  },
+  {
+   "slug": "Belief-As-Attire",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Fake-Beliefs-Sequence",
+   "prev": "Professing-And-Cheering",
+   "next": "Applause-Lights"
+  },
+  {
+   "slug": "Applause-Lights",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Fake-Beliefs-Sequence",
+   "prev": "Belief-As-Attire",
+   "next": "Noticing-Confusion-Sequence"
+  },
+  {
+   "slug": "Noticing-Confusion-Sequence",
+   "role": "sequence",
+   "book": "Book-I-Map-And-Territory",
+   "seq_title": "Noticing Confusion",
+   "prev": "Applause-Lights",
+   "next": "Focus-Your-Uncertainty"
+  },
+  {
+   "slug": "Focus-Your-Uncertainty",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "Noticing-Confusion-Sequence",
+   "next": "What-Is-Evidence"
+  },
+  {
+   "slug": "What-Is-Evidence",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "Focus-Your-Uncertainty",
+   "next": "Scientific-Evidence-Legal-Evidence-Rational-Evidence"
+  },
+  {
+   "slug": "Scientific-Evidence-Legal-Evidence-Rational-Evidence",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "What-Is-Evidence",
+   "next": "How-Much-Evidence-Does-It-Take"
+  },
+  {
+   "slug": "How-Much-Evidence-Does-It-Take",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "Scientific-Evidence-Legal-Evidence-Rational-Evidence",
+   "next": "Einsteins-Arrogance"
+  },
+  {
+   "slug": "Einsteins-Arrogance",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "How-Much-Evidence-Does-It-Take",
+   "next": "Occams-Razor"
+  },
+  {
+   "slug": "Occams-Razor",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "Einsteins-Arrogance",
+   "next": "Your-Strength-As-A-Rationalist"
+  },
+  {
+   "slug": "Your-Strength-As-A-Rationalist",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "Occams-Razor",
+   "next": "Absence-Of-Evidence-Is-Evidence-Of-Absence"
+  },
+  {
+   "slug": "Absence-Of-Evidence-Is-Evidence-Of-Absence",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "Your-Strength-As-A-Rationalist",
+   "next": "Conservation-Of-Expected-Evidence"
+  },
+  {
+   "slug": "Conservation-Of-Expected-Evidence",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "Absence-Of-Evidence-Is-Evidence-Of-Absence",
+   "next": "Hindsight-Devalues-Science"
+  },
+  {
+   "slug": "Hindsight-Devalues-Science",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Noticing-Confusion-Sequence",
+   "prev": "Conservation-Of-Expected-Evidence",
+   "next": "Mysterious-Answers-Sequence"
+  },
+  {
+   "slug": "Mysterious-Answers-Sequence",
+   "role": "sequence",
+   "book": "Book-I-Map-And-Territory",
+   "seq_title": "Mysterious Answers",
+   "prev": "Hindsight-Devalues-Science",
+   "next": "Fake-Explanations"
+  },
+  {
+   "slug": "Fake-Explanations",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Mysterious-Answers-Sequence",
+   "next": "Guessing-The-Teachers-Password"
+  },
+  {
+   "slug": "Guessing-The-Teachers-Password",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Fake-Explanations",
+   "next": "Science-As-Attire"
+  },
+  {
+   "slug": "Science-As-Attire",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Guessing-The-Teachers-Password",
+   "next": "Fake-Causality"
+  },
+  {
+   "slug": "Fake-Causality",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Science-As-Attire",
+   "next": "Semantic-Stopsigns"
+  },
+  {
+   "slug": "Semantic-Stopsigns",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Fake-Causality",
+   "next": "Mysterious-Answers-To-Mysterious-Questions"
+  },
+  {
+   "slug": "Mysterious-Answers-To-Mysterious-Questions",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Semantic-Stopsigns",
+   "next": "The-Futility-Of-Emergence"
+  },
+  {
+   "slug": "The-Futility-Of-Emergence",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Mysterious-Answers-To-Mysterious-Questions",
+   "next": "Say-Not-Complexity"
+  },
+  {
+   "slug": "Say-Not-Complexity",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "The-Futility-Of-Emergence",
+   "next": "Positive-Bias-Look-Into-The-Dark"
+  },
+  {
+   "slug": "Positive-Bias-Look-Into-The-Dark",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Say-Not-Complexity",
+   "next": "Lawful-Uncertainty"
+  },
+  {
+   "slug": "Lawful-Uncertainty",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Positive-Bias-Look-Into-The-Dark",
+   "next": "My-Wild-And-Reckless-Youth"
+  },
+  {
+   "slug": "My-Wild-And-Reckless-Youth",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Lawful-Uncertainty",
+   "next": "Failing-To-Learn-From-History"
+  },
+  {
+   "slug": "Failing-To-Learn-From-History",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "My-Wild-And-Reckless-Youth",
+   "next": "Making-History-Available"
+  },
+  {
+   "slug": "Making-History-Available",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Failing-To-Learn-From-History",
+   "next": "Explain-Worship-Ignore"
+  },
+  {
+   "slug": "Explain-Worship-Ignore",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Making-History-Available",
+   "next": "Science-As-Curiosity-Stopper"
+  },
+  {
+   "slug": "Science-As-Curiosity-Stopper",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Explain-Worship-Ignore",
+   "next": "Truly-Part-Of-You"
+  },
+  {
+   "slug": "Truly-Part-Of-You",
+   "role": "article",
+   "book": "Book-I-Map-And-Territory",
+   "sequence": "Mysterious-Answers-Sequence",
+   "prev": "Science-As-Curiosity-Stopper",
+   "next": "Overly-Convenient-Excuses-Sequence"
+  },
+  {
+   "slug": "Overly-Convenient-Excuses-Sequence",
+   "role": "sequence",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "seq_title": "Overly Convenient Excuses",
+   "prev": "Truly-Part-Of-You",
+   "next": "The-Proper-Use-Of-Humility"
+  },
+  {
+   "slug": "The-Proper-Use-Of-Humility",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "Overly-Convenient-Excuses-Sequence",
+   "next": "The-Third-Alternative"
+  },
+  {
+   "slug": "The-Third-Alternative",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "The-Proper-Use-Of-Humility",
+   "next": "Lotteries-A-Waste-Of-Hope"
+  },
+  {
+   "slug": "Lotteries-A-Waste-Of-Hope",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "The-Third-Alternative",
+   "next": "New-Improved-Lottery"
+  },
+  {
+   "slug": "New-Improved-Lottery",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "Lotteries-A-Waste-Of-Hope",
+   "next": "But-Theres-Still-A-Chance-Right"
+  },
+  {
+   "slug": "But-Theres-Still-A-Chance-Right",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "New-Improved-Lottery",
+   "next": "The-Fallacy-Of-Gray"
+  },
+  {
+   "slug": "The-Fallacy-Of-Gray",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "But-Theres-Still-A-Chance-Right",
+   "next": "Absolute-Authority"
+  },
+  {
+   "slug": "Absolute-Authority",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "The-Fallacy-Of-Gray",
+   "next": "How-To-Convince-Me-That-Two-Plus-Two-Equals-Three"
+  },
+  {
+   "slug": "How-To-Convince-Me-That-Two-Plus-Two-Equals-Three",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "Absolute-Authority",
+   "next": "Infinite-Certainty"
+  },
+  {
+   "slug": "Infinite-Certainty",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "How-To-Convince-Me-That-Two-Plus-Two-Equals-Three",
+   "next": "Zero-And-One-Are-Not-Probabilities"
+  },
+  {
+   "slug": "Zero-And-One-Are-Not-Probabilities",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "Infinite-Certainty",
+   "next": "Your-Rationality-Is-My-Business"
+  },
+  {
+   "slug": "Your-Rationality-Is-My-Business",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Overly-Convenient-Excuses-Sequence",
+   "prev": "Zero-And-One-Are-Not-Probabilities",
+   "next": "Politics-And-Rationality-Sequence"
+  },
+  {
+   "slug": "Politics-And-Rationality-Sequence",
+   "role": "sequence",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "seq_title": "Politics and Rationality",
+   "prev": "Your-Rationality-Is-My-Business",
+   "next": "Politics-Is-The-Mind-Killer"
+  },
+  {
+   "slug": "Politics-Is-The-Mind-Killer",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "Politics-And-Rationality-Sequence",
+   "next": "Policy-Debates-Should-Not-Appear-One-Sided"
+  },
+  {
+   "slug": "Policy-Debates-Should-Not-Appear-One-Sided",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "Politics-Is-The-Mind-Killer",
+   "next": "The-Scales-Of-Justice-The-Notebook-Of-Rationality"
+  },
+  {
+   "slug": "The-Scales-Of-Justice-The-Notebook-Of-Rationality",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "Policy-Debates-Should-Not-Appear-One-Sided",
+   "next": "Correspondence-Bias"
+  },
+  {
+   "slug": "Correspondence-Bias",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "The-Scales-Of-Justice-The-Notebook-Of-Rationality",
+   "next": "Are-Your-Enemies-Innately-Evil"
+  },
+  {
+   "slug": "Are-Your-Enemies-Innately-Evil",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "Correspondence-Bias",
+   "next": "Reversed-Stupidity-Is-Not-Intelligence"
+  },
+  {
+   "slug": "Reversed-Stupidity-Is-Not-Intelligence",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "Are-Your-Enemies-Innately-Evil",
+   "next": "Argument-Screens-Off-Authority"
+  },
+  {
+   "slug": "Argument-Screens-Off-Authority",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "Reversed-Stupidity-Is-Not-Intelligence",
+   "next": "Hug-The-Query"
+  },
+  {
+   "slug": "Hug-The-Query",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "Argument-Screens-Off-Authority",
+   "next": "Rationality-And-The-English-Language"
+  },
+  {
+   "slug": "Rationality-And-The-English-Language",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "Hug-The-Query",
+   "next": "Human-Evil-And-Muddled-Thinking"
+  },
+  {
+   "slug": "Human-Evil-And-Muddled-Thinking",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Politics-And-Rationality-Sequence",
+   "prev": "Rationality-And-The-English-Language",
+   "next": "Against-Rationalization-Sequence"
+  },
+  {
+   "slug": "Against-Rationalization-Sequence",
+   "role": "sequence",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "seq_title": "Against Rationalization",
+   "prev": "Human-Evil-And-Muddled-Thinking",
+   "next": "Knowing-About-Biases-Can-Hurt-People"
+  },
+  {
+   "slug": "Knowing-About-Biases-Can-Hurt-People",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Against-Rationalization-Sequence",
+   "next": "Update-Yourself-Incrementally"
+  },
+  {
+   "slug": "Update-Yourself-Incrementally",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Knowing-About-Biases-Can-Hurt-People",
+   "next": "One-Argument-Against-An-Army"
+  },
+  {
+   "slug": "One-Argument-Against-An-Army",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Update-Yourself-Incrementally",
+   "next": "The-Bottom-Line"
+  },
+  {
+   "slug": "The-Bottom-Line",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "One-Argument-Against-An-Army",
+   "next": "What-Evidence-Filtered-Evidence"
+  },
+  {
+   "slug": "What-Evidence-Filtered-Evidence",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "The-Bottom-Line",
+   "next": "Rationalization"
+  },
+  {
+   "slug": "Rationalization",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "What-Evidence-Filtered-Evidence",
+   "next": "A-Rational-Argument"
+  },
+  {
+   "slug": "A-Rational-Argument",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Rationalization",
+   "next": "Avoiding-Your-Beliefs-Real-Weak-Points"
+  },
+  {
+   "slug": "Avoiding-Your-Beliefs-Real-Weak-Points",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "A-Rational-Argument",
+   "next": "Motivated-Stopping-And-Motivated-Continuation"
+  },
+  {
+   "slug": "Motivated-Stopping-And-Motivated-Continuation",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Avoiding-Your-Beliefs-Real-Weak-Points",
+   "next": "Fake-Justification"
+  },
+  {
+   "slug": "Fake-Justification",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Motivated-Stopping-And-Motivated-Continuation",
+   "next": "Is-That-Your-True-Rejection"
+  },
+  {
+   "slug": "Is-That-Your-True-Rejection",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Fake-Justification",
+   "next": "Entangled-Truths-Contagious-Lies"
+  },
+  {
+   "slug": "Entangled-Truths-Contagious-Lies",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Is-That-Your-True-Rejection",
+   "next": "Of-Lies-And-Black-Swan-Blowups"
+  },
+  {
+   "slug": "Of-Lies-And-Black-Swan-Blowups",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Entangled-Truths-Contagious-Lies",
+   "next": "Dark-Side-Epistemology"
+  },
+  {
+   "slug": "Dark-Side-Epistemology",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Rationalization-Sequence",
+   "prev": "Of-Lies-And-Black-Swan-Blowups",
+   "next": "Against-Doublethink-Sequence"
+  },
+  {
+   "slug": "Against-Doublethink-Sequence",
+   "role": "sequence",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "seq_title": "Against Doublethink",
+   "prev": "Dark-Side-Epistemology",
+   "next": "Singlethink"
+  },
+  {
+   "slug": "Singlethink",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Doublethink-Sequence",
+   "prev": "Against-Doublethink-Sequence",
+   "next": "Doublethink-Choosing-To-Be-Biased"
+  },
+  {
+   "slug": "Doublethink-Choosing-To-Be-Biased",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Doublethink-Sequence",
+   "prev": "Singlethink",
+   "next": "No-Really-Ive-Deceived-Myself"
+  },
+  {
+   "slug": "No-Really-Ive-Deceived-Myself",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Doublethink-Sequence",
+   "prev": "Doublethink-Choosing-To-Be-Biased",
+   "next": "Belief-In-Self-Deception"
+  },
+  {
+   "slug": "Belief-In-Self-Deception",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Doublethink-Sequence",
+   "prev": "No-Really-Ive-Deceived-Myself",
+   "next": "Moores-Paradox"
+  },
+  {
+   "slug": "Moores-Paradox",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Doublethink-Sequence",
+   "prev": "Belief-In-Self-Deception",
+   "next": "Dont-Believe-Youll-Self-Deceive"
+  },
+  {
+   "slug": "Dont-Believe-Youll-Self-Deceive",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Against-Doublethink-Sequence",
+   "prev": "Moores-Paradox",
+   "next": "Seeing-With-Fresh-Eyes-Sequence"
+  },
+  {
+   "slug": "Seeing-With-Fresh-Eyes-Sequence",
+   "role": "sequence",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "seq_title": "Seeing with Fresh Eyes",
+   "prev": "Dont-Believe-Youll-Self-Deceive",
+   "next": "Anchoring-And-Adjustment"
+  },
+  {
+   "slug": "Anchoring-And-Adjustment",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "Seeing-With-Fresh-Eyes-Sequence",
+   "next": "Priming-And-Contamination"
+  },
+  {
+   "slug": "Priming-And-Contamination",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "Anchoring-And-Adjustment",
+   "next": "Do-We-Believe-Everything-Were-Told"
+  },
+  {
+   "slug": "Do-We-Believe-Everything-Were-Told",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "Priming-And-Contamination",
+   "next": "Cached-Thoughts"
+  },
+  {
+   "slug": "Cached-Thoughts",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "Do-We-Believe-Everything-Were-Told",
+   "next": "The-Outside-The-Box-Box"
+  },
+  {
+   "slug": "The-Outside-The-Box-Box",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "Cached-Thoughts",
+   "next": "Original-Seeing"
+  },
+  {
+   "slug": "Original-Seeing",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "The-Outside-The-Box-Box",
+   "next": "Stranger-Than-History"
+  },
+  {
+   "slug": "Stranger-Than-History",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "Original-Seeing",
+   "next": "The-Logical-Fallacy-Of-Generalization-From-Fictional-Evidence"
+  },
+  {
+   "slug": "The-Logical-Fallacy-Of-Generalization-From-Fictional-Evidence",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "Stranger-Than-History",
+   "next": "The-Virtue-Of-Narrowness"
+  },
+  {
+   "slug": "The-Virtue-Of-Narrowness",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "The-Logical-Fallacy-Of-Generalization-From-Fictional-Evidence",
+   "next": "How-To-Seem-And-Be-Deep"
+  },
+  {
+   "slug": "How-To-Seem-And-Be-Deep",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "The-Virtue-Of-Narrowness",
+   "next": "We-Change-Our-Minds-Less-Often-Than-We-Think"
+  },
+  {
+   "slug": "We-Change-Our-Minds-Less-Often-Than-We-Think",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "How-To-Seem-And-Be-Deep",
+   "next": "Hold-Off-On-Proposing-Solutions"
+  },
+  {
+   "slug": "Hold-Off-On-Proposing-Solutions",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "We-Change-Our-Minds-Less-Often-Than-We-Think",
+   "next": "The-Genetic-Fallacy"
+  },
+  {
+   "slug": "The-Genetic-Fallacy",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Seeing-With-Fresh-Eyes-Sequence",
+   "prev": "Hold-Off-On-Proposing-Solutions",
+   "next": "Death-Spirals-Sequence"
+  },
+  {
+   "slug": "Death-Spirals-Sequence",
+   "role": "sequence",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "seq_title": "Death Spirals",
+   "prev": "The-Genetic-Fallacy",
+   "next": "The-Affect-Heuristic"
+  },
+  {
+   "slug": "The-Affect-Heuristic",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Death-Spirals-Sequence",
+   "next": "Evaluability-And-Cheap-Holiday-Shopping"
+  },
+  {
+   "slug": "Evaluability-And-Cheap-Holiday-Shopping",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "The-Affect-Heuristic",
+   "next": "Unbounded-Scales-Huge-Jury-Awards-And-Futurism"
+  },
+  {
+   "slug": "Unbounded-Scales-Huge-Jury-Awards-And-Futurism",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Evaluability-And-Cheap-Holiday-Shopping",
+   "next": "The-Halo-Effect"
+  },
+  {
+   "slug": "The-Halo-Effect",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Unbounded-Scales-Huge-Jury-Awards-And-Futurism",
+   "next": "Superhero-Bias"
+  },
+  {
+   "slug": "Superhero-Bias",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "The-Halo-Effect",
+   "next": "Mere-Messiahs"
+  },
+  {
+   "slug": "Mere-Messiahs",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Superhero-Bias",
+   "next": "Affective-Death-Spirals"
+  },
+  {
+   "slug": "Affective-Death-Spirals",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Mere-Messiahs",
+   "next": "Resist-The-Happy-Death-Spiral"
+  },
+  {
+   "slug": "Resist-The-Happy-Death-Spiral",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Affective-Death-Spirals",
+   "next": "Uncritical-Supercriticality"
+  },
+  {
+   "slug": "Uncritical-Supercriticality",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Resist-The-Happy-Death-Spiral",
+   "next": "Evaporative-Cooling-Of-Group-Beliefs"
+  },
+  {
+   "slug": "Evaporative-Cooling-Of-Group-Beliefs",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Uncritical-Supercriticality",
+   "next": "When-None-Dare-Urge-Restraint"
+  },
+  {
+   "slug": "When-None-Dare-Urge-Restraint",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Evaporative-Cooling-Of-Group-Beliefs",
+   "next": "The-Robbers-Cave-Experiment"
+  },
+  {
+   "slug": "The-Robbers-Cave-Experiment",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "When-None-Dare-Urge-Restraint",
+   "next": "Every-Cause-Wants-To-Be-A-Cult"
+  },
+  {
+   "slug": "Every-Cause-Wants-To-Be-A-Cult",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "The-Robbers-Cave-Experiment",
+   "next": "Guardians-Of-The-Truth"
+  },
+  {
+   "slug": "Guardians-Of-The-Truth",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Every-Cause-Wants-To-Be-A-Cult",
+   "next": "Guardians-Of-The-Gene-Pool"
+  },
+  {
+   "slug": "Guardians-Of-The-Gene-Pool",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Guardians-Of-The-Truth",
+   "next": "Guardians-Of-Ayn-Rand"
+  },
+  {
+   "slug": "Guardians-Of-Ayn-Rand",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Guardians-Of-The-Gene-Pool",
+   "next": "Two-Cult-Koans"
+  },
+  {
+   "slug": "Two-Cult-Koans",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Guardians-Of-Ayn-Rand",
+   "next": "Aschs-Conformity-Experiment"
+  },
+  {
+   "slug": "Aschs-Conformity-Experiment",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Two-Cult-Koans",
+   "next": "On-Expressing-Your-Concerns"
+  },
+  {
+   "slug": "On-Expressing-Your-Concerns",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Aschs-Conformity-Experiment",
+   "next": "Lonely-Dissent"
+  },
+  {
+   "slug": "Lonely-Dissent",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "On-Expressing-Your-Concerns",
+   "next": "Cultish-Countercultishness"
+  },
+  {
+   "slug": "Cultish-Countercultishness",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Death-Spirals-Sequence",
+   "prev": "Lonely-Dissent",
+   "next": "Letting-Go-Sequence"
+  },
+  {
+   "slug": "Letting-Go-Sequence",
+   "role": "sequence",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "seq_title": "Letting Go",
+   "prev": "Cultish-Countercultishness",
+   "next": "The-Importance-Of-Saying-Oops"
+  },
+  {
+   "slug": "The-Importance-Of-Saying-Oops",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "Letting-Go-Sequence",
+   "next": "The-Crackpot-Offer"
+  },
+  {
+   "slug": "The-Crackpot-Offer",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "The-Importance-Of-Saying-Oops",
+   "next": "Just-Lose-Hope-Already"
+  },
+  {
+   "slug": "Just-Lose-Hope-Already",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "The-Crackpot-Offer",
+   "next": "The-Proper-Use-Of-Doubt"
+  },
+  {
+   "slug": "The-Proper-Use-Of-Doubt",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "Just-Lose-Hope-Already",
+   "next": "You-Can-Face-Reality"
+  },
+  {
+   "slug": "You-Can-Face-Reality",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "The-Proper-Use-Of-Doubt",
+   "next": "The-Meditation-On-Curiosity"
+  },
+  {
+   "slug": "The-Meditation-On-Curiosity",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "You-Can-Face-Reality",
+   "next": "No-One-Can-Exempt-You-From-Rationalitys-Laws"
+  },
+  {
+   "slug": "No-One-Can-Exempt-You-From-Rationalitys-Laws",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "The-Meditation-On-Curiosity",
+   "next": "Leave-A-Line-Of-Retreat"
+  },
+  {
+   "slug": "Leave-A-Line-Of-Retreat",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "No-One-Can-Exempt-You-From-Rationalitys-Laws",
+   "next": "Crisis-Of-Faith"
+  },
+  {
+   "slug": "Crisis-Of-Faith",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "Leave-A-Line-Of-Retreat",
+   "next": "The-Ritual"
+  },
+  {
+   "slug": "The-Ritual",
+   "role": "article",
+   "book": "Book-II-How-To-Actually-Change-Your-Mind",
+   "sequence": "Letting-Go-Sequence",
+   "prev": "Crisis-Of-Faith",
+   "next": "The-Simple-Math-Of-Evolution-Sequence"
+  },
+  {
+   "slug": "The-Simple-Math-Of-Evolution-Sequence",
+   "role": "sequence",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "seq_title": "The Simple Math of Evolution",
+   "prev": "The-Ritual",
+   "next": "An-Alien-God"
+  },
+  {
+   "slug": "An-Alien-God",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "The-Simple-Math-Of-Evolution-Sequence",
+   "next": "The-Wonder-Of-Evolution"
+  },
+  {
+   "slug": "The-Wonder-Of-Evolution",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "An-Alien-God",
+   "next": "Evolutions-Are-Stupid-But-Work-Anyway"
+  },
+  {
+   "slug": "Evolutions-Are-Stupid-But-Work-Anyway",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "The-Wonder-Of-Evolution",
+   "next": "No-Evolutions-For-Corporations-Or-Nanodevices"
+  },
+  {
+   "slug": "No-Evolutions-For-Corporations-Or-Nanodevices",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "Evolutions-Are-Stupid-But-Work-Anyway",
+   "next": "Evolving-To-Extinction"
+  },
+  {
+   "slug": "Evolving-To-Extinction",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "No-Evolutions-For-Corporations-Or-Nanodevices",
+   "next": "The-Tragedy-Of-Group-Selectionism"
+  },
+  {
+   "slug": "The-Tragedy-Of-Group-Selectionism",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "Evolving-To-Extinction",
+   "next": "Fake-Optimization-Criteria"
+  },
+  {
+   "slug": "Fake-Optimization-Criteria",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "The-Tragedy-Of-Group-Selectionism",
+   "next": "Adaptation-Executers-Not-Fitness-Maximizers"
+  },
+  {
+   "slug": "Adaptation-Executers-Not-Fitness-Maximizers",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "Fake-Optimization-Criteria",
+   "next": "Evolutionary-Psychology"
+  },
+  {
+   "slug": "Evolutionary-Psychology",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "Adaptation-Executers-Not-Fitness-Maximizers",
+   "next": "An-Especially-Elegant-Evolutionary-Psychology-Experiment"
+  },
+  {
+   "slug": "An-Especially-Elegant-Evolutionary-Psychology-Experiment",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "Evolutionary-Psychology",
+   "next": "Superstimuli-And-The-Collapse-Of-Western-Civilization"
+  },
+  {
+   "slug": "Superstimuli-And-The-Collapse-Of-Western-Civilization",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "An-Especially-Elegant-Evolutionary-Psychology-Experiment",
+   "next": "Thou-Art-Godshatter"
+  },
+  {
+   "slug": "Thou-Art-Godshatter",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "The-Simple-Math-Of-Evolution-Sequence",
+   "prev": "Superstimuli-And-The-Collapse-Of-Western-Civilization",
+   "next": "Fragile-Purposes-Sequence"
+  },
+  {
+   "slug": "Fragile-Purposes-Sequence",
+   "role": "sequence",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "seq_title": "Fragile Purposes",
+   "prev": "Thou-Art-Godshatter",
+   "next": "Belief-In-Intelligence"
+  },
+  {
+   "slug": "Belief-In-Intelligence",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "Fragile-Purposes-Sequence",
+   "next": "Humans-In-Funny-Suits"
+  },
+  {
+   "slug": "Humans-In-Funny-Suits",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "Belief-In-Intelligence",
+   "next": "Optimization-And-The-Intelligence-Explosion"
+  },
+  {
+   "slug": "Optimization-And-The-Intelligence-Explosion",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "Humans-In-Funny-Suits",
+   "next": "Ghosts-In-The-Machine"
+  },
+  {
+   "slug": "Ghosts-In-The-Machine",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "Optimization-And-The-Intelligence-Explosion",
+   "next": "Artificial-Addition"
+  },
+  {
+   "slug": "Artificial-Addition",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "Ghosts-In-The-Machine",
+   "next": "Terminal-Values-And-Instrumental-Values"
+  },
+  {
+   "slug": "Terminal-Values-And-Instrumental-Values",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "Artificial-Addition",
+   "next": "Leaky-Generalizations"
+  },
+  {
+   "slug": "Leaky-Generalizations",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "Terminal-Values-And-Instrumental-Values",
+   "next": "The-Hidden-Complexity-Of-Wishes"
+  },
+  {
+   "slug": "The-Hidden-Complexity-Of-Wishes",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "Leaky-Generalizations",
+   "next": "Anthropomorphic-Optimism"
+  },
+  {
+   "slug": "Anthropomorphic-Optimism",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "The-Hidden-Complexity-Of-Wishes",
+   "next": "Lost-Purposes"
+  },
+  {
+   "slug": "Lost-Purposes",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "Fragile-Purposes-Sequence",
+   "prev": "Anthropomorphic-Optimism",
+   "next": "A-Humans-Guide-To-Words-Sequence"
+  },
+  {
+   "slug": "A-Humans-Guide-To-Words-Sequence",
+   "role": "sequence",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "seq_title": "A Human’s Guide to Words",
+   "prev": "Lost-Purposes",
+   "next": "The-Parable-Of-The-Dagger"
+  },
+  {
+   "slug": "The-Parable-Of-The-Dagger",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "A-Humans-Guide-To-Words-Sequence",
+   "next": "The-Parable-Of-Hemlock"
+  },
+  {
+   "slug": "The-Parable-Of-Hemlock",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "The-Parable-Of-The-Dagger",
+   "next": "Words-As-Hidden-Inferences"
+  },
+  {
+   "slug": "Words-As-Hidden-Inferences",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "The-Parable-Of-Hemlock",
+   "next": "Extensions-And-Intensions"
+  },
+  {
+   "slug": "Extensions-And-Intensions",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Words-As-Hidden-Inferences",
+   "next": "Similarity-Clusters"
+  },
+  {
+   "slug": "Similarity-Clusters",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Extensions-And-Intensions",
+   "next": "Typicality-And-Asymmetrical-Similarity"
+  },
+  {
+   "slug": "Typicality-And-Asymmetrical-Similarity",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Similarity-Clusters",
+   "next": "The-Cluster-Structure-Of-Thingspace"
+  },
+  {
+   "slug": "The-Cluster-Structure-Of-Thingspace",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Typicality-And-Asymmetrical-Similarity",
+   "next": "Disguised-Queries"
+  },
+  {
+   "slug": "Disguised-Queries",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "The-Cluster-Structure-Of-Thingspace",
+   "next": "Neural-Categories"
+  },
+  {
+   "slug": "Neural-Categories",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Disguised-Queries",
+   "next": "How-An-Algorithm-Feels-From-Inside"
+  },
+  {
+   "slug": "How-An-Algorithm-Feels-From-Inside",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Neural-Categories",
+   "next": "Disputing-Definitions"
+  },
+  {
+   "slug": "Disputing-Definitions",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "How-An-Algorithm-Feels-From-Inside",
+   "next": "Feel-The-Meaning"
+  },
+  {
+   "slug": "Feel-The-Meaning",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Disputing-Definitions",
+   "next": "The-Argument-From-Common-Usage"
+  },
+  {
+   "slug": "The-Argument-From-Common-Usage",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Feel-The-Meaning",
+   "next": "Empty-Labels"
+  },
+  {
+   "slug": "Empty-Labels",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "The-Argument-From-Common-Usage",
+   "next": "Taboo-Your-Words"
+  },
+  {
+   "slug": "Taboo-Your-Words",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Empty-Labels",
+   "next": "Replace-The-Symbol-With-The-Substance"
+  },
+  {
+   "slug": "Replace-The-Symbol-With-The-Substance",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Taboo-Your-Words",
+   "next": "Fallacies-Of-Compression"
+  },
+  {
+   "slug": "Fallacies-Of-Compression",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Replace-The-Symbol-With-The-Substance",
+   "next": "Categorizing-Has-Consequences"
+  },
+  {
+   "slug": "Categorizing-Has-Consequences",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Fallacies-Of-Compression",
+   "next": "Sneaking-In-Connotations"
+  },
+  {
+   "slug": "Sneaking-In-Connotations",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Categorizing-Has-Consequences",
+   "next": "Arguing-By-Definition"
+  },
+  {
+   "slug": "Arguing-By-Definition",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Sneaking-In-Connotations",
+   "next": "Where-To-Draw-The-Boundary"
+  },
+  {
+   "slug": "Where-To-Draw-The-Boundary",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Arguing-By-Definition",
+   "next": "Entropy-And-Short-Codes"
+  },
+  {
+   "slug": "Entropy-And-Short-Codes",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Where-To-Draw-The-Boundary",
+   "next": "Mutual-Information-And-Density-In-Thingspace"
+  },
+  {
+   "slug": "Mutual-Information-And-Density-In-Thingspace",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Entropy-And-Short-Codes",
+   "next": "Superexponential-Conceptspace-And-Simple-Words"
+  },
+  {
+   "slug": "Superexponential-Conceptspace-And-Simple-Words",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Mutual-Information-And-Density-In-Thingspace",
+   "next": "Conditional-Independence-And-Naive-Bayes"
+  },
+  {
+   "slug": "Conditional-Independence-And-Naive-Bayes",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Superexponential-Conceptspace-And-Simple-Words",
+   "next": "Words-As-Mental-Paintbrush-Handles"
+  },
+  {
+   "slug": "Words-As-Mental-Paintbrush-Handles",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Conditional-Independence-And-Naive-Bayes",
+   "next": "Variable-Question-Fallacies"
+  },
+  {
+   "slug": "Variable-Question-Fallacies",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Words-As-Mental-Paintbrush-Handles",
+   "next": "Thirty-Seven-Ways-That-Words-Can-Be-Wrong"
+  },
+  {
+   "slug": "Thirty-Seven-Ways-That-Words-Can-Be-Wrong",
+   "role": "article",
+   "book": "Book-III-The-Machine-In-The-Ghost",
+   "sequence": "A-Humans-Guide-To-Words-Sequence",
+   "prev": "Variable-Question-Fallacies",
+   "next": "Lawful-Truth-Sequence"
+  },
+  {
+   "slug": "Lawful-Truth-Sequence",
+   "role": "sequence",
+   "book": "Book-IV-Mere-Reality",
+   "seq_title": "Lawful Truth",
+   "prev": "Thirty-Seven-Ways-That-Words-Can-Be-Wrong",
+   "next": "Universal-Fire"
+  },
+  {
+   "slug": "Universal-Fire",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Lawful-Truth-Sequence",
+   "prev": "Lawful-Truth-Sequence",
+   "next": "Universal-Law"
+  },
+  {
+   "slug": "Universal-Law",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Lawful-Truth-Sequence",
+   "prev": "Universal-Fire",
+   "next": "Is-Reality-Ugly"
+  },
+  {
+   "slug": "Is-Reality-Ugly",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Lawful-Truth-Sequence",
+   "prev": "Universal-Law",
+   "next": "Beautiful-Probability"
+  },
+  {
+   "slug": "Beautiful-Probability",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Lawful-Truth-Sequence",
+   "prev": "Is-Reality-Ugly",
+   "next": "Outside-The-Laboratory"
+  },
+  {
+   "slug": "Outside-The-Laboratory",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Lawful-Truth-Sequence",
+   "prev": "Beautiful-Probability",
+   "next": "The-Second-Law-Of-Thermodynamics-And-Engines-Of-Cognition"
+  },
+  {
+   "slug": "The-Second-Law-Of-Thermodynamics-And-Engines-Of-Cognition",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Lawful-Truth-Sequence",
+   "prev": "Outside-The-Laboratory",
+   "next": "Perpetual-Motion-Beliefs"
+  },
+  {
+   "slug": "Perpetual-Motion-Beliefs",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Lawful-Truth-Sequence",
+   "prev": "The-Second-Law-Of-Thermodynamics-And-Engines-Of-Cognition",
+   "next": "Searching-For-Bayes-Structure"
+  },
+  {
+   "slug": "Searching-For-Bayes-Structure",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Lawful-Truth-Sequence",
+   "prev": "Perpetual-Motion-Beliefs",
+   "next": "Reductionism-101-Sequence"
+  },
+  {
+   "slug": "Reductionism-101-Sequence",
+   "role": "sequence",
+   "book": "Book-IV-Mere-Reality",
+   "seq_title": "Reductionism 101",
+   "prev": "Searching-For-Bayes-Structure",
+   "next": "Dissolving-The-Question"
+  },
+  {
+   "slug": "Dissolving-The-Question",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Reductionism-101-Sequence",
+   "next": "Wrong-Questions"
+  },
+  {
+   "slug": "Wrong-Questions",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Dissolving-The-Question",
+   "next": "Righting-A-Wrong-Question"
+  },
+  {
+   "slug": "Righting-A-Wrong-Question",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Wrong-Questions",
+   "next": "Mind-Projection-Fallacy"
+  },
+  {
+   "slug": "Mind-Projection-Fallacy",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Righting-A-Wrong-Question",
+   "next": "Probability-Is-In-The-Mind"
+  },
+  {
+   "slug": "Probability-Is-In-The-Mind",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Mind-Projection-Fallacy",
+   "next": "The-Quotation-Is-Not-The-Referent"
+  },
+  {
+   "slug": "The-Quotation-Is-Not-The-Referent",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Probability-Is-In-The-Mind",
+   "next": "Qualitatively-Confused"
+  },
+  {
+   "slug": "Qualitatively-Confused",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "The-Quotation-Is-Not-The-Referent",
+   "next": "Think-Like-Reality"
+  },
+  {
+   "slug": "Think-Like-Reality",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Qualitatively-Confused",
+   "next": "Chaotic-Inversion"
+  },
+  {
+   "slug": "Chaotic-Inversion",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Think-Like-Reality",
+   "next": "Reductionism"
+  },
+  {
+   "slug": "Reductionism",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Chaotic-Inversion",
+   "next": "Explaining-Vs-Explaining-Away"
+  },
+  {
+   "slug": "Explaining-Vs-Explaining-Away",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Reductionism",
+   "next": "Fake-Reductionism"
+  },
+  {
+   "slug": "Fake-Reductionism",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Explaining-Vs-Explaining-Away",
+   "next": "Savannah-Poets"
+  },
+  {
+   "slug": "Savannah-Poets",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Reductionism-101-Sequence",
+   "prev": "Fake-Reductionism",
+   "next": "Joy-In-The-Merely-Real-Sequence"
+  },
+  {
+   "slug": "Joy-In-The-Merely-Real-Sequence",
+   "role": "sequence",
+   "book": "Book-IV-Mere-Reality",
+   "seq_title": "Joy in the Merely Real",
+   "prev": "Savannah-Poets",
+   "next": "Joy-In-The-Merely-Real"
+  },
+  {
+   "slug": "Joy-In-The-Merely-Real",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "Joy-In-The-Merely-Real-Sequence",
+   "next": "Joy-In-Discovery"
+  },
+  {
+   "slug": "Joy-In-Discovery",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "Joy-In-The-Merely-Real",
+   "next": "Bind-Yourself-To-Reality"
+  },
+  {
+   "slug": "Bind-Yourself-To-Reality",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "Joy-In-Discovery",
+   "next": "If-You-Demand-Magic-Magic-Wont-Help"
+  },
+  {
+   "slug": "If-You-Demand-Magic-Magic-Wont-Help",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "Bind-Yourself-To-Reality",
+   "next": "Mundane-Magic"
+  },
+  {
+   "slug": "Mundane-Magic",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "If-You-Demand-Magic-Magic-Wont-Help",
+   "next": "The-Beauty-Of-Settled-Science"
+  },
+  {
+   "slug": "The-Beauty-Of-Settled-Science",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "Mundane-Magic",
+   "next": "Amazing-Breakthrough-Day-April-First"
+  },
+  {
+   "slug": "Amazing-Breakthrough-Day-April-First",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "The-Beauty-Of-Settled-Science",
+   "next": "Is-Humanism-A-Religion-Substitute"
+  },
+  {
+   "slug": "Is-Humanism-A-Religion-Substitute",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "Amazing-Breakthrough-Day-April-First",
+   "next": "Scarcity"
+  },
+  {
+   "slug": "Scarcity",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "Is-Humanism-A-Religion-Substitute",
+   "next": "The-Sacred-Mundane"
+  },
+  {
+   "slug": "The-Sacred-Mundane",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "Scarcity",
+   "next": "To-Spread-Science-Keep-It-Secret"
+  },
+  {
+   "slug": "To-Spread-Science-Keep-It-Secret",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "The-Sacred-Mundane",
+   "next": "Initiation-Ceremony"
+  },
+  {
+   "slug": "Initiation-Ceremony",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Joy-In-The-Merely-Real-Sequence",
+   "prev": "To-Spread-Science-Keep-It-Secret",
+   "next": "Physicalism-201-Sequence"
+  },
+  {
+   "slug": "Physicalism-201-Sequence",
+   "role": "sequence",
+   "book": "Book-IV-Mere-Reality",
+   "seq_title": "Physicalism 201",
+   "prev": "Initiation-Ceremony",
+   "next": "Hand-Vs-Fingers"
+  },
+  {
+   "slug": "Hand-Vs-Fingers",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Physicalism-201-Sequence",
+   "next": "Angry-Atoms"
+  },
+  {
+   "slug": "Angry-Atoms",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Hand-Vs-Fingers",
+   "next": "Heat-Vs-Motion"
+  },
+  {
+   "slug": "Heat-Vs-Motion",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Angry-Atoms",
+   "next": "Brain-Breakthrough-Its-Made-Of-Neurons"
+  },
+  {
+   "slug": "Brain-Breakthrough-Its-Made-Of-Neurons",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Heat-Vs-Motion",
+   "next": "When-Anthropomorphism-Became-Stupid"
+  },
+  {
+   "slug": "When-Anthropomorphism-Became-Stupid",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Brain-Breakthrough-Its-Made-Of-Neurons",
+   "next": "A-Priori"
+  },
+  {
+   "slug": "A-Priori",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "When-Anthropomorphism-Became-Stupid",
+   "next": "Reductive-Reference"
+  },
+  {
+   "slug": "Reductive-Reference",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "A-Priori",
+   "next": "Zombies-Zombies"
+  },
+  {
+   "slug": "Zombies-Zombies",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Reductive-Reference",
+   "next": "Zombie-Responses"
+  },
+  {
+   "slug": "Zombie-Responses",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Zombies-Zombies",
+   "next": "The-Generalized-Anti-Zombie-Principle"
+  },
+  {
+   "slug": "The-Generalized-Anti-Zombie-Principle",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Zombie-Responses",
+   "next": "Gazp-Vs-Glut"
+  },
+  {
+   "slug": "Gazp-Vs-Glut",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "The-Generalized-Anti-Zombie-Principle",
+   "next": "Belief-In-The-Implied-Invisible"
+  },
+  {
+   "slug": "Belief-In-The-Implied-Invisible",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Gazp-Vs-Glut",
+   "next": "Zombies-The-Movie"
+  },
+  {
+   "slug": "Zombies-The-Movie",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Belief-In-The-Implied-Invisible",
+   "next": "Excluding-The-Supernatural"
+  },
+  {
+   "slug": "Excluding-The-Supernatural",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Zombies-The-Movie",
+   "next": "Psychic-Powers"
+  },
+  {
+   "slug": "Psychic-Powers",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Physicalism-201-Sequence",
+   "prev": "Excluding-The-Supernatural",
+   "next": "Quantum-Physics-And-Many-Worlds-Sequence"
+  },
+  {
+   "slug": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "role": "sequence",
+   "book": "Book-IV-Mere-Reality",
+   "seq_title": "Quantum Physics and Many Worlds",
+   "prev": "Psychic-Powers",
+   "next": "Quantum-Explanations"
+  },
+  {
+   "slug": "Quantum-Explanations",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "next": "Configurations-And-Amplitude"
+  },
+  {
+   "slug": "Configurations-And-Amplitude",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Quantum-Explanations",
+   "next": "Joint-Configurations"
+  },
+  {
+   "slug": "Joint-Configurations",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Configurations-And-Amplitude",
+   "next": "Distinct-Configurations"
+  },
+  {
+   "slug": "Distinct-Configurations",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Joint-Configurations",
+   "next": "Collapse-Postulates"
+  },
+  {
+   "slug": "Collapse-Postulates",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Distinct-Configurations",
+   "next": "Decoherence-Is-Simple"
+  },
+  {
+   "slug": "Decoherence-Is-Simple",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Collapse-Postulates",
+   "next": "Decoherence-Is-Falsifiable-And-Testable"
+  },
+  {
+   "slug": "Decoherence-Is-Falsifiable-And-Testable",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Decoherence-Is-Simple",
+   "next": "Privileging-The-Hypothesis"
+  },
+  {
+   "slug": "Privileging-The-Hypothesis",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Decoherence-Is-Falsifiable-And-Testable",
+   "next": "Living-In-Many-Worlds"
+  },
+  {
+   "slug": "Living-In-Many-Worlds",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Privileging-The-Hypothesis",
+   "next": "Quantum-Non-Realism"
+  },
+  {
+   "slug": "Quantum-Non-Realism",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Living-In-Many-Worlds",
+   "next": "If-Many-Worlds-Had-Come-First"
+  },
+  {
+   "slug": "If-Many-Worlds-Had-Come-First",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Quantum-Non-Realism",
+   "next": "Where-Philosophy-Meets-Science"
+  },
+  {
+   "slug": "Where-Philosophy-Meets-Science",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "If-Many-Worlds-Had-Come-First",
+   "next": "Thou-Art-Physics"
+  },
+  {
+   "slug": "Thou-Art-Physics",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Where-Philosophy-Meets-Science",
+   "next": "Many-Worlds-One-Best-Guess"
+  },
+  {
+   "slug": "Many-Worlds-One-Best-Guess",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+   "prev": "Thou-Art-Physics",
+   "next": "Science-And-Rationality-Sequence"
+  },
+  {
+   "slug": "Science-And-Rationality-Sequence",
+   "role": "sequence",
+   "book": "Book-IV-Mere-Reality",
+   "seq_title": "Science and Rationality",
+   "prev": "Many-Worlds-One-Best-Guess",
+   "next": "The-Failures-Of-Eld-Science"
+  },
+  {
+   "slug": "The-Failures-Of-Eld-Science",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "Science-And-Rationality-Sequence",
+   "next": "The-Dilemma-Science-Or-Bayes"
+  },
+  {
+   "slug": "The-Dilemma-Science-Or-Bayes",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "The-Failures-Of-Eld-Science",
+   "next": "Science-Doesnt-Trust-Your-Rationality"
+  },
+  {
+   "slug": "Science-Doesnt-Trust-Your-Rationality",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "The-Dilemma-Science-Or-Bayes",
+   "next": "When-Science-Cant-Help"
+  },
+  {
+   "slug": "When-Science-Cant-Help",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "Science-Doesnt-Trust-Your-Rationality",
+   "next": "Science-Isnt-Strict-Enough"
+  },
+  {
+   "slug": "Science-Isnt-Strict-Enough",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "When-Science-Cant-Help",
+   "next": "Do-Scientists-Already-Know-This-Stuff"
+  },
+  {
+   "slug": "Do-Scientists-Already-Know-This-Stuff",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "Science-Isnt-Strict-Enough",
+   "next": "No-Safe-Defense-Not-Even-Science"
+  },
+  {
+   "slug": "No-Safe-Defense-Not-Even-Science",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "Do-Scientists-Already-Know-This-Stuff",
+   "next": "Changing-The-Definition-Of-Science"
+  },
+  {
+   "slug": "Changing-The-Definition-Of-Science",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "No-Safe-Defense-Not-Even-Science",
+   "next": "Faster-Than-Science"
+  },
+  {
+   "slug": "Faster-Than-Science",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "Changing-The-Definition-Of-Science",
+   "next": "Einsteins-Speed"
+  },
+  {
+   "slug": "Einsteins-Speed",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "Faster-Than-Science",
+   "next": "That-Alien-Message"
+  },
+  {
+   "slug": "That-Alien-Message",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "Einsteins-Speed",
+   "next": "My-Childhood-Role-Model"
+  },
+  {
+   "slug": "My-Childhood-Role-Model",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "That-Alien-Message",
+   "next": "Einsteins-Superpowers"
+  },
+  {
+   "slug": "Einsteins-Superpowers",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "My-Childhood-Role-Model",
+   "next": "Class-Project"
+  },
+  {
+   "slug": "Class-Project",
+   "role": "article",
+   "book": "Book-IV-Mere-Reality",
+   "sequence": "Science-And-Rationality-Sequence",
+   "prev": "Einsteins-Superpowers",
+   "next": "Fake-Preferences-Sequence"
+  },
+  {
+   "slug": "Fake-Preferences-Sequence",
+   "role": "sequence",
+   "book": "Book-V-Mere-Goodness",
+   "seq_title": "Fake Preferences",
+   "prev": "Class-Project",
+   "next": "Not-For-The-Sake-Of-Happiness-Alone"
+  },
+  {
+   "slug": "Not-For-The-Sake-Of-Happiness-Alone",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Fake-Preferences-Sequence",
+   "prev": "Fake-Preferences-Sequence",
+   "next": "Fake-Selfishness"
+  },
+  {
+   "slug": "Fake-Selfishness",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Fake-Preferences-Sequence",
+   "prev": "Not-For-The-Sake-Of-Happiness-Alone",
+   "next": "Fake-Morality"
+  },
+  {
+   "slug": "Fake-Morality",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Fake-Preferences-Sequence",
+   "prev": "Fake-Selfishness",
+   "next": "Fake-Utility-Functions"
+  },
+  {
+   "slug": "Fake-Utility-Functions",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Fake-Preferences-Sequence",
+   "prev": "Fake-Morality",
+   "next": "Detached-Lever-Fallacy"
+  },
+  {
+   "slug": "Detached-Lever-Fallacy",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Fake-Preferences-Sequence",
+   "prev": "Fake-Utility-Functions",
+   "next": "Dreams-Of-AI-Design"
+  },
+  {
+   "slug": "Dreams-Of-AI-Design",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Fake-Preferences-Sequence",
+   "prev": "Detached-Lever-Fallacy",
+   "next": "The-Design-Space-Of-Minds-In-General"
+  },
+  {
+   "slug": "The-Design-Space-Of-Minds-In-General",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Fake-Preferences-Sequence",
+   "prev": "Dreams-Of-AI-Design",
+   "next": "Value-Theory-Sequence"
+  },
+  {
+   "slug": "Value-Theory-Sequence",
+   "role": "sequence",
+   "book": "Book-V-Mere-Goodness",
+   "seq_title": "Value Theory",
+   "prev": "The-Design-Space-Of-Minds-In-General",
+   "next": "Where-Recursive-Justification-Hits-Bottom"
+  },
+  {
+   "slug": "Where-Recursive-Justification-Hits-Bottom",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Value-Theory-Sequence",
+   "next": "My-Kind-Of-Reflection"
+  },
+  {
+   "slug": "My-Kind-Of-Reflection",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Where-Recursive-Justification-Hits-Bottom",
+   "next": "No-Universally-Compelling-Arguments"
+  },
+  {
+   "slug": "No-Universally-Compelling-Arguments",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "My-Kind-Of-Reflection",
+   "next": "Created-Already-In-Motion"
+  },
+  {
+   "slug": "Created-Already-In-Motion",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "No-Universally-Compelling-Arguments",
+   "next": "Sorting-Pebbles-Into-Correct-Heaps"
+  },
+  {
+   "slug": "Sorting-Pebbles-Into-Correct-Heaps",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Created-Already-In-Motion",
+   "next": "Two-Place-And-One-Place-Words"
+  },
+  {
+   "slug": "Two-Place-And-One-Place-Words",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Sorting-Pebbles-Into-Correct-Heaps",
+   "next": "What-Would-You-Do-Without-Morality"
+  },
+  {
+   "slug": "What-Would-You-Do-Without-Morality",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Two-Place-And-One-Place-Words",
+   "next": "Changing-Your-Metaethics"
+  },
+  {
+   "slug": "Changing-Your-Metaethics",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "What-Would-You-Do-Without-Morality",
+   "next": "Could-Anything-Be-Right"
+  },
+  {
+   "slug": "Could-Anything-Be-Right",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Changing-Your-Metaethics",
+   "next": "Morality-As-Fixed-Computation"
+  },
+  {
+   "slug": "Morality-As-Fixed-Computation",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Could-Anything-Be-Right",
+   "next": "Magical-Categories"
+  },
+  {
+   "slug": "Magical-Categories",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Morality-As-Fixed-Computation",
+   "next": "The-True-Prisoners-Dilemma"
+  },
+  {
+   "slug": "The-True-Prisoners-Dilemma",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Magical-Categories",
+   "next": "Sympathetic-Minds"
+  },
+  {
+   "slug": "Sympathetic-Minds",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "The-True-Prisoners-Dilemma",
+   "next": "High-Challenge"
+  },
+  {
+   "slug": "High-Challenge",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Sympathetic-Minds",
+   "next": "Serious-Stories"
+  },
+  {
+   "slug": "Serious-Stories",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "High-Challenge",
+   "next": "Value-Is-Fragile"
+  },
+  {
+   "slug": "Value-Is-Fragile",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Serious-Stories",
+   "next": "The-Gift-We-Give-To-Tomorrow"
+  },
+  {
+   "slug": "The-Gift-We-Give-To-Tomorrow",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Value-Theory-Sequence",
+   "prev": "Value-Is-Fragile",
+   "next": "Quantified-Humanism-Sequence"
+  },
+  {
+   "slug": "Quantified-Humanism-Sequence",
+   "role": "sequence",
+   "book": "Book-V-Mere-Goodness",
+   "seq_title": "Quantified Humanism",
+   "prev": "The-Gift-We-Give-To-Tomorrow",
+   "next": "Scope-Insensitivity"
+  },
+  {
+   "slug": "Scope-Insensitivity",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "Quantified-Humanism-Sequence",
+   "next": "One-Life-Against-The-World"
+  },
+  {
+   "slug": "One-Life-Against-The-World",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "Scope-Insensitivity",
+   "next": "The-Allais-Paradox"
+  },
+  {
+   "slug": "The-Allais-Paradox",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "One-Life-Against-The-World",
+   "next": "Zut-Allais"
+  },
+  {
+   "slug": "Zut-Allais",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "The-Allais-Paradox",
+   "next": "Feeling-Moral"
+  },
+  {
+   "slug": "Feeling-Moral",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "Zut-Allais",
+   "next": "The-Intuitions-Behind-Utilitarianism"
+  },
+  {
+   "slug": "The-Intuitions-Behind-Utilitarianism",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "Feeling-Moral",
+   "next": "Ends-Dont-Justify-Means-Among-Humans"
+  },
+  {
+   "slug": "Ends-Dont-Justify-Means-Among-Humans",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "The-Intuitions-Behind-Utilitarianism",
+   "next": "Ethical-Injunctions"
+  },
+  {
+   "slug": "Ethical-Injunctions",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "Ends-Dont-Justify-Means-Among-Humans",
+   "next": "Something-To-Protect"
+  },
+  {
+   "slug": "Something-To-Protect",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "Ethical-Injunctions",
+   "next": "When-Not-To-Use-Probabilities"
+  },
+  {
+   "slug": "When-Not-To-Use-Probabilities",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "Something-To-Protect",
+   "next": "Newcombs-Problem-And-Regret-Of-Rationality"
+  },
+  {
+   "slug": "Newcombs-Problem-And-Regret-Of-Rationality",
+   "role": "article",
+   "book": "Book-V-Mere-Goodness",
+   "sequence": "Quantified-Humanism-Sequence",
+   "prev": "When-Not-To-Use-Probabilities",
+   "next": "Yudkowskys-Coming-Of-Age-Sequence"
+  },
+  {
+   "slug": "Yudkowskys-Coming-Of-Age-Sequence",
+   "role": "sequence",
+   "book": "Book-VI-Becoming-Stronger",
+   "seq_title": "Yudkowsky’s Coming of Age",
+   "prev": "Newcombs-Problem-And-Regret-Of-Rationality",
+   "next": "My-Childhood-Death-Spiral"
+  },
+  {
+   "slug": "My-Childhood-Death-Spiral",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "Yudkowskys-Coming-Of-Age-Sequence",
+   "next": "My-Best-And-Worst-Mistake"
+  },
+  {
+   "slug": "My-Best-And-Worst-Mistake",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "My-Childhood-Death-Spiral",
+   "next": "Raised-In-Technophilia"
+  },
+  {
+   "slug": "Raised-In-Technophilia",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "My-Best-And-Worst-Mistake",
+   "next": "A-Prodigy-Of-Refutation"
+  },
+  {
+   "slug": "A-Prodigy-Of-Refutation",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "Raised-In-Technophilia",
+   "next": "The-Sheer-Folly-Of-Callow-Youth"
+  },
+  {
+   "slug": "The-Sheer-Folly-Of-Callow-Youth",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "A-Prodigy-Of-Refutation",
+   "next": "That-Tiny-Note-Of-Discord"
+  },
+  {
+   "slug": "That-Tiny-Note-Of-Discord",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "The-Sheer-Folly-Of-Callow-Youth",
+   "next": "Fighting-A-Rearguard-Action-Against-The-Truth"
+  },
+  {
+   "slug": "Fighting-A-Rearguard-Action-Against-The-Truth",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "That-Tiny-Note-Of-Discord",
+   "next": "My-Naturalistic-Awakening"
+  },
+  {
+   "slug": "My-Naturalistic-Awakening",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "Fighting-A-Rearguard-Action-Against-The-Truth",
+   "next": "The-Level-Above-Mine"
+  },
+  {
+   "slug": "The-Level-Above-Mine",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "My-Naturalistic-Awakening",
+   "next": "The-Magnitude-Of-His-Own-Folly"
+  },
+  {
+   "slug": "The-Magnitude-Of-His-Own-Folly",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "The-Level-Above-Mine",
+   "next": "Beyond-The-Reach-Of-God"
+  },
+  {
+   "slug": "Beyond-The-Reach-Of-God",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "The-Magnitude-Of-His-Own-Folly",
+   "next": "My-Bayesian-Enlightenment"
+  },
+  {
+   "slug": "My-Bayesian-Enlightenment",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Yudkowskys-Coming-Of-Age-Sequence",
+   "prev": "Beyond-The-Reach-Of-God",
+   "next": "Challenging-The-Difficult-Sequence"
+  },
+  {
+   "slug": "Challenging-The-Difficult-Sequence",
+   "role": "sequence",
+   "book": "Book-VI-Becoming-Stronger",
+   "seq_title": "Challenging the Difficult",
+   "prev": "My-Bayesian-Enlightenment",
+   "next": "Tsuyoku-Naritai-I-Want-To-Become-Stronger"
+  },
+  {
+   "slug": "Tsuyoku-Naritai-I-Want-To-Become-Stronger",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Challenging-The-Difficult-Sequence",
+   "prev": "Challenging-The-Difficult-Sequence",
+   "next": "Tsuyoku-Vs-The-Egalitarian-Instinct"
+  },
+  {
+   "slug": "Tsuyoku-Vs-The-Egalitarian-Instinct",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Challenging-The-Difficult-Sequence",
+   "prev": "Tsuyoku-Naritai-I-Want-To-Become-Stronger",
+   "next": "Trying-To-Try"
+  },
+  {
+   "slug": "Trying-To-Try",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Challenging-The-Difficult-Sequence",
+   "prev": "Tsuyoku-Vs-The-Egalitarian-Instinct",
+   "next": "Use-The-Try-Harder-Luke"
+  },
+  {
+   "slug": "Use-The-Try-Harder-Luke",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Challenging-The-Difficult-Sequence",
+   "prev": "Trying-To-Try",
+   "next": "On-Doing-The-Impossible"
+  },
+  {
+   "slug": "On-Doing-The-Impossible",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Challenging-The-Difficult-Sequence",
+   "prev": "Use-The-Try-Harder-Luke",
+   "next": "Make-An-Extraordinary-Effort"
+  },
+  {
+   "slug": "Make-An-Extraordinary-Effort",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Challenging-The-Difficult-Sequence",
+   "prev": "On-Doing-The-Impossible",
+   "next": "Shut-Up-And-Do-The-Impossible"
+  },
+  {
+   "slug": "Shut-Up-And-Do-The-Impossible",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Challenging-The-Difficult-Sequence",
+   "prev": "Make-An-Extraordinary-Effort",
+   "next": "Final-Words"
+  },
+  {
+   "slug": "Final-Words",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "Challenging-The-Difficult-Sequence",
+   "prev": "Shut-Up-And-Do-The-Impossible",
+   "next": "The-Craft-And-The-Community-Sequence"
+  },
+  {
+   "slug": "The-Craft-And-The-Community-Sequence",
+   "role": "sequence",
+   "book": "Book-VI-Becoming-Stronger",
+   "seq_title": "The Craft and the Community",
+   "prev": "Final-Words",
+   "next": "Raising-The-Sanity-Waterline"
+  },
+  {
+   "slug": "Raising-The-Sanity-Waterline",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "The-Craft-And-The-Community-Sequence",
+   "next": "A-Sense-That-More-Is-Possible"
+  },
+  {
+   "slug": "A-Sense-That-More-Is-Possible",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Raising-The-Sanity-Waterline",
+   "next": "Epistemic-Viciousness"
+  },
+  {
+   "slug": "Epistemic-Viciousness",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "A-Sense-That-More-Is-Possible",
+   "next": "Schools-Proliferating-Without-Evidence"
+  },
+  {
+   "slug": "Schools-Proliferating-Without-Evidence",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Epistemic-Viciousness",
+   "next": "Three-Levels-Of-Rationality-Verification"
+  },
+  {
+   "slug": "Three-Levels-Of-Rationality-Verification",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Schools-Proliferating-Without-Evidence",
+   "next": "Why-Our-Kind-Cant-Cooperate"
+  },
+  {
+   "slug": "Why-Our-Kind-Cant-Cooperate",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Three-Levels-Of-Rationality-Verification",
+   "next": "Tolerate-Tolerance"
+  },
+  {
+   "slug": "Tolerate-Tolerance",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Why-Our-Kind-Cant-Cooperate",
+   "next": "Your-Price-For-Joining"
+  },
+  {
+   "slug": "Your-Price-For-Joining",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Tolerate-Tolerance",
+   "next": "Can-Humanism-Match-Religions-Output"
+  },
+  {
+   "slug": "Can-Humanism-Match-Religions-Output",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Your-Price-For-Joining",
+   "next": "Church-Vs-Taskforce"
+  },
+  {
+   "slug": "Church-Vs-Taskforce",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Can-Humanism-Match-Religions-Output",
+   "next": "Rationality-Common-Interest-Of-Many-Causes"
+  },
+  {
+   "slug": "Rationality-Common-Interest-Of-Many-Causes",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Church-Vs-Taskforce",
+   "next": "Helpless-Individuals"
+  },
+  {
+   "slug": "Helpless-Individuals",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Rationality-Common-Interest-Of-Many-Causes",
+   "next": "Money-The-Unit-Of-Caring"
+  },
+  {
+   "slug": "Money-The-Unit-Of-Caring",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Helpless-Individuals",
+   "next": "Purchase-Fuzzies-And-Utilons-Separately"
+  },
+  {
+   "slug": "Purchase-Fuzzies-And-Utilons-Separately",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Money-The-Unit-Of-Caring",
+   "next": "Bystander-Apathy"
+  },
+  {
+   "slug": "Bystander-Apathy",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Purchase-Fuzzies-And-Utilons-Separately",
+   "next": "Collective-Apathy-And-The-Internet"
+  },
+  {
+   "slug": "Collective-Apathy-And-The-Internet",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Bystander-Apathy",
+   "next": "Incremental-Progress-And-The-Valley"
+  },
+  {
+   "slug": "Incremental-Progress-And-The-Valley",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Collective-Apathy-And-The-Internet",
+   "next": "Bayesians-Vs-Barbarians"
+  },
+  {
+   "slug": "Bayesians-Vs-Barbarians",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Incremental-Progress-And-The-Valley",
+   "next": "Beware-Of-Other-Optimizing"
+  },
+  {
+   "slug": "Beware-Of-Other-Optimizing",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Bayesians-Vs-Barbarians",
+   "next": "Practical-Advice-Backed-By-Deep-Theories"
+  },
+  {
+   "slug": "Practical-Advice-Backed-By-Deep-Theories",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Beware-Of-Other-Optimizing",
+   "next": "The-Sin-Of-Underconfidence"
+  },
+  {
+   "slug": "The-Sin-Of-Underconfidence",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "Practical-Advice-Backed-By-Deep-Theories",
+   "next": "Go-Forth-And-Create-The-Art"
+  },
+  {
+   "slug": "Go-Forth-And-Create-The-Art",
+   "role": "article",
+   "book": "Book-VI-Becoming-Stronger",
+   "sequence": "The-Craft-And-The-Community-Sequence",
+   "prev": "The-Sin-Of-Underconfidence",
+   "next": "Glossary"
+  },
+  {
+   "slug": "Glossary",
+   "role": "appendix",
+   "prev": "Go-Forth-And-Create-The-Art",
+   "next": "Bibliography"
+  },
+  {
+   "slug": "Bibliography",
+   "role": "appendix",
+   "prev": "Glossary",
+   "next": "About"
+  },
+  {
+   "slug": "About",
+   "role": "about",
+   "prev": "Bibliography",
+   "next": null
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Newcomb’s Problem and Regret of Rationality  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/Newcombs-Problem-And-Regret-Of-Rationality?action=source" target="blank" title="View PmWiki source for “Newcomb’s Problem and Regret of Rationality”">Source</a><a class="wikilink" href="https://www.readthesequences.com/Newcombs-Problem-And-Regret-Of-Rationality?action=markdown" target="blank" title="View “Newcomb’s Problem and Regret of Rationality” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Newcombs-Problem-And-Regret-Of-Rationality" rel="nofollow" title="View the Talk page for “Newcomb’s Problem and Regret of Rationality”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Newcomb’s Problem and Regret of Rationality</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>The following may well be the most controversial dilemma in the history of decision theory:
+</p><p class="zh-translation" lang="zh-CN">下面这个难题，很可能是决策论史上最具争议的两难：</p>
+<blockquote>
+<p>A superintelligence from another galaxy, whom we shall call Omega, comes to Earth and sets about playing a strange little game. In this game, Omega selects a human being, sets down two boxes in front of them, and flies away.
+</p>
+<p>Box <em>A</em> is transparent and contains a thousand dollars.
+</p>
+<p>Box <em>B</em> is opaque, and contains either a million dollars, or nothing.
+</p>
+<p>You can take both boxes, or take only box <em>B</em>.
+</p>
+<p>And the twist is that Omega has put a million dollars in box <em>B</em> if and only if Omega has predicted that you will take only box <em>B</em>.
+</p>
+<p>Omega has been correct on each of 100 observed occasions so far—everyone who took both boxes has found box <em>B</em> empty and received only a thousand dollars; everyone who took only box <em>B</em> has found <em>B</em> containing a million dollars. (We assume that box <em>A</em> vanishes in a puff of smoke if you take only box <em>B</em>; no one else can take box <em>A</em> afterward.)
+</p>
+<p>Before you make your choice, Omega has flown off and moved on to its next game. Box <em>B</em> is already empty or already full.
+</p>
+<p>Omega drops two boxes on the ground in front of you and flies off.
+</p>
+<p>Do you take both boxes, or only box <em>B</em>?
+</p></blockquote>
+<p>And the standard philosophical conversation runs thusly:
+</p><p class="zh-translation" lang="zh-CN">而标准的哲学对话是这样的：</p>
+<blockquote>
+<p><span class="smallcaps">One-boxer:</span> “I take only box <em>B</em>, of course. I’d rather have a million than a thousand.”
+</p>
+<p><span class="smallcaps">Two-boxer:</span> “Omega has already left. Either box <em>B</em> is already full or already empty. If box <em>B</em> is already empty, then taking both boxes nets me $1,000, taking only box <em>B</em> nets me $0. If box <em>B</em> is already full, then taking both boxes nets $1,001,000, taking only box <em>B</em> nets $1,000,000. In either case I do better by taking both boxes, and worse by leaving a thousand dollars on the table—so I will be rational, and take both boxes.”
+</p>
+<p><span class="smallcaps">One-boxer:</span> “If you’re so rational, why ain’cha rich?”
+</p>
+<p><span class="smallcaps">Two-boxer:</span> “It’s not my fault Omega chooses to reward only people with irrational dispositions, but it’s already too late for me to do anything about that.”
+</p></blockquote>
+<p>There is a <em>large</em> literature on the topic of Newcomblike problems—especially if you consider the Prisoner’s Dilemma as a special case, which it is generally held to be. <em>Paradoxes of Rationality and Cooperation: Prisoner’s Dilemma and Newcomb’s Problem</em><span class="citation"><a id="citation1"></a><a href="#footnote1">1</a></span> is an edited volume that includes Newcomb’s original essay. For those who read only online material, <a class="urllink" href="http://kops.ub.uni-konstanz.de/bitstream/handle/urn:nbn:de:bsz:352-opus-5241/ledwig.pdf?sequence=1" rel="nofollow">Ledwig’s PhD thesis</a> summarizes the major standard positions.<span class="citation"><a id="citation2"></a><a href="#footnote2">2</a></span>
+</p><p class="zh-translation" lang="zh-CN">关于纽科姆式问题，已有*大量*文献——尤其是如果你把囚徒困境视为一个特例，而人们普遍认为它确实如此。<em>Paradoxes of Rationality and Cooperation: Prisoner’s Dilemma and Newcomb’s Problem</em><sup class="fn"><a href="#footnote1">1</a></sup> 是一部编选文集，其中收录了纽科姆的原始论文。对于只读网络材料的人，<a href="http://kops.ub.uni-konstanz.de/bitstream/handle/urn:nbn:de:bsz:352-opus-5241/ledwig.pdf?sequence=1" rel="noopener" target="_blank">Ledwig 的博士论文</a>概述了主要的标准化立场。<sup class="fn"><a href="#footnote2">2</a></sup></p>
+<p>I’m not going to go into the whole literature, but the dominant consensus in modern decision theory is that one should two-box, and Omega is just rewarding agents with irrational dispositions. This dominant view goes by the name of “causal decision theory.”
+</p><p class="zh-translation" lang="zh-CN">我不打算通览全部文献，但现代决策论中的主流共识是：人应该选两个盒子，而 Omega 不过是在奖赏具有非理性倾向的行动者。这一主流观点名为「因果决策论」（causal decision theory）。</p>
+<p>I’m not going to try to present <a class="urllink" href="https://intelligence.org/files/TDT.pdf" rel="nofollow">my own analysis</a> here. Way too long a story, even by my standards.
+</p><p class="zh-translation" lang="zh-CN">我不打算在这里呈现<a href="https://intelligence.org/files/TDT.pdf" rel="noopener" target="_blank">我自己的分析</a>。那故事太长了，按我自己的标准都太长。</p>
+<p>But it is agreed even among causal decision theorists that if you have the power to precommit yourself to take one box, in Newcomb’s Problem, then you should do so. If you can precommit yourself before Omega examines you, then you are directly causing box <em>B</em> to be filled.
+</p><p class="zh-translation" lang="zh-CN">但即便是因果决策论者也同意：在纽科姆问题中，如果你有能力预先承诺自己只拿一个盒子，你就应当这样做。如果你能在 Omega 审视你之前预先承诺，那你就是在直接导致盒子 <em>B</em> 被装满。</p>
+<p>Now in my field—which, in case you have forgotten, is self-modifying AI— this works out to saying that if you build an AI that two-boxes on Newcomb’s Problem, it will self-modify to one-box on Newcomb’s Problem, if the AI considers in advance that it might face such a situation. Agents with free access to their own source code have access to a cheap method of precommitment.
+</p><p class="zh-translation" lang="zh-CN">而在我这一行——如果你忘了，是自我修改的 AI——这意味着：如果你造出一个在纽科姆问题上拿两个盒子的 AI，那么只要这个 AI 事先考虑过自己可能遇到这种情况，它就会自我修改为在纽科姆问题上只拿一个盒子。能自由访问自己源代码的行动者，拥有一种廉价的预先承诺手段。</p>
+<p>What if you expect that you might, in general, face a Newcomblike problem, without knowing the exact form of the problem? Then you would have to modify yourself into a sort of agent whose disposition was such that it would generally receive high rewards on Newcomblike problems.
+</p><p class="zh-translation" lang="zh-CN">如果你预计自己总体上可能遇到纽科姆式问题，却不知道问题的具体形式，那又该如何？那么你就必须把自己改造成这样一种行动者：其倾向使它在纽科姆式问题上总体上能获得高额回报。</p>
+<p>But what does an agent with a disposition generally-well-suited to Newcomblike problems look like? Can this be formally specified?
+</p><p class="zh-translation" lang="zh-CN">但是，一个在总体上很适合纽科姆式问题的行动者，其倾向究竟是什么样的？这能被形式化地规定吗？</p>
+<p>Yes, but when I tried to write it up, I realized that I was starting to write a small book. And it wasn’t the most important book I had to write, so I shelved it. My slow writing speed really is the bane of my existence. The theory I worked out seems, to me, to have many nice properties besides being well-suited to Newcomblike problems. It would make a nice PhD thesis, if I could get someone to accept it as my PhD thesis. But that’s pretty much what it would take to make me unshelve the project. Otherwise I can’t justify the time expenditure, not at the speed I currently write books.
+</p><p class="zh-translation" lang="zh-CN">是的，能。但当我试着把它写出来时，我意识到自己开始写一本小书了。而它并不是我必须写的最重要的书，于是我把它搁置了。我写作速度慢，实在是我生活中的祸根。我推导出的那套理论，在我看来除了适合纽科姆式问题之外，还有许多很好的性质。它会是一篇不错的博士论文——如果我能找到人接受它作为我的博士论文的话。但真要做到那一步，才可能让我把这个项目从架子上取下来。否则我无法为这笔时间开销辩护，以我目前写书的速度而言。</p>
+<p>I say all this, because there’s a common attitude that “Verbal arguments for one-boxing are easy to come by; what’s hard is developing a good decision theory that one-boxes”—coherent math which one-boxes on Newcomb’s Problem without producing absurd results elsewhere. So I do understand that, and I did set out to develop such a theory, but my writing speed on big papers is so slow that I can’t publish it. Believe it or not, it’s true.
+</p><p class="zh-translation" lang="zh-CN">我说这些，是因为有一种常见的态度：「支持只拿一个盒子的口头论证很容易找到；难的是发展出一套能只拿一个盒子的好决策论」——一套自洽的数学，在纽科姆问题上只拿一个盒子，却不会在别处产生荒谬的结果。所以我理解这一点，我也确实着手发展过这样一套理论，但我写长篇论文的速度太慢，没法把它发表出来。信不信由你，这是真的。</p>
+<p>Nonetheless, I would like to present some of my <em>motivations</em> on Newcomb’s Problem—the reasons I felt impelled to seek a new theory—because they illustrate my source-attitudes toward rationality. Even if I can’t present the theory that these motivations motivate…
+</p><p class="zh-translation" lang="zh-CN">尽管如此，我还是想呈现我在纽科姆问题上的某些*动机*——那些促使我去寻找新理论的理由——因为它们例示了我对理性的根源性态度。即使我无法呈现这些动机所驱动的理论……</p>
+<p>First, foremost, fundamentally, above all else:
+</p><p class="zh-translation" lang="zh-CN">首先，首要地，根本上，高于一切：</p>
+<p>Rational agents should WIN.
+</p><p class="zh-translation" lang="zh-CN">理性的行动者应当赢。</p>
+<p>Don’t mistake me, and think that I’m talking about the Hollywood Rationality stereotype that rationalists should be selfish or shortsighted. If your utility function has a term in it for others, then win their happiness. If your utility function has a term in it for a million years hence, then win the eon.
+</p><p class="zh-translation" lang="zh-CN">别误会我，以为我在说好莱坞式理性（Hollywood Rationality）的刻板印象，即理性主义者应当自私或短视。如果你的效用函数里有一项是给别人的，那就去赢取他们的幸福。如果你的效用函数里有一项是一百万年之后的，那就去赢取那个万古。</p>
+<p>But at any rate, <em>WIN</em>. Don’t lose reasonably; <strong><em>WIN</em></strong>.
+</p><p class="zh-translation" lang="zh-CN">但无论如何，<em>要赢</em>。不要「合理地」输；<em><strong>要赢</strong></em>。</p>
+<p>Now there are defenders of causal decision theory who argue that the two-boxers are doing their best to win, and cannot help it if they have been cursed by a Predictor who favors irrationalists. I will talk about this defense in a moment. But first, I want to draw a distinction between causal decision theorists who believe that two-boxers are genuinely doing their best to win; versus someone who thinks that two-boxing is the <em>reasonable</em> or the <em>rational</em> thing to do, but that the reasonable move just happens to predictably lose, in this case. There are a <em>lot</em> of people out there who think that rationality predictably loses on various problems—that, too, is part of the Hollywood Rationality stereotype, that Kirk is predictably superior to Spock.
+</p><p class="zh-translation" lang="zh-CN">现在有一些因果决策论的辩护者主张：拿两个盒子的人已经尽力去赢了，如果他被一个偏爱非理性者的预测者诅咒，那也怪不得他。我稍后会谈这种辩护。但首先，我想区分两种人：一种因果决策论者相信，拿两个盒子的人确实是在尽力求赢；另一种人则认为，拿两个盒子是*合理*或*理性*之举，只不过在这个案例里，合理的举动恰好可以预见地会输。外面有*很多*人认为，理性在各种问题上都可以预见地会输——这也属于好莱坞式理性的刻板印象：柯克（Kirk）可以预见地优于斯波克（Spock）。</p>
+<p>Next, let’s turn to the charge that Omega favors irrationalists. I can conceive of a superbeing who rewards only people born with a particular gene, <em>regardless of their choices</em>. I can conceive of a superbeing who rewards people whose brains inscribe the <em>particular algorithm</em> of “Describe your options in English and choose the last option when ordered alphabetically,” but who does not reward anyone who chooses the same option for a different reason. But Omega rewards people who choose to take only box <em>B</em>, <em>regardless of which algorithm they use to arrive at this decision</em>, and this is why I don’t buy the charge that Omega is rewarding the irrational. Omega doesn’t care whether or not you follow some particular ritual of cognition; Omega only cares about your predicted <em>decision</em>.
+</p><p class="zh-translation" lang="zh-CN">接下来，让我们转向「Omega 偏爱非理性者」这一指控。我可以设想一个超级存在，它只奖赏天生带有某种特定基因的人，<em>而不管他们做出什么选择</em>。我也可以设想一个超级存在，它奖赏那些大脑里刻着「用英语描述你的选项，并按字母顺序选择最后一个选项」这一*特定算法*的人，却不奖赏任何因别的理由而选择同一选项的人。但 Omega 奖赏的是选择只拿盒子 <em>B</em> 的人，<em>而不管他们用哪种算法得出这个决定</em>——这就是我不接受「Omega 在奖赏非理性者」这一指控的原因。Omega 不在乎你是否遵循某种特定的认知仪式；Omega 只在乎你被预测到的*决定*。</p>
+<p>We can choose whatever reasoning algorithm we like, and will be rewarded or punished only according to that algorithm’s choices, with no other dependency—Omega just cares where we go, not how we got there.
+</p><p class="zh-translation" lang="zh-CN">我们可以随意选择任何推理算法，而只会依据该算法的选择受到奖赏或惩罚，不依赖其他任何东西——Omega 只在乎我们走向哪里，不在乎我们怎么走到那里。</p>
+<p>It is precisely the notion that Nature does not care about our <em>algorithm</em> that frees us up to pursue the winning Way—without attachment to any particular ritual of cognition, apart from our belief that it wins. Every rule is up for grabs, <em>except</em> the rule of winning.
+</p><p class="zh-translation" lang="zh-CN">正是「大自然不在乎我们的*算法*」这一观念，解放了我们，让我们去追求取胜之道——不执着于任何特定的认知仪式，除了我们相信它能赢。每一条规则都可以拿来商榷，*唯独*取胜的规则除外。</p>
+<p>As Miyamoto Musashi said—it’s really worth repeating:
+</p><p class="zh-translation" lang="zh-CN">正如宫本武藏（Miyamoto Musashi）所说——这真的值得重复一遍：</p>
+<blockquote>
+<p>You can win with a long weapon, and yet you can also win with a short weapon. In short, the Way of the Ichi school is the spirit of winning, whatever the weapon and whatever its size.<span class="citation"><a id="citation3"></a><a href="#footnote3">3</a></span>
+</p></blockquote>
+<p>(Another example: It was <a class="urllink" href="https://www.greaterwrong.com/lw/na/trust_in_bayes/" rel="nofollow">argued by McGee</a> that we must adopt bounded utility functions or be subject to “Dutch books” over infinite times. But: <em>The utility function is not up for grabs</em>. I love life <a class="urllink" href="http://yudkowsky.net/singularity/simplified" rel="nofollow">without limit or upper bound</a>; there is no finite amount of life lived <em>N</em> where I would prefer an 80.0001% probability of living <em>N</em> years to a 0.0001% chance of living a googolplex years and an 80% chance of living forever. This is a sufficient condition to imply that my utility function is unbounded. So I just have to figure out how to optimize <em>for that morality</em>. You can’t tell me, first, that above all I must conform to a particular ritual of cognition, and then that, if I conform to that ritual, I must change my morality to avoid being Dutch-booked. Toss out the losing ritual; don’t change the definition of winning. That’s like deciding to prefer $1,000 to $1,000,000 so that Newcomb’s Problem doesn’t make your preferred ritual of cognition look bad.)
+</p><p class="zh-translation" lang="zh-CN">（另一个例子：<a href="https://www.greaterwrong.com/lw/na/trust_in_bayes/" rel="noopener" target="_blank">McGee 论证过</a>，我们必须采用有界效用函数，否则就会在无限的时间上受制于「荷兰赌」。但是：<em>效用函数不容讨价还价</em>。我<a href="http://yudkowsky.net/singularity/simplified" rel="noopener" target="_blank">无限地、没有上界地</a>热爱生命；不存在某个有限的生命年数 <em>N</em>，会使我更偏好「活 <em>N</em> 年」的 80.0001% 概率，而不是「活 googolplex 年」的 0.0001% 概率加上「永生」的 80% 概率。这足以推出我的效用函数是无界的。所以我只需要想办法*为那种道德*做优化。你不能先告诉我：高于一切的是我必须遵守某种特定的认知仪式；然后再告诉我：如果我遵守那种仪式，我就必须改变我的道德，以免被荷兰赌套住。扔掉会输的仪式；不要改变「赢」的定义。那就像为了不让纽科姆问题让你偏爱的认知仪式显得难看，就决定宁愿要 1,000 美元而不要 1,000,000 美元。）</p>
+<p>“But,” says the causal decision theorist, “to take only one box, you must somehow believe that your choice can affect whether box <em>B</em> is empty or full—and that’s <em>unreasonable</em>! Omega has already left! It’s physically impossible!”
+</p><p class="zh-translation" lang="zh-CN">「但是，」因果决策论者说，「要只拿一个盒子，你总得在某种意义上相信你的选择能影响盒子 <em>B</em> 是空是满——而那是*不合理的*！Omega 已经走了！这在物理上不可能！」</p>
+<p>Unreasonable? I am a rationalist: what do I care about being unreasonable? I don’t have to conform to a particular ritual of cognition. I don’t have to take only box <em>B</em> <em>because I believe my choice affects the box, even though Omega has already left</em>. I can just… take only box <em>B</em>.
+</p><p class="zh-translation" lang="zh-CN">不合理？我是个理性主义者：我在乎「不合理」干什么？我不必遵守某种特定的认知仪式。我不必*因为相信自己选择能影响盒子、尽管 Omega 已经走了*，才去只拿盒子 <em>B</em>。我可以就……只拿盒子 <em>B</em>。</p>
+<p>I do have a proposed alternative ritual of cognition that computes this decision, which this margin is too small to contain; but I shouldn’t need to show this to you. The point is not to have an elegant theory of winning—the point is to win; elegance is a side effect.
+</p><p class="zh-translation" lang="zh-CN">我确实提出了一种替代的认知仪式来计算这个决定，只是这里的页边空白太小，写不下；但我本不该需要向你展示它。重点不是拥有一套优雅的取胜理论——重点是赢；优雅只是副作用。</p>
+<p>Or to look at it another way: Rather than starting with a concept of what is the reasonable decision, and then asking whether “reasonable” agents leave with a lot of money, start by looking at the agents who leave with a lot of money, develop a theory of which agents tend to leave with the most money, and from this theory, try to figure out what is “reasonable.” “Reasonable” may just refer to decisions in conformance with our current ritual of cognition—what else would determine whether something seems “reasonable” or not?
+</p><p class="zh-translation" lang="zh-CN">或者换个角度看：不要先有一个「什么是合理决定」的概念，然后再问「合理」的行动者是否带着很多钱离开；而要先观察那些带着很多钱离开的行动者，发展出一套理论，说明哪些行动者往往带着最多的钱离开，再从这个理论出发，试着弄清什么是「合理」。「合理」也许只是指符合我们当前认知仪式的决定——否则还有什么能决定某件事看起来「合理」与否呢？</p>
+<p>From James Joyce (no relation), <em>Foundations of Causal Decision Theory</em>:<span class="citation"><a id="citation4"></a><a href="#footnote4">4</a></span>
+</p><p class="zh-translation" lang="zh-CN">引自詹姆斯·乔伊斯（James Joyce，与那位同名小说家没有亲缘关系），<em>Foundations of Causal Decision Theory</em>：<sup class="fn"><a href="#footnote4">4</a></sup></p>
+<blockquote>
+<p>Rachel has a perfectly good answer to the “Why ain’t you rich?” question. “I am not rich,” she will say, “because I am not the kind of person the psychologist thinks will refuse the money. I’m just not like you, Irene. Given that I know that I am the type who takes the money, and given that the psychologist knows that I am this type, it was reasonable of me to think that the $1,000,000 was not in my account. The $1,000 was the most I was going to get no matter what I did. So the only reasonable thing for me to do was to take it.”
+</p>
+<p>Irene may want to press the point here by asking, “But don’t you wish you were like me, Rachel? Don’t you wish that you were the refusing type?” There is a tendency to think that Rachel, a committed causal decision theorist, must answer this question in the negative, which seems obviously wrong (given that being like Irene would have made her rich). This is not the case. Rachel can and should admit that she does wish she were more like Irene. “It would have been better for me,” she might concede, “had I been the refusing type.” At this point Irene will exclaim, “You’ve admitted it! It wasn’t so smart to take the money after all.” Unfortunately for Irene, her conclusion does not follow from Rachel’s premise. Rachel will patiently explain that wishing to be a refuser in a Newcomb problem is not inconsistent with thinking that one should take the $1,000 <em>whatever type one is</em>. When Rachel wishes she was Irene’s type she is wishing <em>for Irene’s options</em>, not sanctioning her choice.
+</p></blockquote>
+<p>It is, I would say, a general principle of rationality—indeed, part of how I <em>define</em> rationality—that you never end up envying someone else’s mere <em>choices</em>. You might envy someone their genes, if Omega rewards genes, or if the genes give you a generally happier disposition. But Rachel, above, envies Irene her choice, and <em>only</em> her choice, irrespective of what algorithm Irene used to make it. Rachel wishes <em>just</em> that she had a disposition to choose differently.
+</p><p class="zh-translation" lang="zh-CN">我要说，这是理性的一条普遍原则——事实上，也是我*定义*理性的一部分——你永远不会最终嫉妒别人单纯的*选择*。你也许会嫉妒别人的基因，如果 Omega 奖赏基因，或者如果那些基因给了人总体上更快乐的性情。但上面那位 Rachel 嫉妒的是 Irene 的选择，*仅仅*是她的选择，与 Irene 用什么算法做出这个选择无关。Rachel 希望的*只是*自己有一种做出不同选择的倾向。</p>
+<p>You shouldn’t claim to be more rational than someone and simultaneously envy them their choice—<em>only</em> their choice. Just <em>do</em> the act you envy.
+</p><p class="zh-translation" lang="zh-CN">你不该一边声称自己比某人更理性，一边又嫉妒他们的选择——*仅仅*是他们的选择。你就去*做*你嫉妒的那个行为。</p>
+<p>I keep trying to say that rationality is the winning-Way, but causal decision theorists insist that taking both boxes is what <em>really</em> wins, because you <em>can’t possibly do better</em> by leaving $1,000 on the table… even though the single-boxers leave the experiment with more money. Be careful of this sort of argument, any time you find yourself defining the “winner” as someone other than the agent who is currently smiling from on top of a giant heap of utility.
+</p><p class="zh-translation" lang="zh-CN">我一直想说，理性就是取胜之道，但因果决策论者坚持认为，拿走两个盒子才是*真正*赢，因为你*不可能*靠着把 1,000 美元留在桌上而*做得更好*……尽管只拿一个盒子的人带着更多的钱离开实验。每当发现自己把「赢家」定义成不是那个此刻正坐在巨大效用堆顶上微笑的行动者时，就要当心这类论证。</p>
+<p>Yes, there are various thought experiments in which some agents start out with an advantage—but if the task is to, say, decide whether to jump off a cliff, you want to be careful not to define cliff-refraining agents as having an unfair prior advantage over cliff-jumping agents, by virtue of their unfair refusal to jump off cliffs. At this point you have covertly redefined “winning” as conformance to a particular ritual of cognition. <em>Pay attention to the money!</em>
+</p><p class="zh-translation" lang="zh-CN">是的，有各种思想实验，其中某些行动者一开始就占有优势——但如果任务是要决定，比方说，要不要跳下悬崖，你就要小心，别把「拒绝跳崖的行动者」定义为相对于「跳崖的行动者」拥有不公平的先验优势，理由是他们不公平地拒绝跳崖。到了这一步，你已经偷偷把「赢」重新定义为符合某种特定的认知仪式。<em>注意钱！</em></p>
+<p>Or here’s another way of looking at it: Faced with Newcomb’s Problem, would you want to look really hard for a reason to believe that it was perfectly reasonable and rational to take only box <em>B</em>; because, if such a line of argument existed, you would take only box <em>B</em> and find it full of money? Would you spend an extra hour thinking it through, if you were confident that, at the end of the hour, you would be able to convince yourself that box <em>B</em> was the rational choice? This too is a rather odd position to be in. Ordinarily, the work of rationality goes into figuring out which choice is the best—not finding a reason to believe that a particular choice is the best.
+</p><p class="zh-translation" lang="zh-CN">或者还有另一种看法：面对纽科姆问题，你会不会想非常努力地找一个理由，去相信只拿盒子 <em>B</em> 是完全合理、完全理性的；因为如果存在这样一条论证，你就会只拿盒子 <em>B</em>，并发现它装满了钱？如果你确信一小时之后能说服自己盒子 <em>B</em> 才是理性的选择，你愿不愿意多花一小时想清楚？这种处境也相当古怪。通常，理性的工作在于弄清哪个选择最好——而不是找一个理由去相信某个特定选择最好。</p>
+<p>Maybe it’s too easy to say that you “ought to” two-box on Newcomb’s Problem, that this is the “reasonable” thing to do, so long as the money isn’t actually in front of you. Maybe you’re just numb to philosophical dilemmas, at this point. What if your daughter had a 90% fatal disease, and box <em>A</em> contained a serum with a 20% chance of curing her, and box <em>B</em> might contain a serum with a 95% chance of curing her? What if there was an asteroid rushing toward Earth, and box <em>A</em> contained an asteroid deflector that worked 10% of the time, and box <em>B</em> might contain an asteroid deflector that worked 100% of the time?
+</p><p class="zh-translation" lang="zh-CN">也许，只要钱并没有真的摆在你面前，说你在纽科姆问题上「应当」拿两个盒子、说这是「合理」之举，都太容易了。也许到这时，你对哲学难题已经麻木了。如果你的女儿得了 90% 致死的疾病，盒子 <em>A</em> 里有一份 20% 能治好她的血清，而盒子 <em>B</em> 里可能有 95% 能治好她的血清呢？如果有一颗小行星冲向地球，盒子 <em>A</em> 里有一个 10% 有效的偏转器，而盒子 <em>B</em> 里可能有一个 100% 有效的偏转器呢？</p>
+<p>Would you, at that point, find yourself <em>tempted to make an unreasonable choice</em>?
+</p><p class="zh-translation" lang="zh-CN">到那时，你会不会发现自己*忍不住想做一个不合理的选择*？</p>
+<p>If the stake in box <em>B</em> was <a class="wikilink" href="Something-To-Protect.html">something you <em>could not</em> leave behind</a>? Something overwhelmingly more important to you than being reasonable? If you absolutely <em>had</em> to win—<em>really</em> win, not just be defined as winning?
+</p><p class="zh-translation" lang="zh-CN">如果盒子 <em>B</em> 里的赌注是<a href="Something-To-Protect.html">某种你*无法*抛下的东西</a>？某种对你来说比「合理」重要得压倒性的东西？如果你绝对*必须*赢——*真正地*赢，而不只是被定义为赢？</p>
+<p>Would you <em>wish with all your power</em> that the “reasonable” decision were to take only box <em>B</em>?
+</p><p class="zh-translation" lang="zh-CN">你会不会*倾尽全力地希望*那个「合理」的决定是只拿盒子 <em>B</em>？</p>
+<p>Then maybe it’s time to update your definition of reasonableness.
+</p><p class="zh-translation" lang="zh-CN">那么，也许是时候更新你对「合理」的定义了。</p>
+<p>Alleged rationalists should not find themselves envying the mere decisions of alleged nonrationalists, because your decision can be whatever you like. When you find yourself in a position like this, you shouldn’t chide the other person for failing to conform to your concepts of reasonableness. You should realize you got the Way wrong.
+</p><p class="zh-translation" lang="zh-CN">所谓的理性主义者不该发现自己羡慕所谓的非理性主义者单纯的决定，因为你的决定可以随你所愿。当你身处这种境地时，你不该斥责对方未能符合你的合理性概念。你应当意识到，是你把「道」弄错了。</p>
+<p>So, too, if you ever find yourself keeping separate track of the “reasonable” belief, versus the belief that seems likely to be actually <em>true</em>. Either you have misunderstood reasonableness, or your second intuition is just wrong.
+</p><p class="zh-translation" lang="zh-CN">同样，如果你发现自己把「合理的」信念，与「看起来很可能实际*为真*」的信念分开记账，也一样。要么是你误解了合理性，要么是你的第二种直觉就是错的。</p>
+<p>Now one can’t simultaneously <em>define</em> “rationality” as the winning Way, and <em>define</em> “rationality” as Bayesian probability theory and decision theory. But it is the argument that I am putting forth, and the moral of my advice to <a class="urllink" href="https://www.greaterwrong.com/lw/na/trust_in_bayes/" rel="nofollow">trust in Bayes</a>, that the laws governing winning have indeed proven to be <a class="wikilink" href="Beautiful-Probability.html">math</a>. If it ever turns out that Bayes fails—receives systematically lower rewards on some problem, relative to a superior alternative, in virtue of its mere decisions—then Bayes has to go <em>out the window</em>. “Rationality” is just the label I use for my beliefs about the winning Way—the Way of the agent smiling from on top of the giant heap of utility. <em>Currently</em>, that label refers to Bayescraft.
+</p><p class="zh-translation" lang="zh-CN">现在，人不能同时把「理性」*定义*为取胜之道，又把「理性」*定义*为贝叶斯概率论与决策论。但我要提出的论证、以及我建议<a href="https://www.greaterwrong.com/lw/na/trust_in_bayes/" rel="noopener" target="_blank">信赖贝叶斯</a>的寓意，正是：支配取胜的法则确实已被证明是<a href="Beautiful-Probability.html">数学</a>。如果有一天贝叶斯失效了——在某个问题上，仅凭其决定就相对于更优的替代方案系统性地获得更低的回报——那么贝叶斯就得*滚出窗外*。「理性」只是我为自己的取胜之道信念所用的标签——那个从巨大效用堆顶上微笑的行动者之道。<em>目前</em>，这个标签指的是贝叶斯之道（Bayescraft）。</p>
+<p>I realize that this is not a knockdown criticism of causal decision theory— that would take the actual book and/or PhD thesis—but I hope it illustrates some of my underlying attitude toward this notion of “rationality.”
+</p><p class="zh-translation" lang="zh-CN">我意识到，这并不是对因果决策论的致命批评——那需要真正的书和/或博士论文——但我希望它例示了我对「理性」这一概念的一些底层态度。</p>
+<p>[<span class="year" style="color: gray;">Edit 2015</span>: I’ve now written a book-length exposition of a decision theory that dominates causal decision theory, “<a class="urllink" href="http://intelligence.org/files/TDT.pdf" rel="nofollow">Timeless Decision Theory</a>.”<span class="citation"><a id="citation5"></a><a href="#footnote5">5</a> </span>The cryptographer Wei Dai has responded with another alternative to causal decision theory, updateless decision theory, that dominates both causal and timeless decision theory. As of <span class="year">2015</span>, the best up-to-date discussions of these theories are Daniel Hintze’s “<a class="urllink" href="https://intelligence.org/wp-content/uploads/2014/10/Hintze-Problem-Class-Dominance-In-Predictive-Dilemmas.pdf" rel="nofollow">Problem Class Dominance in Predictive Dilemmas</a>”<span class="citation"><a id="citation6"></a><a href="#footnote6">6</a></span> and Nate Soares and Benja Fallenstein’s “<a class="urllink" href="https://arxiv.org/abs/1507.01986" rel="nofollow">Toward Idealized Decision Theory</a>.”<span class="citation"><a id="citation7"></a><a href="#footnote7">7</a></span>]
+</p><p class="zh-translation" lang="zh-CN">[2015 年补记：我现在已经写出了一部书长度的论述，阐述一种支配因果决策论的决策论，即 “<a href="http://intelligence.org/files/TDT.pdf" rel="noopener" target="_blank">Timeless Decision Theory</a>”。<sup class="fn"><a href="#footnote5">5</a></sup> 密码学家戴伟（Wei Dai）提出了另一种替代因果决策论的方案——无更新决策论（updateless decision theory），它同时支配因果决策论与无时间决策论。截至 2015 年，关于这些理论最新的最佳讨论，是 Daniel Hintze 的 “<a href="https://intelligence.org/wp-content/uploads/2014/10/Hintze-Problem-Class-Dominance-In-Predictive-Dilemmas.pdf" rel="noopener" target="_blank">Problem Class Dominance in Predictive Dilemmas</a>”<sup class="fn"><a href="#footnote6">6</a></sup> 与 Nate Soares 和 Benja Fallenstein 的 “<a href="https://arxiv.org/abs/1507.01986" rel="noopener" target="_blank">Toward Idealized Decision Theory</a>”。<sup class="fn"><a href="#footnote7">7</a></sup>]</p>
+<p>You shouldn’t find yourself distinguishing the winning choice from the reasonable choice. Nor should you find yourself distinguishing the reasonable belief from the belief that is most likely to be true.
+</p><p class="zh-translation" lang="zh-CN">你不该发现自己把取胜的选择与合理的选择区分开来。你也不该发现自己把合理的信念与最可能为真的信念区分开来。</p>
+<p>That is why I use the word “rational” to denote my beliefs about accuracy and winning—<em>not</em> to denote <a class="wikilink" href="Why-Truth-And.html">verbal</a> reasoning, or strategies which yield <a class="wikilink" href="The-Fallacy-Of-Gray.html">certain</a> success, or that which is <a class="wikilink" href="A-Priori.html">logically</a> provable, or that which is <a class="wikilink" href="Scientific-Evidence-Legal-Evidence-Rational-Evidence.html">publicly demonstrable</a>, or that which is reasonable.
+</p><p class="zh-translation" lang="zh-CN">这就是为什么我用「理性」一词来指称我对准确性与取胜的信念——*而不是*指<a href="Why-Truth-And.html">口头</a>推理，或指<a href="The-Fallacy-Of-Gray.html">必定</a>成功的策略，或指<a href="A-Priori.html">逻辑上</a>可证明的东西，或指<a href="Scientific-Evidence-Legal-Evidence-Rational-Evidence.html">可公开演示</a>的东西，或指合理的东西。</p>
+<p>As Miyamoto Musashi said:
+</p><p class="zh-translation" lang="zh-CN">正如宫本武藏所说：</p>
+<blockquote>
+<p>The primary thing when you take a sword in your hands is your intention to cut the enemy, whatever the means. Whenever you parry, hit, spring, strike or touch the enemy’s cutting sword, you must cut the enemy in the same movement. It is essential to attain this. If you think only of hitting, springing, striking or touching the enemy, you will not be able actually to cut him.
+</p></blockquote>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/nc/newcombs_problem_and_regret_of_rationality#comments" rel="nofollow" title="View Less Wrong discussion thread for “Newcomb’s Problem and Regret of Rationality”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="footnotes">
+<p><a id="footnote1"></a> <span class="footnote"> Richmond Campbell and Lanning Snowden, eds., Paradoxes of Rationality and Cooperation: Prisoner’s Dilemma and Newcomb’s Problem (Vancouver: University of British Columbia Press, 1985). </span><span class="back_to_citation_link"><a href="#citation1">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Richmond Campbell 与 Lanning Snowden 编，Paradoxes of Rationality and Cooperation: Prisoner’s Dilemma and Newcomb’s Problem（Vancouver: University of British Columbia Press, 1985）。<a class="backref" href="#citation1">↩</a></p>
+<p><a id="footnote2"></a> <span class="footnote"> Marion Ledwig, “Newcomb’s Problem” (PhD diss., University of Constance, 2000). </span><span class="back_to_citation_link"><a href="#citation2">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Marion Ledwig，〈Newcomb’s Problem〉（博士论文，University of Constance，2000）。<a class="backref" href="#citation2">↩</a></p>
+<p><a id="footnote3"></a> <span class="footnote"> Musashi, Book of Five Rings. </span><span class="back_to_citation_link"><a href="#citation3">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Musashi，Book of Five Rings。<a class="backref" href="#citation3">↩</a></p>
+<p><a id="footnote4"></a> <span class="footnote"> James M. Joyce, The Foundations of Causal Decision Theory (New York: Cambridge University Press, 1999), doi:10.1017/CBO9780511498497. </span><span class="back_to_citation_link"><a href="#citation4">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">詹姆斯·M. 乔伊斯（James M. Joyce），The Foundations of Causal Decision Theory（New York: Cambridge University Press, 1999），doi:10.1017/CBO9780511498497。<a class="backref" href="#citation4">↩</a></p>
+<p><a id="footnote5"></a> <span class="footnote"> Yudkowsky, Timeless Decision Theory. </span><span class="back_to_citation_link"><a href="#citation5">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Yudkowsky，Timeless Decision Theory。<a class="backref" href="#citation5">↩</a></p>
+<p><a id="footnote6"></a> <span class="footnote"> Daniel Hintze, “Problem Class Dominance in Predictive Dilemmas,” Honors thesis (2014). </span><span class="back_to_citation_link"><a href="#citation6">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Daniel Hintze，〈Problem Class Dominance in Predictive Dilemmas〉，荣誉学位论文（2014）。<a class="backref" href="#citation6">↩</a></p>
+<p><a id="footnote7"></a> <span class="footnote"> Nate Soares and Benja Fallenstein, “Toward Idealized Decision Theory,” Technical report. Berkeley, CA: Machine Intelligence Research Institute (2014), http : / / intelligence.org/files/TowardIdealizedDecisionTheory.pdf. </span><span class="back_to_citation_link"><a href="#citation7">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Nate Soares 与 Benja Fallenstein，〈Toward Idealized Decision Theory〉，技术报告。Berkeley, CA: Machine Intelligence Research Institute（2014），http : / / intelligence.org/files/TowardIdealizedDecisionTheory.pdf。<a class="backref" href="#citation7">↩</a></p></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="When-Not-To-Use-Probabilities.html">When (Not) to Use Probabilities</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-V-Mere-Goodness.html">Book</a>
+</p>
+<p><a class="wikilink" href="Quantified-Humanism-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="The-Twelve-Virtues-Of-Rationality.html"><em>Interlude:</em> The Twelve Virtues of Rationality</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+ "slug": "About",
+ "title": "关于 | 理性：从 AI 到僵尸",
+ "blocks": [
+  {
+   "t": "p",
+   "x": "埃利泽·尤德科夫斯基(Eliezer Yudkowsky)是  \n[机器智能研究所][4]的研究员。"
+  },
+  {
+   "t": "p",
+   "x": "作者：[埃利泽·尤德科夫斯基][5]"
+  },
+  {
+   "t": "p",
+   "x": "2015 年出版，出版方为  \n机器智能研究所  \n伯克利 94704  \n美利坚合众国"
+  },
+  {
+   "t": "p",
+   "x": "[intelligence.org][4]"
+  },
+  {
+   "t": "p",
+   "x": "[下载官方电子书版本][6]"
+  },
+  {
+   "t": "p",
+   "x": "HTML 版本由 Said Achmiz 制作"
+  },
+  {
+   "t": "p",
+   "x": "要报告缺陷、错别字或其他问题，   \n或对本网站有任何疑问或评论，   \n请在 [Libera.Chat][7] IRC 网络上联系 Obormot，   \n或发送电子邮件至 said *at* saidachmiz *dot* net。"
+  },
+  {
+   "t": "p",
+   "x": "你可以下载[本网站的压缩存档][8]，   \n以供离线浏览。"
+  },
+  {
+   "t": "p",
+   "x": "依据[知识共享  \n署名—非商业性使用—相同方式共享 3.0 未本地化版本许可协议][9]发布。"
+  },
+  {
+   "t": "p",
+   "x": "![CC-BY-NC-SA 3.0 许可证标志][https://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png CC-BY-NC-SA 3.0 license logo]"
+  },
+  {
+   "t": "p",
+   "x": "[术语表][10](由罗布·本辛格(Rob Bensinger)与社区贡献者编写；  \n新排版与设计由 Said Achmiz 完成)依据  \n[GNU 自由文档许可证][11]发布。"
+  },
+  {
+   "t": "p",
+   "x": "![GFDL 许可证标志][https://upload.wikimedia.org/wikipedia/commons/4/42/GFDL_Logo.svg GFDL logo]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  }
+ ]
+}

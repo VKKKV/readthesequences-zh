@@ -1,0 +1,187 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>The True Prisoner’s Dilemma  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+#pd-table { border-collapse: collapse; margin-bottom: 1.5em; border: #333; }
+#pd-table td { text-align: center; vertical-align: middle; padding: 3px 12px 0px 12px; }
+
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/The-True-Prisoners-Dilemma?action=source" target="blank" title="View PmWiki source for “The True Prisoner’s Dilemma”">Source</a><a class="wikilink" href="https://www.readthesequences.com/The-True-Prisoners-Dilemma?action=markdown" target="blank" title="View “The True Prisoner’s Dilemma” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/The-True-Prisoners-Dilemma" rel="nofollow" title="View the Talk page for “The True Prisoner’s Dilemma”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>The True Prisoner’s Dilemma</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>It occurred to me one day that the standard visualization of the <a class="urllink" href="https://en.wikipedia.org/wiki/Prisoner%27s%20Dilemma" rel="nofollow">Prisoner’s Dilemma</a> is fake.
+</p><p class="zh-translation" lang="zh-CN">有一天我想到，<a href="https://en.wikipedia.org/wiki/Prisoner%27s%20Dilemma" rel="noopener" target="_blank">囚徒困境</a>的标准形象化描述是假的。</p>
+<p>The core of the Prisoner’s Dilemma is this symmetric payoff matrix:
+</p><p class="zh-translation" lang="zh-CN">囚徒困境的核心是这个对称的收益矩阵：</p>
+<table border="1" id="pd-table"><tr><td class="left"> </td><td class="left">1 : <em>C</em></td><td class="left">1 : <em>D</em></td></tr>
+<tr><td class="left">2 : <em>C</em></td><td class="left">(3, 3)</td><td class="left">(5, 0)</td></tr>
+<tr><td class="left">2 : <em>D</em></td><td class="left">(0, 5)</td><td class="left">(2, 2)</td></tr>
+</table>
+<p>Player 1, and Player 2, can each choose <em>C</em> or <em>D</em>. Player 1’s and Player 2’s utilities for the final outcome are given by the first and second number in the pair. For reasons that will become apparent, “<em>C</em>” stands for “cooperate” and <em>D</em> stands for “defect.”
+</p><p class="zh-translation" lang="zh-CN">1 : *C*1 : <em>D</em><br/>
+2 : <em>C</em>(3, 3)(5, 0)<br/>
+2 : <em>D</em>(0, 5)(2, 2)<br/>
+<br/>
+玩家 1 与玩家 2 各自可以选择 <em>C</em> 或 <em>D</em>。玩家 1 与玩家 2 对最终结果的效用，由数对中的第一个和第二个数字给出。出于稍后会变得明显的原因，「<em>C</em>」代表「合作」(cooperate)，「<em>D</em>」代表「背叛」(defect)。</p>
+<p>Observe that a player in this game (regarding themselves as the first player) has this preference ordering over outcomes: <span class="equation">(<em>D</em>,<em>C</em>) &gt; (<em>C</em>,<em>C</em>) &gt; (<em>D</em>,<em>D</em>) &gt; (<em>C</em>,<em>D</em>)</span>.
+</p><p class="zh-translation" lang="zh-CN">注意，这个博弈中的玩家（把自己视为第一个玩家）对结果有如下偏好排序：(<em>D</em>,<em>C</em>) &gt; (<em>C</em>,<em>C</em>) &gt; (<em>D</em>,<em>D</em>) &gt; (<em>C</em>,<em>D</em>)。</p>
+<p>Option <em>D</em>, it would seem, dominates <em>C</em>: If the other player chooses <em>C</em>, you prefer <span class="equation">(<em>D</em>,<em>C</em>)</span> to <span class="equation">(<em>C</em>,<em>C</em>)</span>; and if the other player chooses <em>D</em>, you prefer <span class="equation">(<em>D</em>,<em>D</em>)</span> to <span class="equation">(<em>C</em>,<em>D</em>)</span>. So you wisely choose <em>D</em>, and as the payoff table is symmetric, the other player likewise chooses <em>D</em>.
+</p><p class="zh-translation" lang="zh-CN">看来选项 <em>D</em> 支配 <em>C</em>：如果对方选择 <em>C</em>，你偏好 (<em>D</em>,<em>C</em>) 甚于 (<em>C</em>,<em>C</em>)；如果对方选择 <em>D</em>，你偏好 (<em>D</em>,<em>D</em>) 甚于 (<em>C</em>,<em>D</em>)。于是你明智地选择 <em>D</em>；而由于收益表是对称的，对方也同样选择 <em>D</em>。</p>
+<p>If only you’d both been less wise! You <em>both</em> prefer <span class="equation">(<em>C</em>,<em>C</em>)</span> to <span class="equation">(<em>D</em>,<em>D</em>)</span>. That is, you both prefer mutual cooperation to mutual defection.
+</p><p class="zh-translation" lang="zh-CN">要是你们俩都没那么明智就好了！你们*双方*都偏好 (<em>C</em>,<em>C</em>) 甚于 (<em>D</em>,<em>D</em>)。也就是说，你们都偏好相互合作甚于相互背叛。</p>
+<p>The Prisoner’s Dilemma is one of the great foundational issues in decision theory, and enormous volumes of material have been written about it. Which makes it an audacious assertion of mine, that the usual way of <em>visualizing</em> the Prisoner’s Dilemma has a severe flaw, at least if you happen to be human.
+</p><p class="zh-translation" lang="zh-CN">囚徒困境是决策论中几个重大的基础问题之一，关于它写下的材料卷帙浩繁。所以我下面这个断言颇为大胆：囚徒困境通常的*形象化*方式有一个严重的缺陷——至少，如果你碰巧是人的话。</p>
+<p>The classic visualization of the Prisoner’s Dilemma is as follows: you are a criminal, and you and your confederate in crime have both been captured by the authorities.
+</p><p class="zh-translation" lang="zh-CN">囚徒困境的经典形象化描述是这样的：你是一名罪犯，你和你同伙都被当局抓获。</p>
+<p>Independently, without communicating, and without being able to change your mind afterward, you have to decide whether to give testimony against your confederate <span class="equation">(<em>D</em>)</span> or remain silent <span class="equation">(<em>C</em>)</span>.
+</p><p class="zh-translation" lang="zh-CN">你们各自独立、不能沟通、事后也不能改变主意，必须决定是作证指控同伙(<em>D</em>)还是保持沉默(<em>C</em>)。</p>
+<p>Both of you, right now, are facing one-year prison sentences; testifying (<em>D</em>) takes one year off your prison sentence, and adds two years to your confederate’s sentence.
+</p><p class="zh-translation" lang="zh-CN">你们两人此刻都面临一年的刑期；作证(<em>D</em>)会让你的刑期减少一年，并给同伙的刑期增加两年。</p>
+<p>Or maybe you and some stranger are, only once, and without knowing the other player’s history or finding out who the player was afterward, deciding whether to play <em>C</em> or <em>D</em>, for a payoff in dollars matching the standard chart.
+</p><p class="zh-translation" lang="zh-CN">或者，也许你和某个陌生人只玩一次，既不知道对方的过往，事后也不会查出对方是谁，要决定玩 <em>C</em> 还是 <em>D</em>，奖金以美元计，与标准图表相符。</p>
+<p>And, oh yes—in the classic visualization you’re supposed to <em>pretend that you’re entirely selfish</em>, that you don’t care about your confederate criminal, or the player in the other room.
+</p><p class="zh-translation" lang="zh-CN">还有，哦对了——在经典形象化描述里，你应该*假装自己完全自私*，不在乎你的罪犯同伙，也不在乎隔壁房间里的那个玩家。</p>
+<p>It’s this last specification that makes the classic visualization, in my view, fake.
+</p><p class="zh-translation" lang="zh-CN">在我看来，正是最后这一条设定让经典形象化描述变成了假的。</p>
+<p>You <a class="urllink" href="https://www.greaterwrong.com/lw/il/hindsight_bias/" rel="nofollow">can’t avoid hindsight bias</a> by instructing a jury to pretend not to know the real outcome of a set of events. And without a complicated effort backed up by considerable knowledge, a neurologically intact human being cannot pretend to be genuinely, truly selfish.
+</p><p class="zh-translation" lang="zh-CN">你无法靠指示陪审团假装不知道一组事件的实际结果，就<a href="https://www.greaterwrong.com/lw/il/hindsight_bias/" rel="noopener" target="_blank">避免后见之明偏差</a>。而且，若不付出由相当知识支撑的复杂努力，一个神经系统完好的人无法假装自己真正地、彻底地自私。</p>
+<p>We’re born with a sense of fairness, honor, empathy, sympathy, and even altruism—the result of our ancestors’ <a class="wikilink" href="Adaptation-Executers-Not-Fitness-Maximizers.html">adapting</a> to play the <em>iterated</em> Prisoner’s Dilemma. We don’t really, truly, absolutely and entirely prefer <span class="equation">(<em>D</em>,<em>C</em>)</span> to <span class="equation">(<em>C</em>,<em>C</em>)</span>, though we may entirely prefer <span class="equation">(<em>C</em>,<em>C</em>)</span> to <span class="equation">(<em>D</em>,<em>D</em>)</span> and <span class="equation">(<em>D</em>,<em>D</em>)</span> to <span class="equation">(<em>C</em>,<em>D</em>)</span>. The thought of our confederate spending three years in prison does not entirely fail to move us.
+</p><p class="zh-translation" lang="zh-CN">我们生来就有公平感、荣誉感、共情、同情，甚至利他——这是我们祖先<a href="Adaptation-Executers-Not-Fitness-Maximizers.html">适应</a>于玩*重复*囚徒困境的结果。我们并不真正地、彻底地、绝对而完全地偏好 (<em>D</em>,<em>C</em>) 甚于 (<em>C</em>,<em>C</em>)，尽管我们可能完全偏好 (<em>C</em>,<em>C</em>) 甚于 (<em>D</em>,<em>D</em>)、偏好 (<em>D</em>,<em>D</em>) 甚于 (<em>C</em>,<em>D</em>)。想到同伙要在监狱里待三年，这念头并不会完全打动不了我们。</p>
+<p>In that locked cell where we play a simple game under the supervision of economic psychologists, we are not entirely and absolutely without sympathy for the stranger who might cooperate. We aren’t entirely happy to think that we might defect and the stranger cooperate, getting five dollars while the stranger gets nothing.
+</p><p class="zh-translation" lang="zh-CN">在那间上锁的牢房里，我们在经济心理学家的监督下玩一个简单的博弈，我们对那个可能合作的陌生人并非完全、绝对地毫无同情。想到我们可能背叛而陌生人合作、我们拿到五美元而陌生人一无所获，我们也并非完全欣然。</p>
+<p>We fixate instinctively on the <span class="equation">(<em>C</em>,<em>C</em>)</span> outcome and search for ways to argue that it should be the mutual decision: “How can we ensure mutual cooperation?” is the instinctive thought. Not “How can I trick the other player into playing <em>C</em> while I play <em>D</em> for the maximum payoff?”
+</p><p class="zh-translation" lang="zh-CN">我们本能地紧盯着 (<em>C</em>,<em>C</em>) 这个结果，寻找论据来主张它应当是双方共同的决定：「我们怎样才能确保相互合作？」才是本能的念头。而不是「我怎样才能骗对方玩 <em>C</em>，而我自己玩 <em>D</em> 以取得最大收益？」</p>
+<p>For someone with an impulse toward altruism, or honor, or fairness, the Prisoner’s Dilemma doesn’t really have the critical payoff matrix—whatever the financial payoff to individuals. The outcome <span class="equation">(<em>C</em>,<em>C</em>)</span> is preferable to the outcome <span class="equation">(<em>D</em>,<em>C</em>)</span>, and the key question is whether the other player sees it the same way.
+</p><p class="zh-translation" lang="zh-CN">对于一个有向善冲动、有荣誉感或公平感的人来说，囚徒困境其实并不具备那个关键的收益矩阵——无论个人在金钱上的收益如何。(<em>C</em>,<em>C</em>) 这个结果比 (<em>D</em>,<em>C</em>) 更可取，而关键问题在于对方是否也这样看。</p>
+<p>And no, you can’t instruct people being initially introduced to game theory to pretend they’re completely selfish—any more than you can instruct human beings being introduced to <a class="wikilink" href="Anthropomorphic-Optimism.html">anthropomorphism</a> to pretend they’re expected paperclip maximizers.
+</p><p class="zh-translation" lang="zh-CN">不，你没法指示初次接触博弈论的人假装自己完全自私——就像你没法指示初次接触<a href="Anthropomorphic-Optimism.html">拟人化</a>的人假装自己是期望回形针最大化者一样。</p>
+<p>To construct the True Prisoner’s Dilemma, the situation has to be something like this:
+</p><p class="zh-translation" lang="zh-CN">要构造出真正的囚徒困境，情境必须大致是这样的：</p>
+<p>Player 1: Human beings, Friendly AI, or other humane intelligence.
+</p><p class="zh-translation" lang="zh-CN">玩家 1：人类、友好人工智能，或其他有仁爱之心的智能。</p>
+<p>Player 2: Unfriendly AI, or an alien that <a class="wikilink" href="Sorting-Pebbles-Into-Correct-Heaps.html">only cares about sorting pebbles</a>.
+</p><p class="zh-translation" lang="zh-CN">玩家 2：不友好人工智能，或者一个<a href="Sorting-Pebbles-Into-Correct-Heaps.html">只在乎把卵石分拣正确</a>的外星人。</p>
+<p>Let’s suppose that four billion human beings—not the whole human species, but a significant part of it—are currently progressing through a fatal disease that can only be cured by substance <em>S</em>.
+</p><p class="zh-translation" lang="zh-CN">假设有四十亿人——不是全人类，但是其中相当大的一部分——正处在一种致命疾病的进程中，而这种病只能靠物质 <em>S</em> 治愈。</p>
+<p>However, substance <em>S</em> can only be produced by working with a paperclip maximizer from another dimension—substance <em>S</em> can also be used to produce paperclips. The paperclip maximizer only cares about the number of paperclips in its own universe, not in ours, so we can’t offer to produce or threaten to destroy paperclips here. We have never interacted with the paperclip maximizer before, and will never interact with it again.
+</p><p class="zh-translation" lang="zh-CN">然而，物质 <em>S</em> 只能通过与来自另一个维度的回形针最大化者合作来生产——而物质 <em>S</em> 也可以用来生产回形针。这个回形针最大化者只在乎它自己那个宇宙中的回形针数量，不在乎我们这里的，所以我们既不能提出为它生产回形针，也不能威胁摧毁我们这里的回形针。我们此前从未与这个回形针最大化者打过交道，今后也再不会与它打交道。</p>
+<p>Both humanity and the paperclip maximizer will get a single chance to seize some additional part of substance <em>S</em> for themselves, just before the dimensional nexus collapses; but the seizure process destroys some of substance <em>S</em>.
+</p><p class="zh-translation" lang="zh-CN">人类与回形针最大化者都将获得唯一一次机会，就在维度枢纽坍缩之前，为自己夺取一部分额外的物质 <em>S</em>；但夺取过程会毁掉一部分物质 <em>S</em>。</p>
+<p>The payoff matrix is as follows:
+</p><p class="zh-translation" lang="zh-CN">收益矩阵如下：</p>
+<table border="1" style="border-collapse:collapse; margin-bottom:1.5em; border-color:#333; "><tr><td align="center" style="padding: 3px 12px 0px 12px; " valign="middle">  
+</td><td align="center" style="padding: 3px 12px 0px 12px; " valign="middle"> 1 : <em>C</em>
+</td><td align="center" style="padding: 3px 12px 0px 12px; " valign="middle"> 1 : <em>D</em>
+</td></tr><tr><td align="center" style="padding: 3px 12px 0px 12px; " valign="middle"> 2 : <em>C</em>
+</td><td align="center" style="padding: 3px 12px 0px 12px; letter-spacing:normal; " valign="middle"> (+2 billion human lives saved, <br/>+2 paperclips gained)
+</td><td align="center" style="padding: 3px 12px 0px 12px;letter-spacing:normal;  " valign="middle"> (+3 billion lives, <br/>+0 paperclips)
+</td></tr><tr><td align="center" style="padding: 3px 12px 0px 12px; " valign="middle"> 2 : <em>D</em>
+</td><td align="center" style="padding: 3px 12px 0px 12px; letter-spacing:normal; " valign="middle"> (+0 lives, <br/>+3 paperclips)
+</td><td align="center" style="padding: 3px 12px 0px 12px; letter-spacing:normal; " valign="middle"> (+1 billion lives, <br/>+1 paperclip)
+</td></tr></table>
+<p>I’ve chosen this payoff matrix to produce a sense of <em>indignation</em> at the thought that the paperclip maximizer wants to trade off billions of human lives against a couple of paperclips. Clearly the paperclip maximizer <em>should</em> just let us have all of substance <em>S</em>. But a paperclip maximizer doesn’t do what it <em>should</em>; it just maximizes paperclips.
+</p>
+<p>In this case, we <em>really do</em> prefer the outcome <span class="equation">(<em>D</em>,<em>C</em>)</span> to the outcome <span class="equation">(<em>C</em>,<em>C</em>)</span>, leaving aside the actions that produced it. We would vastly rather live in a universe where 3 billion humans were cured of their disease and no paperclips were produced, rather than sacrifice a billion human lives to produce 2 paperclips. It doesn’t seem <em>right</em> to cooperate, in a case like this. It doesn’t even seem <em>fair</em>—so great a sacrifice by us, for so little gain by the paperclip maximizer? And let us specify that the paperclip-agent experiences no pain or pleasure—it just outputs actions that steer its universe to contain more paperclips. The paperclip-agent will experience no pleasure at gaining paperclips, no hurt from losing paperclips, and no painful sense of betrayal if we betray it.
+</p><p class="zh-translation" lang="zh-CN">在这个例子里，我们*确实*偏好 (<em>D</em>,<em>C</em>) 这个结果甚于 (<em>C</em>,<em>C</em>)，且不论产生它的是哪些行动。我们远更愿意生活在一个 30 亿人疾病得愈、没有生产任何回形针的宇宙里，而不是牺牲 10 亿人的生命去生产 2 枚回形针。在这样的情形下，合作看起来并不*正确*。它甚至看起来并不*公平*——我们付出如此巨大的牺牲，而回形针最大化者所得如此之少？还要说明一点：回形针智能体既无痛苦也无快乐——它只是输出行动，把它的宇宙引向包含更多回形针。回形针智能体不会因得到回形针而快乐，不会因失去回形针而受损，也不会因我们背叛它而感到被背叛的痛苦。</p>
+<p>What do you do then? Do you cooperate when you really, definitely, truly and absolutely do want the highest reward you can get, and you don’t care a tiny bit by comparison about what happens to the other player? When it seems <em>right</em> to defect even if the other player cooperates?
+</p><p class="zh-translation" lang="zh-CN">那你怎么办？当你确实、肯定、真正且绝对地想要你能得到的最高回报，而与这相比你对对方会怎样毫不关心时，你还要合作吗？当背叛看起来是*正确*的——即使对方合作——你还要合作吗？</p>
+<p>That’s what the payoff matrix for the <em>true</em> Prisoner’s Dilemma looks like—a situation where <span class="equation">(<em>D</em>,<em>C</em>)</span> seems <em>righter</em> than <span class="equation">(<em>C</em>,<em>C</em>)</span>.
+</p><p class="zh-translation" lang="zh-CN">*真正的*囚徒困境的收益矩阵就是这个样子——一个 (<em>D</em>,<em>C</em>) 看起来比 (<em>C</em>,<em>C</em>) *更正确*的情境。</p>
+<p>But all the rest of the logic—everything about what happens if both agents think that way, and both agents defect—is the same. For the paperclip maximizer cares as little about human deaths, or human pain, or a human sense of betrayal, as we care about paperclips. Yet we both prefer <span class="equation">(<em>C</em>,<em>C</em>)</span> to <span class="equation">(<em>D</em>,<em>D</em>)</span>.
+</p><p class="zh-translation" lang="zh-CN">但其余的逻辑——关于如果双方都那样想、双方都背叛会发生什么的一切——都是一样的。因为回形针最大化者对人类的死亡、人类的痛苦、人类被背叛的感觉有多不在乎，就像我们对回形针有多不在乎一样。然而我们双方都偏好 (<em>C</em>,<em>C</em>) 甚于 (<em>D</em>,<em>D</em>)。</p>
+<p>So if you’ve ever prided yourself on cooperating in the Prisoner’s Dilemma… or questioned the verdict of classical game theory that the “<a class="wikilink" href="Newcombs-Problem-And-Regret-Of-Rationality.html">rational</a>” choice is to defect… then what do you say to the True Prisoner’s Dilemma above?
+</p><p class="zh-translation" lang="zh-CN">所以，如果你曾为自己在囚徒困境中合作而自豪……或者曾质疑经典博弈论的裁决——即「<a href="Newcombs-Problem-And-Regret-Of-Rationality.html">理性</a>」的选择是背叛……那么，对上面这个真正的囚徒困境，你作何回答？</p>
+<p><em>P.S.:</em> In fact, I <em>don’t</em> think rational agents should always defect in one-shot Prisoner’s Dilemmas, when the other player will cooperate if it expects you to do the same. I think there are situations where two agents can rationally achieve <span class="equation">(<em>C</em>,<em>C</em>)</span> as opposed to <span class="equation">(<em>D</em>,<em>D</em>)</span>, and reap the associated benefits.<span class="citation"><a id="citation1"></a><a href="#footnote1">1</a></span>
+</p><p class="zh-translation" lang="zh-CN"><em>附言：</em> 事实上，我*并不*认为理性智能体在一次性囚徒困境中都应当背叛——当对方若预期你合作也会合作时。我认为存在一些情境，两个智能体可以理性地达成 (<em>C</em>,<em>C</em>) 而非 (<em>D</em>,<em>D</em>)，并收获随之而来的好处。<a href="#footnote1">1</a></p>
+<p>I’ll explain some of my reasoning when I discuss <a class="wikilink" href="Newcombs-Problem-And-Regret-Of-Rationality.html">Newcomb’s Problem</a>. But we can’t talk about whether <a class="urllink" href="https://intelligence.org/files/TDT.pdf" rel="nofollow">rational cooperation is possible</a> in this dilemma until we’ve dispensed with the visceral sense that the <span class="equation">(<em>C</em>,<em>C</em>)</span> outcome is <em>nice</em> or <em>good</em> in itself. We have to see past the prosocial <a class="wikilink" href="Sneaking-In-Connotations.html">label</a> “mutual cooperation” if we are to grasp the math. If you intuit that <span class="equation">(<em>C</em>,<em>C</em>)</span> trumps <span class="equation">(<em>D</em>,<em>D</em>)</span> from Player 1’s perspective, but don’t intuit that <span class="equation">(<em>D</em>,<em>C</em>)</span> also trumps <span class="equation">(<em>C</em>,<em>C</em>)</span>, you haven’t yet appreciated what makes this problem difficult.
+</p><p class="zh-translation" lang="zh-CN">我会在讨论<a href="Newcombs-Problem-And-Regret-Of-Rationality.html">纽科姆问题</a>时解释我的一部分推理。但在我们摆脱「(<em>C</em>,<em>C</em>) 这个结果本身是*好的*、<em>善的</em>」这种发自内脏的感觉之前，我们无法谈论这个困境中<a href="https://intelligence.org/files/TDT.pdf" rel="noopener" target="_blank">理性的合作是否可能</a>。要把握其中的数学，我们必须看穿「相互合作」这个亲社会的<a href="Sneaking-In-Connotations.html">标签</a>。如果你从玩家 1 的视角直觉到 (<em>C</em>,<em>C</em>) 胜过 (<em>D</em>,<em>D</em>)，却没有直觉到 (<em>D</em>,<em>C</em>) 也胜过 (<em>C</em>,<em>C</em>)，那你就还没有体会到这个问题难在哪里。</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/tn/the_true_prisoners_dilemma#comments" rel="nofollow" title="View Less Wrong discussion thread for “The True Prisoner’s Dilemma”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="footnotes">
+<p><a id="footnote1"></a> <span class="footnote"> Eliezer Yudkowsky, <em>Timeless Decision Theory</em>, Unpublished manuscript (Machine Intelligence Research Institute, Berkeley, CA, 2010), <a class="urllink" href="http://intelligence.org/files/TDT.pdf" rel="nofollow">http://intelligence.org/files/TDT.pdf</a>. </span><span class="back_to_citation_link"><a href="#citation1">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Eliezer Yudkowsky，<em>Timeless Decision Theory</em>(《无时间决策论》)，未发表手稿(Machine Intelligence Research Institute，加州伯克利，2010)，<a href="http://intelligence.org/files/TDT.pdf" rel="noopener" target="_blank">http://intelligence.org/files/TDT.pdf</a>。<a href="#citation1">↩︎</a></p></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Magical-Categories.html">Magical Categories</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-V-Mere-Goodness.html">Book</a>
+</p>
+<p><a class="wikilink" href="Value-Theory-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Sympathetic-Minds.html">Sympathetic Minds</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

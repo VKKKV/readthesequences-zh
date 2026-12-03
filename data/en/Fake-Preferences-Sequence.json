@@ -1,0 +1,93 @@
+{
+ "slug": "Fake-Preferences-Sequence",
+ "title": "Fake Preferences - Sequence",
+ "kind": "sequence",
+ "book": "Book-V-Mere-Goodness",
+ "sequence": "Fake-Preferences-Sequence",
+ "prev": "https://www.readthesequences.com/Class-Project",
+ "next": "https://www.readthesequences.com/Not-For-The-Sake-Of-Happiness-Alone",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/ValueTheorySequence",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/QuantifiedHumanismSequence",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/EndsAnIntroduction",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/NotForTheSakeOfHappinessAlone",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/FakeSelfishness",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/FakeMorality",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/FakeUtilityFunctions",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/DetachedLeverFallacy",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/DreamsOfAIDesign",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/TheDesignSpaceOfMindsInGeneral",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/Book-V-MereGoodness",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Fake Preferences"
+  },
+  {
+   "t": "quote",
+   "x": "> *Mere Goodness* collects three sequences of blog posts on human value: “Fake Preferences” \\[this sequence\\] (on failed attempts at theories of value), “[Value Theory][5]” (on obstacles to developing a new theory, and some intuitively desirable features of such a theory), and “[Quantified Humanism][6]” (on the tricky question of how we should *apply* such theories to our ordinary moral intuitions and decision-making). \n> \n> —Rob Bensinger,  \n> [Ends: An Introduction][7]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Not for the Sake of Happiness (Alone)][8] \n2.  [Fake Selfishness][9] \n3.  [Fake Morality][10] \n4.  [Fake Utility Functions][11] \n5.  [Detached Lever Fallacy][12] \n6.  [Dreams of AI Design][13] \n7.  [The Design Space of Minds-in-General][14]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[Ends: An Introduction][7]"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Beautiful Probability </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/Beautiful-Probability?action=source" target="blank" title="View PmWiki source for “Beautiful Probability”">Source</a><a class="wikilink" href="https://www.readthesequences.com/Beautiful-Probability?action=markdown" target="blank" title="View “Beautiful Probability” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Beautiful-Probability" rel="nofollow" title="View the Talk page for “Beautiful Probability”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Beautiful Probability</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>Should we expect rationality to be, <em>on some level</em>, simple? Should we search and hope for <em>underlying</em> beauty in the arts of belief and choice?
+</p><p class="zh-translation" lang="zh-CN">我们是否应当期待，理性*在某个层次上*是简单的？在信念与选择这两门技艺中，我们是否应当去寻找、并期待发现*底层的*美？</p>
+<p>Let me introduce this issue by borrowing a complaint of the late great Bayesian Master, E. T. Jaynes:<span class="citation"><a id="citation1"></a><a href="#footnote1">1</a></span>
+</p><p class="zh-translation" lang="zh-CN">让我借用已故伟大的贝叶斯宗师 E. T. 杰恩斯(E. T. Jaynes)的一句抱怨来引出这个问题：<sup class="fn"><a href="#footnote1">1</a></sup></p>
+<blockquote>
+<p>Two medical researchers use the same treatment independently, in different hospitals. Neither would stoop to falsifying the data, but one had decided beforehand that because of finite resources he would stop after treating <em>n</em> = 100 patients, however many cures were observed by then. The other had staked his reputation on the efficacy of the treatment, and decided he would not stop until he had data indicating a rate of cures definitely greater than 60%, however many patients that might require. But in fact, both stopped with exactly the same data: <em>n</em> = 100 [patients], <em>r</em> = 70 [cures]. Should we then draw different conclusions from their experiments?” [Presumably the two control groups also had equal results.]
+</p></blockquote>
+<p><a class="urllink" href="https://www.greaterwrong.com/lw/mt/beautiful_probability/hnz" rel="nofollow">Cyan</a> directs us to <a class="urllink" href="https://web.archive.org/web/20081116034128/http://www.inference.phy.cam.ac.uk/mackay/itprnn/ps/457.466.pdf" rel="nofollow">chapter 37</a> of MacKay’s <a class="urllink" href="https://web.archive.org/web/20080823053541/http://www.inference.phy.cam.ac.uk/mackay/itila/book.html" rel="nofollow">excellent statistics book</a>, free online, for a more thorough explanation of this problem.<span class="citation"><a id="citation2"></a>2</span>
+</p><p class="zh-translation" lang="zh-CN"><a href="https://www.greaterwrong.com/lw/mt/beautiful_probability/hnz" rel="noopener" target="_blank">Cyan</a> 指引我们去看<a href="https://web.archive.org/web/20081116034128/http://www.inference.phy.cam.ac.uk/mackay/itprnn/ps/457.466.pdf" rel="noopener" target="_blank">第 37 章</a>，出自 MacKay 那本<a href="https://web.archive.org/web/20080823053541/http://www.inference.phy.cam.ac.uk/mackay/itila/book.html" rel="noopener" target="_blank">出色的统计学著作</a>（网上免费），那里对这个问题的解释更为详尽。<sup class="fn">2</sup></p>
+<p>According to old-fashioned statistical procedure—which I believe is still being taught today—the two researchers have performed different experiments with different stopping conditions. The two experiments <em>could</em> have terminated with different data, and therefore represent different tests of the hypothesis, requiring different statistical analyses. It’s quite possible that the first experiment will be “statistically significant,” the second not.
+</p><p class="zh-translation" lang="zh-CN">按照老派的统计程序——我相信今天仍在被教授——这两位研究者所做的是带有不同停止条件的两个不同实验。这两个实验*本可以*以不同的数据终止，因此代表着对假设的不同检验，需要不同的统计分析。很可能第一个实验会“统计显著”，而第二个不会。</p>
+<p>Whether or not you are disturbed by this says a good deal about your attitude toward probability theory, and indeed, rationality itself.
+</p><p class="zh-translation" lang="zh-CN">你对此是否感到不安，很大程度上说明了你对概率论、乃至对理性本身的态度。</p>
+<p>Non-Bayesian statisticians might shrug, saying, “Well, not all statistical tools have the same strengths and weaknesses, y’know—a hammer isn’t like a screwdriver—and if you apply different statistical tools you may get different results, just like using the same data to compute a linear regression or train a regularized neural network. You’ve got to use the right tool for the occasion. Life is messy—”
+</p><p class="zh-translation" lang="zh-CN">非贝叶斯统计学家可能会耸耸肩说：“呃，不是所有统计工具都有相同的长处和短处，你知道的——锤子不像螺丝刀——而且如果你使用不同的统计工具，就可能得到不同的结果，就像用同样的数据去做线性回归或训练一个正则化神经网络。你得因场合选用合适的工具。生活就是凌乱的——”</p>
+<p>And then there’s the Bayesian reply: “Excuse <em>you</em>? The evidential impact of a fixed experimental method, producing the same data, depends on the researcher’s private thoughts? And you have the nerve to accuse <em>us</em> of being ‘too subjective’?”
+</p><p class="zh-translation" lang="zh-CN">然后是贝叶斯的回应：“<em>你说什么</em>？一个固定的实验方法产生了相同的数据，其证据效力却取决于研究者的私人想法？而你还有脸指责*我们*‘太主观’？”</p>
+<p>If Nature is one way, the likelihood of the data coming out the way we have seen will be one thing. If Nature is another way, the likelihood of the data coming out that way will be something else. But the likelihood of a given state of Nature producing the data we have seen, has nothing to do with the researcher’s private intentions. So whatever our hypotheses about Nature, the likelihood ratio is the same, and the evidential impact is the same, and the posterior belief should be the same, between the two experiments. At least one of the two Old Style methods must discard relevant information—or simply do the wrong calculation—for the two methods to arrive at different answers.
+</p><p class="zh-translation" lang="zh-CN">如果自然是一种样子，那么数据呈现出我们所见的这种结果的似然是一回事。如果自然是另一种样子，那么数据呈现出那种结果的似然又是另一回事。但某个给定的自然状态产生我们所观察到的数据的似然，与研究者的私人意图毫无关系。所以无论我们对自然持何种假设，两个实验之间的似然比是相同的，证据效力是相同的，后验信念也应当是相同的。要让这两种方法得出不同的答案，至少这两种旧式方法中的一个必定丢弃了相关信息——或者干脆算错了。</p>
+<p>The ancient war between the Bayesians and the accursèd frequentists stretches back through decades, and I’m not going to try to recount that elder history in this essay.
+</p><p class="zh-translation" lang="zh-CN">贝叶斯派与被诅咒的频率派之间的古老战争，可以追溯到几十年前，我不打算在这篇文章里重述那段更早的历史。</p>
+<p>But one of the central conflicts is that Bayesians expect probability theory to be… what’s the word I’m looking for? “Neat?” “Clean?” “Self-consistent?”
+</p><p class="zh-translation" lang="zh-CN">但核心冲突之一在于：贝叶斯派期待概率论是……我要找的那个词是什么来着？“整齐？”“干净？”“自洽？”</p>
+<p>As Jaynes says, the theorems of Bayesian probability are just that, <em>theorems</em> in a coherent proof system. No matter what derivations you use, in what order, the results of Bayesian probability theory should always be consistent—every theorem compatible with every other theorem.
+</p><p class="zh-translation" lang="zh-CN">正如杰恩斯所说，贝叶斯概率的那些定理就是这样——一个融贯证明系统中的*定理*。无论你使用什么推导、以什么顺序推导，贝叶斯概率论的结果都应当始终一致——每一条定理都与其他所有定理相容。</p>
+<p>If you want to know the sum 10+10, you can redefine it as (2 × 5) + (7 + 3) or as (2 × (4 + 6)) or use whatever other <em>legal</em> tricks you like, but the result always has to come out to be the same, in this case, 20. If it comes out as 20 one way and 19 the other way, then you may conclude you did something illegal on at least one of the two occasions. (In arithmetic, the illegal operation is usually division by zero; in probability theory, it is usually an infinity that was not taken as the limit of a finite process.)
+</p><p class="zh-translation" lang="zh-CN">如果你想知道 10+10 的和，你可以把它重新定义为 (2 × 5) + (7 + 3) 或 (2 × (4 + 6))，或者用任何其他你喜欢的*合法*花招，但结果总必须是同一个，在这里就是 20。如果一种算法得出 20，换一种算法却得出 19，那你就可以断定自己在至少其中一次做了什么不合法的事。（在算术中，不合法的运算通常是除以零；在概率论中，通常是把一个并非作为有限过程之极限的无穷当成了数。）</p>
+<p>If you get the result 19 = 20, look hard for that error you just made, because it’s unlikely that you’ve sent arithmetic itself up in smoke. If anyone should ever succeed in deriving a <em>real</em> contradiction from Bayesian probability theory—like, say, two different evidential impacts from the same experimental method yielding the same results—then the whole edifice goes up in smoke. Along with set theory, ’cause I’m pretty sure ZF provides a model for probability theory.
+</p><p class="zh-translation" lang="zh-CN">如果你得出 19 = 20 这样的结果，那就使劲去找你刚刚犯的那个错误吧，因为你不太可能把算术本身给炸掉了。如果有人真的成功从贝叶斯概率论中推出了一个*真正的*矛盾——比如说，同一个实验方法产生同样的结果，却有两种不同的证据效力——那么整座大厦就会灰飞烟灭。连带集合论一起，因为我相当确定 ZF 为概率论提供了一个模型。</p>
+<p>Math! That’s the word I was looking for. Bayesians expect probability theory to be <em>math</em>. That’s why we’re interested in Cox’s Theorem and its many extensions, showing that any representation of uncertainty which obeys certain constraints has to map onto probability theory. Coherent math is great, but unique math is even better.
+</p><p class="zh-translation" lang="zh-CN">数学！这就是我要找的那个词。贝叶斯派期待概率论是*数学*。这就是为什么我们对 Cox 定理及其众多推广感兴趣——它们表明，任何服从某些约束的不确定性表示，都必然映射到概率论上。融贯的数学很好，但唯一的数学更好。</p>
+<p>And yet… <em>should</em> rationality be math? It is by no means a foregone conclusion that probability should be pretty. The real world is messy—so shouldn’t you need messy reasoning to handle it? Maybe the non-Bayesian statisticians, with their vast collection of ad-hoc methods and ad-hoc justifications, are strictly more competent because they have a strictly larger toolbox. It’s nice when problems are clean, but they usually aren’t, and you have to live with that.
+</p><p class="zh-translation" lang="zh-CN">然而……理性*应当*是数学吗？概率应当是漂亮的，这绝不是理所当然的结论。现实世界是凌乱的——那么你处理它，不就应该需要凌乱的推理吗？也许那些非贝叶斯统计学家，凭借他们那一大堆临时凑合的方法与临时凑合的理由，反而严格地更有能力，因为他们有一个严格更大的工具箱。问题干净的时候是很好，但它们通常并不干净，而你只能接受这一点。</p>
+<p>After all, it’s a well-known fact that you can’t use Bayesian methods on many problems because the Bayesian calculation is <a class="wikilink" href="Is-Reality-Ugly.html">computationally intractable</a>. So why not let many flowers bloom? Why not have more than one tool in your toolbox?
+</p><p class="zh-translation" lang="zh-CN">毕竟，众所周知，在许多问题上你不能使用贝叶斯方法，因为贝叶斯计算在<a href="Is-Reality-Ugly.html">计算上难以处理</a>。那么，何不让百花齐放？何不在工具箱里多放几件工具？</p>
+<p><em>That’s</em> the fundamental difference in mindset. Old School statisticians thought in terms of <em>tools</em>, tricks to throw at particular problems. Bayesians—at least this Bayesian, though I don’t think I’m speaking only for myself—we think in terms of <em>laws</em>.
+</p><p class="zh-translation" lang="zh-CN">*那*就是心态上的根本差异。旧派统计学家是以*工具*来思考的，是把各种花招扔向特定问题。贝叶斯派——至少这一位贝叶斯派，不过我不认为我只是在代表自己说话——我们是以*定律*来思考的。</p>
+<p>Looking for laws isn’t the same as looking for especially neat and pretty tools. The Second Law of Thermodynamics isn’t an especially neat and pretty refrigerator.
+</p><p class="zh-translation" lang="zh-CN">寻找定律，并不等于寻找格外整齐漂亮的工具。热力学第二定律并不是一台格外整齐漂亮的冰箱。</p>
+<p>The Carnot cycle is an ideal engine—in fact, <em>the</em> ideal engine. No engine powered by two heat reservoirs can be more efficient than a Carnot engine. As a corollary, all thermodynamically reversible engines operating between the same heat reservoirs are equally efficient.
+</p><p class="zh-translation" lang="zh-CN">卡诺循环是一台理想热机——事实上，是*那台*理想热机。任何由两个热库驱动的热机，效率都不可能超过卡诺热机。作为推论，所有在相同热库之间运行的热力学可逆热机，效率都相同。</p>
+<p>But, of course, you can’t use a Carnot engine to power a real car. A real car’s engine bears the same resemblance to a Carnot engine that the car’s tires bear to perfect rolling cylinders.
+</p><p class="zh-translation" lang="zh-CN">但当然，你不能用卡诺热机去驱动一辆真实的汽车。真实汽车的发动机与卡诺热机的相似程度，就跟汽车轮胎与完美的滚动圆柱的相似程度一样。</p>
+<p>Clearly, then, a Carnot engine is a useless <em>tool</em> for building a real-world car. The Second Law of Thermodynamics, obviously, is not applicable here. It’s too hard to make an engine that obeys it, in the real world. Just ignore thermodynamics—use whatever works.
+</p><p class="zh-translation" lang="zh-CN">那么显然，卡诺热机对于造一辆现实世界的汽车来说是一件无用的*工具*。热力学第二定律，很明显，在这里并不适用。在现实世界中，要造出一台服从它的热机太难了。干脆无视热力学——用什么管用就用什么。</p>
+<p>This is the sort of confusion that I think reigns over they who still cling to the Old Ways.
+</p><p class="zh-translation" lang="zh-CN">我认为，正是这类混乱支配着那些仍然固守旧路的人。</p>
+<p>No, you can’t always do the exact Bayesian calculation for a problem. Sometimes you must seek an approximation; often, indeed. This doesn’t mean that probability theory has ceased to apply, any more than your inability to calculate the aerodynamics of a 747 on an atom-by-atom basis implies that the 747 is not made out of atoms. Whatever approximation you use, it works to the extent that it approximates the ideal Bayesian calculation—and fails to the extent that it departs.
+</p><p class="zh-translation" lang="zh-CN">不，你并不总能对一个题目做出精确的贝叶斯计算。有时你必须寻求近似；实际上常常如此。这并不意味着概率论不再适用，正如你无法逐个原子地计算一架 747 的空气动力学，并不意味着这架 747 不是由原子构成的。无论你用什么近似，它在近似理想贝叶斯计算的程度上有效——在偏离的程度上失效。</p>
+<p>Bayesianism’s coherence and uniqueness proofs cut both ways. Just as any calculation that obeys Cox’s coherency axioms (or any of the many reformulations and generalizations) must map onto probabilities, so too, anything that is not Bayesian must fail one of the coherency tests. This, in turn, opens you to punishments like Dutch-booking (accepting combinations of bets that are sure losses, or rejecting combinations of bets that are sure gains).
+</p><p class="zh-translation" lang="zh-CN">贝叶斯主义的融贯性与唯一性证明是双向的。正如任何服从 Cox 融贯性公理（或众多重新表述与推广中的任何一种）的计算都必然映射到概率上，任何不是贝叶斯的东西也必然通不过其中某一项融贯性检验。这反过来就让你暴露在“荷兰赌”（Dutch-booking，接受一组必输的赌注组合，或拒绝一组必赢的赌注组合）之类的惩罚之下。</p>
+<p>You may not be able to compute the optimal answer. But whatever approximation you use, both its failures and successes will be <em>explainable</em> in terms of Bayesian probability theory. You may not know the explanation; that does not mean no explanation exists.
+</p><p class="zh-translation" lang="zh-CN">你可能无法算出最优答案。但无论你用什么近似，它的失败与成功都将可以用贝叶斯概率论来*解释*。你可能不知道那解释；这并不意味着解释不存在。</p>
+<p>So you want to use a linear regression, instead of doing Bayesian updates? But look to the underlying structure of the linear regression, and you see that it corresponds to picking the best point estimate given a Gaussian likelihood function and a uniform prior over the parameters.
+</p><p class="zh-translation" lang="zh-CN">所以你想用线性回归，而不是做贝叶斯更新？那就看看线性回归的底层结构，你会看到它对应于：在高斯似然函数与参数上的均匀先验之下，挑出最佳的点估计。</p>
+<p>You want to use a regularized linear regression, because that works better in practice? Well, that corresponds (says the Bayesian) to having a Gaussian prior over the weights.
+</p><p class="zh-translation" lang="zh-CN">你想用正则化线性回归，因为它在实践中效果更好？那么（贝叶斯派说）这对应于在权重上设定一个高斯先验。</p>
+<p>Sometimes you can’t use Bayesian methods <em>literally</em>; often, indeed. But when you <em>can</em> use the exact Bayesian calculation that uses every scrap of available knowledge, you are done. You will never find a statistical method that yields a <em>better</em> answer. You may find a cheap approximation that works excellently nearly all the time, and it will be cheaper, but it will not be more accurate. Not unless the other method uses knowledge, perhaps in the form of disguised prior information, that you are not allowing into the Bayesian calculation; and then when you feed the prior information into the Bayesian calculation, the Bayesian calculation will again be equal or superior.
+</p><p class="zh-translation" lang="zh-CN">有时你不能*字面地*使用贝叶斯方法；实际上常常如此。但当你能*用上*那个用尽每一点可用知识的精确贝叶斯计算时，你就完事了。你永远找不到能给出*更好*答案的统计方法。你可能会找到一种廉价的近似，它在几乎所有时候都表现优异，它会更廉价，但不会更准确。除非另一种方法使用了某些知识——也许是以伪装过的先验信息的形式——而你不让这些知识进入贝叶斯计算；而一旦你把这些先验信息喂进贝叶斯计算，贝叶斯计算又会同样好或更好。</p>
+<p>When you use an Old Style ad-hoc statistical tool with an ad-hoc (but often quite interesting) justification, you never know if someone else will come up with an even more clever tool tomorrow. But when you <em>can</em> directly use a calculation that mirrors the Bayesian law, you’re <em>done</em>—like managing to put a Carnot heat engine into your car. It is, as the saying goes, “Bayes-optimal.”
+</p><p class="zh-translation" lang="zh-CN">当你使用一件旧式临时统计工具、配上一套临时（但往往相当有趣）的理由时，你永远不知道明天会不会有人想出更聪明的工具。但当你*能够*直接使用一个映照贝叶斯定律的计算时，你就*完事*了——就像设法把一台卡诺热机装进了你的汽车。用俗话说，它是“贝叶斯最优”的。</p>
+<p>It seems to me that the toolboxers are looking at the sequence of cubes { 1, 8, 27, 64, 125, ... } and pointing to the first differences { 7, 19, 37, 61, ... } and saying “Look, life isn’t always so neat—you’ve got to adapt to circumstances.” And the Bayesians are pointing to the third differences, the underlying stable level { 6, 6, 6, 6, 6, … }. And the critics are saying, “What the heck are you talking about? It’s 7, 19, 37 not 6, 6, 6. You are oversimplifying this messy problem; you are too attached to simplicity.”
+</p><p class="zh-translation" lang="zh-CN">在我看来，工具箱派是在看着那串立方数 { 1, 8, 27, 64, 125, ... }，指着它的一阶差分 { 7, 19, 37, 61, ... } 说：“瞧，生活并不总是那么整齐——你得适应环境。”而贝叶斯派指着三阶差分，那个底层的稳定层次 { 6, 6, 6, 6, 6, … }。批评者则说：“你到底在说什么？是 7、19、37，不是 6、6、6。你把这个凌乱的问题过度简化了；你太执着于简单。”</p>
+<p>It’s not necessarily simple on a <em>surface</em> level. You have to dive deeper than that to find stability.
+</p><p class="zh-translation" lang="zh-CN">它在*表层*上未必简单。你得潜得比那更深，才能找到稳定。</p>
+<p>Think laws, not tools. Needing to calculate approximations to a law doesn’t change the law. Planes are still atoms, they aren’t governed by special exceptions in Nature for aerodynamic calculations. The approximation exists in the map, not in the territory. You can know the Second Law of Thermodynamics, and yet apply yourself as an engineer to build an imperfect car engine. The Second Law does not cease to be applicable; your knowledge of that law, and of Carnot cycles, helps you get as close to the ideal efficiency as you can.
+</p><p class="zh-translation" lang="zh-CN">想定律，不要想工具。需要计算一条定律的近似，并不改变那条定律。飞机仍然由原子构成，它们并不受自然中为空气动力学计算而设的特别例外所支配。近似存在于地图之中，不在疆域之中。你可以懂得热力学第二定律，同时作为一名工程师去动手造一台不完美的汽车发动机。第二定律并不因此失去适用性；你对这条定律、对卡诺循环的知识，帮助你尽可能接近理想效率。</p>
+<p>We aren’t enchanted by Bayesian methods merely because they’re beautiful. The beauty is a side effect. Bayesian <em>theorems</em> are elegant, coherent, optimal, and provably unique because they are <em>laws</em>.
+</p><p class="zh-translation" lang="zh-CN">我们被贝叶斯方法迷住，并不只是因为它美。美是副产品。贝叶斯的*定理*之所以优雅、融贯、最优、且可证明是唯一的，是因为它们是*定律*。</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/mt/beautiful_probability#comments" rel="nofollow" title="View Less Wrong discussion thread for “Beautiful Probability”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="footnotes">
+<p><a id="footnote1"></a> <span class="footnote"> Edwin T. Jaynes, “Probability Theory as Logic,” in <em>Maximum Entropy and Bayesian Methods</em>, ed. Paul F. Fougère (Springer Netherlands, 1990). </span><span class="back_to_citation_link"><a href="#citation1">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Edwin T. Jaynes，“Probability Theory as Logic”，收入 <em>Maximum Entropy and Bayesian Methods</em>，Paul F. Fougère 编（Springer Netherlands，1990）。<a class="backref" href="#citation1">↩</a></p>
+<p> <span class="footnote"> David J. C. MacKay, <em>Information Theory, Inference, and Learning Algorithms</em> (New York: Cambridge University Press, 2003). </span><span class="back_to_citation_link"><a href="#citation2">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">David J. C. MacKay，<em>Information Theory, Inference, and Learning Algorithms</em>（纽约：Cambridge University Press，2003）。<a class="backref" href="#citation2">↩</a></p></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Is-Reality-Ugly.html">Is Reality Ugly?</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-IV-Mere-Reality.html">Book</a>
+</p>
+<p><a class="wikilink" href="Lawful-Truth-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Outside-The-Laboratory.html">Outside the Laboratory</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

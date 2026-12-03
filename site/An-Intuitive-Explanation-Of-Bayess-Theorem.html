@@ -1,0 +1,543 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>An Intuitive Explanation of Bayes’s Theorem  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/An-Intuitive-Explanation-Of-Bayess-Theorem?action=source" target="blank" title="View PmWiki source for “An Intuitive Explanation of Bayes’s Theorem”">Source</a><a class="wikilink" href="https://www.readthesequences.com/An-Intuitive-Explanation-Of-Bayess-Theorem?action=markdown" target="blank" title="View “An Intuitive Explanation of Bayes’s Theorem” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/An-Intuitive-Explanation-Of-Bayess-Theorem" rel="nofollow" title="View the Talk page for “An Intuitive Explanation of Bayes’s Theorem”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>An Intuitive Explanation of<br/>Bayes’s Theorem</h1>
+<p style="text-align: center;"> ❦
+</p>
+<div style="max-width:620px; margin:auto; margin-bottom:2em; ">
+<p style="width: 80%; padding: 1em; background-color: #f1f1f1; font-size: 75%;"> [<strong>Editor’s Note:</strong> This is an abridgement of the <a class="urllink" href="http://yudkowsky.net/rational/bayes" rel="nofollow">original</a> version of this essay, which contained many interactive elements.]
+</p><p class="zh-translation" lang="zh-CN">[<strong>编者注：</strong>本文是<a href="http://yudkowsky.net/rational/bayes" rel="noopener" target="_blank">原文</a>的节选，原文包含许多互动元素。]</p></div>
+<p>Your friends and colleagues are talking about something called “Bayes’s Theorem” or “Bayes’s Rule,” or something called Bayesian reasoning. They sound really enthusiastic about it, too, so you google and find a web page about Bayes’s Theorem and…
+</p><p class="zh-translation" lang="zh-CN">你的朋友和同事在谈论某种叫「贝叶斯定理」或「贝叶斯法则」的东西，或者叫贝叶斯推理。他们谈起它时显得热情洋溢，于是你上网搜索，找到一个讲贝叶斯定理的网页，然后……</p>
+<p>It’s this equation. That’s all. Just one equation. The page you found gives a definition of it, but it doesn’t say what it is, or why it’s useful, or why your friends would be interested in it. It looks like this random statistics thing.
+</p><p class="zh-translation" lang="zh-CN">就是这条公式。仅此而已。只有一条公式。你找到的那个页面给出了它的定义，却没有说明它是什么、为什么有用、你的朋友为什么会对它感兴趣。它看起来就像那种随机的统计玩意儿。</p>
+<p>Why does a mathematical concept generate this strange enthusiasm in its students? What is the so-called Bayesian Revolution now sweeping through the sciences, which claims to subsume even the experimental method itself as a special case? What is the secret that the adherents of Bayes know? What is the light that they have seen?
+</p><p class="zh-translation" lang="zh-CN">为什么一个数学概念会在学生心中激起这种奇特的热情？所谓「贝叶斯革命」如今正席卷各门科学，甚至声称把实验方法本身也作为一个特例纳入其中——这究竟是怎么回事？贝叶斯的信徒们知道的秘密是什么？他们看见的是什么光？</p>
+<p>Soon you will know. Soon you will be one of us.
+</p><p class="zh-translation" lang="zh-CN">很快你就会知道。很快你就会成为我们中的一员。</p>
+<p>While there are a few existing online explanations of Bayes’s Theorem, my experience with trying to introduce people to Bayesian reasoning is that the existing online explanations are too abstract. Bayesian reasoning is very <em>counterintuitive</em>. People do not employ Bayesian reasoning intuitively, find it very difficult to learn Bayesian reasoning when tutored, and rapidly forget Bayesian methods once the tutoring is over. This holds equally true for novice students and highly trained professionals in a field. Bayesian reasoning is apparently one of those things which, like quantum mechanics or the Wason Selection Test, is inherently difficult for humans to grasp with our built-in mental faculties.
+</p><p class="zh-translation" lang="zh-CN">虽然网上已有少数关于贝叶斯定理的解释，但我在试着向人介绍贝叶斯推理时的体会是：现有的在线解释太抽象了。贝叶斯推理非常*反直觉*。人们不会凭直觉运用贝叶斯推理，有人辅导时也觉得它极难学会，而辅导一旦结束，又会迅速忘掉贝叶斯方法。这对新手学生如此，对某一领域训练有素的专业人士也同样如此。贝叶斯推理显然属于那种东西：像量子力学或沃森选择测验一样，天生就难以用我们内置的心智官能去把握。</p>
+<p>Or so they claim. Here you will find an attempt to offer an <em>intuitive</em> explanation of Bayesian reasoning—an excruciatingly gentle introduction that invokes all the human ways of grasping numbers, from natural frequencies to spatial visualization. The intent is to convey, not abstract rules for manipulating numbers, but what the numbers mean, and why the rules are what they are (and cannot possibly be anything else). When you are finished reading this, you will see Bayesian problems in your dreams.
+</p><p class="zh-translation" lang="zh-CN">至少他们是这么声称的。在这里，你将看到一次为贝叶斯推理提供*直观*解释的尝试——一份温和到令人痛苦的入门，调动人类把握数字的一切方式，从自然频率到空间可视化。其意图不是传达操纵数字的抽象规则，而是传达这些数字意味着什么，以及规则为什么是现在这样（而且不可能是别的样子）。读完本文，你做梦都会看见贝叶斯问题。</p>
+<p>And let’s begin.
+</p><p class="zh-translation" lang="zh-CN">那就开始吧。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>Here’s a story problem about a situation that doctors often encounter:
+</p><p class="zh-translation" lang="zh-CN">下面是一道应用题，描述的是医生常遇到的情形：</p>
+<blockquote>
+<p>1% of women at age forty who participate in routine screening have breast cancer. 80% of women with breast cancer will get positive mammographies. 9.6% of women without breast cancer will also get positive mammographies. A woman in this age group had a positive mammography in a routine screening. What is the probability that she actually has breast cancer?
+</p><p class="zh-translation" lang="zh-CN">四十岁参加常规筛查的女性中，有 1% 患有乳腺癌。患乳腺癌的女性中，80% 会得到乳房 X 光检查阳性结果。未患乳腺癌的女性中，9.6% 也会得到阳性结果。该年龄段的一位女性在常规筛查中乳房 X 光检查呈阳性。她实际患乳腺癌的概率是多少？</p></blockquote>
+<p>What do you think the answer is? If you haven’t encountered this kind of problem before, please take a moment to come up with your own answer before continuing.
+</p><p class="zh-translation" lang="zh-CN">你认为答案是多少？如果你以前没遇到过这类问题，请先花一点时间想出你自己的答案，再往下读。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>Next, suppose I told you that most doctors get the same wrong answer on this problem—usually, only around 15% of doctors get it right. (“Really? 15%? Is that a real number, or an urban legend based on an Internet poll?” It’s a real number. See Casscells, Schoenberger, and Graboys <span class="year">1978</span>;<span class="citation"><a id="citation1"></a><a href="#footnote1">1</a></span> Eddy <span class="year">1982</span>;<span class="citation"><a id="citation2"></a><a href="#footnote2">2</a></span> Gigerenzer and Hoffrage <span class="year">1995</span>;<span class="citation"><a id="citation3"></a><a href="#footnote3">3</a></span> and many other studies. It’s a surprising result which is easy to replicate, so it’s been extensively replicated.)
+</p><p class="zh-translation" lang="zh-CN">接下来，假设我告诉你，大多数医生在这道题上都会给出同样的错误答案——通常只有约 15% 的医生答对。(「真的吗？15%？这是个真实数字，还是根据网上投票编出来的都市传说？」这是真实数字。见 Casscells、Schoenberger 与 Graboys 1978 年；<a href="#footnote1">1</a> Eddy 1982 年；<a href="#footnote2">2</a> Gigerenzer 与 Hoffrage 1995 年；<a href="#footnote3">3</a> 以及许多其他研究。这是个令人惊讶的结果，而且容易复现，因此已被大量复现。)</p>
+<p>On the story problem above, most doctors estimate the probability to be between 70% and 80%, which is wildly incorrect.
+</p><p class="zh-translation" lang="zh-CN">对于上面那道应用题，大多数医生估计的概率在 70% 到 80% 之间，这错得离谱。</p>
+<p>Here’s an alternate version of the problem on which doctors fare somewhat better:
+</p><p class="zh-translation" lang="zh-CN">下面是这道题的另一个版本，医生们在它上面的表现稍好一些：</p>
+<blockquote>
+<p>10 out of 1,000 women at age forty who participate in routine screening have breast cancer. 800 out of 1,000 women with breast cancer will get positive mammographies. 96 out of 1,000 women without breast cancer will also get positive mammographies. If 1,000 women in this age group undergo a routine screening, about what fraction of women with positive mammographies will actually have breast cancer?
+</p><p class="zh-translation" lang="zh-CN">1,000 名四十岁参加常规筛查的女性中，有 10 人患乳腺癌。患乳腺癌的女性中，1,000 人里有 800 人会得到阳性结果。未患乳腺癌的女性中，1,000 人里有 96 人也会得到阳性结果。如果该年龄段有 1,000 名女性接受常规筛查，那么乳房 X 光检查呈阳性的女性中，实际患乳腺癌的约占多大比例？</p></blockquote>
+<p>And finally, here’s the problem on which doctors fare best of all, with 46%— nearly half—arriving at the correct answer:
+</p><p class="zh-translation" lang="zh-CN">最后是医生们表现最好的一版，有 46%——将近一半——得出了正确答案：</p>
+<blockquote>
+<p>100 out of 10,000 women at age forty who participate in routine screening have breast cancer. 80 of every 100 women with breast cancer will get a positive mammography. 950 out of 9,900 women without breast cancer will also get a positive mammography. If 10,000 women in this age group undergo a routine screening, about what fraction of women with positive mammographies will actually have breast cancer?
+</p><p class="zh-translation" lang="zh-CN">10,000 名四十岁参加常规筛查的女性中，有 100 人患乳腺癌。每 100 名患乳腺癌的女性中有 80 人会得到阳性结果。9,900 名未患乳腺癌的女性中有 950 人也会得到阳性结果。如果该年龄段有 10,000 名女性接受常规筛查，那么乳房 X 光检查呈阳性的女性中，实际患乳腺癌的约占多大比例？</p></blockquote>
+<div class="wrapper">
+<hr/>
+</div>
+<p>The correct answer is 7.8%, obtained as follows: Out of 10,000 women, 100 have breast cancer; 80 of those 100 have positive mammographies. From the same 10,000 women, 9,900 will not have breast cancer and of those 9,900 women, 950 will also get positive mammographies. This makes the total number of women with positive mammographies 950 + 80 or 1,030. Of those 1,030 women with positive mammographies, 80 will have cancer. Expressed as a proportion, this is 80/1,030 or 0.07767 or 7.8%.
+</p><p class="zh-translation" lang="zh-CN">正确答案是 7.8%，计算如下：10,000 名女性中，100 人患乳腺癌；这 100 人中有 80 人呈阳性。同样这 10,000 名女性中，9,900 人不患乳腺癌，而这 9,900 人中有 950 人也呈阳性。于是乳房 X 光检查呈阳性的女性总数为 950 + 80，即 1,030 人。这 1,030 名阳性女性中，有 80 人患癌。用比例表示，就是 80/1,030，即 0.07767，或 7.8%。</p>
+<p>To put it another way, before the mammography screening, the 10,000 women can be divided into two groups:
+</p><p class="zh-translation" lang="zh-CN">换一种说法：在做乳房 X 光筛查之前，这 10,000 名女性可以分为两组：</p>
+<ul><li>Group 1: 100 women <em>with</em> breast cancer.
+</li><li>Group 2: 9,900 women <em>without</em> breast cancer.
+</li></ul><p>Summing these two groups gives a total of 10,000 patients, confirming that none have been lost in the math. After the mammography, the women can be divided into four groups:
+</p><p class="zh-translation" lang="zh-CN">这两组相加共 10,000 名受检者，确认没有人在计算中被弄丢。做完乳房 X 光检查后，这些女性可以分为四组：</p>
+<ul><li>Group <em>A</em>: 80 women <em>with</em> breast cancer and a <em>positive</em> mammo­graphy.
+</li><li>Group <em>B</em>: 20 women <em>with</em> breast cancer and a <em>negative</em> mammo­graphy.
+</li><li>Group <em>C</em>: 950 women <em>without</em> breast cancer and a <em>positive</em> mammo­graphy.
+</li><li>Group <em>D</em>: 8,950 women <em>without</em> breast cancer and a <em>negative</em> mammo­graphy.
+</li></ul><p>The sum of groups <em>A</em> and <em>B</em>, the groups with breast cancer, corresponds to group 1; and the sum of groups <em>C</em> and <em>D</em>, the groups without breast cancer, corresponds to group 2. If you administer a mammography to 10,000 patients, then out of the 1,030 with positive mammographies, eighty of those positive-mammography patients will have cancer. This is the correct answer, the answer a doctor should give a positive-mammography patient if she asks about the chance she has breast cancer; if thirteen patients ask this question, roughly one out of those thirteen will have cancer.
+</p><p class="zh-translation" lang="zh-CN"><em>A</em> 组与 <em>B</em> 组之和，即患乳腺癌的两组，对应第 1 组；<em>C</em> 组与 <em>D</em> 组之和，即未患乳腺癌的两组，对应第 2 组。如果你给 10,000 名受检者做乳房 X 光检查，那么在 1,030 名呈阳性的人中，有八十名阳性受检者患癌。这就是正确答案——如果一位阳性受检者问起自己患乳腺癌的机会，医生就应当给出这个答案；如果有十三位受检者问这个问题，其中大约一位会患癌。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>The most common mistake is to ignore the original fraction of women with breast cancer, and the fraction of women without breast cancer who receive false positives, and focus only on the fraction of women with breast cancer who get positive results. For example, the vast majority of doctors in these studies seem to have thought that if around 80% of women with breast cancer have positive mammographies, then the probability of a woman with a positive mammography having breast cancer must be around 80%.
+</p><p class="zh-translation" lang="zh-CN">最常见的错误是忽略最初患乳腺癌的女性比例，以及未患乳腺癌却得到假阳性的女性比例，只盯着患乳腺癌者中得到阳性结果的比例。例如，这些研究中的绝大多数医生似乎都以为：如果约 80% 的乳腺癌患者乳房 X 光检查呈阳性，那么一位乳房 X 光检查呈阳性的女性患乳腺癌的概率必定约为 80%。</p>
+<p>Figuring out the final answer always requires <em>all three</em> pieces of information—the percentage of women with breast cancer, the percentage of women without breast cancer who receive false positives, and the percentage of women with breast cancer who receive (correct) positives.
+</p><p class="zh-translation" lang="zh-CN">要得出最终答案，永远需要*全部三项*信息——患乳腺癌的女性百分比、未患乳腺癌却得到假阳性的女性百分比，以及患乳腺癌并得到（正确）阳性的女性百分比。</p>
+<p>The original proportion of patients with breast cancer is known as the <em>prior probability</em>. The chance that a patient with breast cancer gets a positive mammography, and the chance that a patient without breast cancer gets a positive mammography, are known as the two <em>conditional probabilities</em>. Collectively, this initial information is known as <em>the priors</em>. The final answer—the estimated probability that a patient has breast cancer, given that we know she has a positive result on her mammography—is known as the <em>revised probability</em> or the <em>posterior probability</em>. What we’ve just seen is that the posterior probability depends in part on the prior probability.
+</p><p class="zh-translation" lang="zh-CN">受检者最初患乳腺癌的比例称为*先验概率*。乳腺癌患者得到阳性结果的机会，以及非乳腺癌患者得到阳性结果的机会，称为两个*条件概率*。总的来说，这些初始信息称为*先验*。最终答案——在已知一位受检者乳房 X 光检查呈阳性的条件下，对她患乳腺癌概率的估计——称为*修正概率*或*后验概率*。我们刚才看到的是：后验概率部分地取决于先验概率。</p>
+<p>To see that the final answer always depends on the original fraction of women with breast cancer, consider an alternate universe in which only one woman out of a million has breast cancer. Even if mammography in this world detects breast cancer in 8 out of 10 cases, while returning a false positive on a woman without breast cancer in only 1 out of 10 cases, there will still be a hundred thousand false positives for every real case of cancer detected. The original probability that a woman has cancer is so extremely low that, although a positive result on the mammography does <em>increase</em> the estimated probability, the probability isn’t increased to certainty or even “a noticeable chance”; the probability goes from 1:1,000,000 to 1:100,000.
+</p><p class="zh-translation" lang="zh-CN">为了看清最终答案总是取决于最初患乳腺癌的女性比例，设想一个平行宇宙，那里每百万名女性中只有一人患乳腺癌。即使在这个世界里，乳房 X 光检查能在 10 例中检出 8 例乳腺癌，而对非乳腺癌女性只在 10 例中给出 1 例假阳性，每检出一例真正的癌症，仍然会有十万例假阳性。一位女性患癌的初始概率如此之低，以至于尽管阳性结果确实*提高*了估计概率，概率也不会被提高到确定无疑，甚至算不上「一个可察觉的机会」；概率只是从 1:1,000,000 变成 1:100,000。</p>
+<p>What this demonstrates is that the mammography result doesn’t <em>replace</em> your old information about the patient’s chance of having cancer; the mammography <em>slides</em> the estimated probability in the direction of the result. A positive result slides the original probability upward; a negative result slides the probability downward. For example, in the original problem where 1% of the women have cancer, 80% of women with cancer get positive mammographies, and 9.6% of women without cancer get positive mammographies, a positive result on the mammography <em>slides</em> the 1% chance upward to 7.8%.
+</p><p class="zh-translation" lang="zh-CN">这说明，乳房 X 光检查结果并不*取代*你关于该受检者患癌机会的旧信息；它把估计概率*沿结果的方向滑动*。阳性结果把原概率向上滑，阴性结果把概率向下滑。例如，在最初那道题中，1% 的女性患癌，80% 的乳腺癌患者得到阳性结果，9.6% 的非乳腺癌患者得到阳性结果，一个阳性结果把 1% 的机会*向上滑*到 7.8%。</p>
+<p>Most people encountering problems of this type for the first time carry out the mental operation of <em>replacing</em> the original 1% probability with the 80% probability that a woman with cancer gets a positive mammography. It may seem like a good idea, but it just doesn’t work. “The probability that a woman with a positive mammography has breast cancer” is not at all the same thing as “the probability that a woman with breast cancer has a positive mammography”; they are as unlike as apples and cheese.
+</p><p class="zh-translation" lang="zh-CN">大多数人第一次遇到这类问题时，会在心里用「乳腺癌患者得到阳性结果的 80% 概率」*取代*原来的 1% 概率。这似乎是个好主意，但根本行不通。「一位乳房 X 光检查呈阳性的女性患乳腺癌的概率」与「一位乳腺癌患者乳房 X 光检查呈阳性的概率」完全不是一回事；二者之别，犹如苹果与奶酪。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p class="question"> Why did the Bayesian reasoner cross the road?</p><p class="zh-translation" lang="zh-CN">贝叶斯推理者为什么过马路？</p>
+<p> You need more information to answer this question.
+</p><p class="zh-translation" lang="zh-CN">要回答这个问题，你需要更多信息。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>Suppose that a barrel contains many small plastic eggs. Some eggs are painted red and some are painted blue. 40% of the eggs in the bin contain pearls, and 60% contain nothing. 30% of eggs containing pearls are painted blue, and 10% of eggs containing nothing are painted blue. What is the probability that a blue egg contains a pearl? For this example the arithmetic is simple enough that you may be able to do it in your head, and I would suggest trying to do so.
+</p><p class="zh-translation" lang="zh-CN">假设一个桶里装着许多塑料小蛋。有些蛋涂成红色，有些涂成蓝色。桶里 40% 的蛋含珍珠，60% 的蛋是空的。含珍珠的蛋中有 30% 涂成蓝色，空蛋中有 10% 涂成蓝色。一枚蓝蛋含珍珠的概率是多少？这个例子的算术足够简单，你也许能心算出来，我建议你试着心算一下。</p>
+<p>A more compact way of specifying the problem:
+</p><p class="zh-translation" lang="zh-CN">更紧凑地表述这个问题：</p>
+<table border="0" class="equation"><tr><td align="right" style="letter-spacing:normal; " valign="top"> <em>P</em>(pearl)
+</td><td align="center" class="equal_sign" valign="top"> =
+</td><td valign="top"> 40%
+</td></tr><tr><td align="right" style="letter-spacing:normal; " valign="top"> <em>P</em>(blue|pearl)
+</td><td align="center" class="equal_sign" valign="top"> =
+</td><td valign="top"> 30%
+</td></tr><tr><td align="right" style="letter-spacing:normal; " valign="top"> <em>P</em>(blue|¬pearl)
+</td><td align="center" class="equal_sign" valign="top"> =
+</td><td valign="top"> 10%
+</td></tr><tr><td align="right" style="letter-spacing:normal; " valign="top"> <em>P</em>(pearl|blue)
+</td><td align="center" class="equal_sign" valign="top"> =
+</td><td valign="top"> ?
+</td></tr></table>
+<p>The symbol “¬” is shorthand for “not,” so ¬pearl reads “not pearl.”
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(pearl)<br/>
+=<br/>
+40%<br/>
+<em>P</em>(blue|pearl)<br/>
+=<br/>
+30%<br/>
+<em>P</em>(blue|¬pearl)<br/>
+=<br/>
+10%<br/>
+<em>P</em>(pearl|blue)<br/>
+=<br/>
+?<br/>
+<br/>
+符号「¬」是「非」的简写，因此 ¬pearl 读作「非珍珠」。</p>
+<p>The notation <span class="equation"><em>P</em>(</span>blue|pearl) is shorthand for “the probability of blue given pearl” or “the probability that an egg is painted blue, given that the egg contains a pearl.” The item on the right side is what you <em>already know</em> or the <em>premise</em>, and the item on the left side is the <em>implication</em> or <em>conclusion</em>. If we have <span class="equation"><em>P</em>(</span>blue|pearl) = 30%, and we <em>already know</em> that some egg contains a pearl, then we can <em>conclude</em> there is a 30% chance that the egg is painted blue. Thus, the final fact we’re looking for—“the chance that a blue egg contains a pearl” or “the probability that an egg contains a pearl, if we know the egg is painted blue”—reads <span class="equation"><em>P</em>(</span>pearl|blue).
+</p><p class="zh-translation" lang="zh-CN">记号 <em>P</em>(blue|pearl) 是「已知含珍珠时呈蓝色的概率」或「已知一枚蛋含珍珠，它被涂成蓝色的概率」的简写。右侧那一项是你*已经知道*的东西，即*前提*；左侧那一项是*蕴含*或*结论*。如果我们有 <em>P</em>(blue|pearl) = 30%，并且我们*已经知道*某枚蛋含珍珠，那么我们就能*断定*这枚蛋有 30% 的机会被涂成蓝色。因此，我们要找的最终事实——「一枚蓝蛋含珍珠的机会」，或者说「已知一枚蛋被涂成蓝色，它含珍珠的概率」——写作 <em>P</em>(pearl|blue)。</p>
+<p>40% of the eggs contain pearls, and 60% of the eggs contain nothing. 30% of the eggs containing pearls are painted blue, so 12% of the eggs altogether contain pearls and are painted blue. 10% of the eggs containing nothing are painted blue, so altogether 6% of the eggs contain nothing and are painted blue. A total of 18% of the eggs are painted blue, and a total of 12% of the eggs are painted blue and contain pearls, so the chance a blue egg contains a pearl is <span class="fraction">12/18</span> or <span class="fraction">2/3</span> or around 67%.
+</p><p class="zh-translation" lang="zh-CN">40% 的蛋含珍珠，60% 的蛋是空的。含珍珠的蛋中有 30% 涂成蓝色，所以全部蛋中有 12% 既含珍珠又涂成蓝色。空蛋中有 10% 涂成蓝色，所以全部蛋中共有 6% 是空蛋且涂成蓝色。总共有 18% 的蛋涂成蓝色，而其中 12% 的蛋既涂成蓝色又含珍珠，所以一枚蓝蛋含珍珠的机会是 12/18，即 2/3，约 67%。</p>
+<p>As before, we can see the necessity of all three pieces of information by considering extreme cases. In a (large) barrel in which only one egg out of a thousand contains a pearl, knowing that an egg is painted blue slides the probability from 0.1% to 0.3% (instead of sliding the probability from 40% to 67%). Similarly, if 999 out of 1,000 eggs contain pearls, knowing that an egg is blue slides the probability from 99.9% to 99.966%; the probability that the egg does <em>not</em> contain a pearl goes from <span class="fraction">1/1,000</span> to around <span class="fraction">1/3,000</span>.
+</p><p class="zh-translation" lang="zh-CN">和前面一样，考察极端情形就能看出这三项信息缺一不可。假设一个（很大的）桶里，一千枚蛋中只有一枚含珍珠；知道一枚蛋涂成蓝色，会把概率从 0.1% 滑到 0.3%（而不是从 40% 滑到 67%）。同样，如果 1,000 枚蛋中有 999 枚含珍珠，知道一枚蛋是蓝色，会把概率从 99.9% 滑到 99.966%；这枚蛋*不*含珍珠的概率则从 1/1,000 变成约 1/3,000。</p>
+<p>On the pearl-egg problem, most respondents unfamiliar with Bayesian reasoning would probably respond that the probability a blue egg contains a pearl is 30%, or perhaps 20% (the 30% chance of a true positive minus the 10% chance of a false positive). Even if this mental operation seems like a good idea at the time, it makes no sense in terms of the question asked. It’s like the experiment in which you ask a second-grader: “If eighteen people get on a bus, and then seven more people get on the bus, how old is the bus driver?” Many second-graders will respond: “Twenty-five.” They understand when they’re being prompted to carry out a particular mental procedure, but they haven’t quite connected the procedure to reality. Similarly, to find the probability that a woman with a positive mammography has breast cancer, it makes no sense whatsoever to <em>replace</em> the original probability that the woman has cancer with the probability that a woman with breast cancer gets a positive mammography. Neither can you subtract the probability of a false positive from the probability of the true positive. These operations are as wildly irrelevant as adding the number of people on the bus to find the age of the bus driver.
+</p><p class="zh-translation" lang="zh-CN">在珍珠蛋问题上，大多数不熟悉贝叶斯推理的受访者大概会回答：一枚蓝蛋含珍珠的概率是 30%，或者也许是 20%（30% 的真阳性机会减去 10% 的假阳性机会）。即便这种心理运算在当时看来是个好主意，就所问的问题而言它也毫无意义。这就像那个实验：你问一个二年级学生：「如果有十八个人上了公交车，然后又上来七个人，公交车司机多大年纪？」许多二年级学生会回答：「二十五岁。」他们明白自己是被要求执行某种心理程序，却没有把这个程序和现实联系起来。同样，要找出乳房 X 光检查呈阳性的女性患乳腺癌的概率，用乳腺癌患者得到阳性结果的概率去*取代*该女性患癌的原概率，是毫无道理的。你也不能从真阳性的概率中减去假阳性的概率。这些运算与问题毫不相干，就像把公交车上的人数相加来求司机的年龄一样荒唐。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>A study by Gigerenzer and Hoffrage in <span class="year">1995</span> showed that some ways of phrasing story problems are much more evocative of correct Bayesian reasoning.<span class="citation"><a id="citation4"></a><a href="#footnote4">4</a></span> The least evocative phrasing used probabilities. A slightly more evocative phrasing used frequencies instead of probabilities; the problem remained the same, but instead of saying that 1% of women had breast cancer, one would say that 1 out of 100 women had breast cancer, that 80 out of 100 women with breast cancer would get a positive mammography, and so on. Why did a higher proportion of subjects display Bayesian reasoning on this problem? Probably because saying “1 out of 100 women” encourages you to concretely visualize <em>X</em> women with cancer, leading you to visualize <em>X</em> women with cancer and a positive mammography, etc.
+</p><p class="zh-translation" lang="zh-CN">Gigerenzer 与 Hoffrage 1995 年的一项研究表明，某些表述应用题的方式更能唤起正确的贝叶斯推理。<a href="#footnote4">4</a> 最不能唤起正确推理的表述使用的是概率。稍能唤起一些的表述则用频率代替概率；问题还是同一个问题，但不说 1% 的女性患乳腺癌，而说 100 名女性中有 1 人患乳腺癌，100 名乳腺癌患者中有 80 人会得到阳性结果，等等。为什么在这个版本上表现出贝叶斯推理的受试者比例更高？大概是因为说「100 名女性中有 1 人」会促使你具体地想象出 <em>X</em> 名患癌女性，进而想象出 <em>X</em> 名患癌且检查呈阳性的女性，等等。</p>
+<p>The most effective presentation found so far is what’s known as <em>natural frequencies</em>—saying that 40 out of 100 eggs contain pearls, 12 out of 40 eggs containing pearls are painted blue, and 6 out of 60 eggs containing nothing are painted blue. A <em>natural frequencies</em> presentation is one in which the information about the prior probability is included in presenting the conditional probabilities. If you were just learning about the eggs’ conditional probabilities through natural experimentation, you would—in the course of cracking open a hundred eggs—crack open around 40 eggs containing pearls, of which 12 eggs would be painted blue, while cracking open 60 eggs containing nothing, of which about 6 would be painted blue. In the course of learning the conditional probabilities, you’d see examples of blue eggs containing pearls about twice as often as you saw examples of blue eggs containing nothing.
+</p><p class="zh-translation" lang="zh-CN">迄今发现的最有效呈现方式，是所谓的*自然频率*——说 100 枚蛋中有 40 枚含珍珠，40 枚含珍珠的蛋中有 12 枚涂成蓝色，60 枚空蛋中有 6 枚涂成蓝色。*自然频率*式呈现，是指在陈述条件概率时把先验概率的信息一并包含进去。如果你只是通过自然实验了解这些蛋的条件概率，那么你会在磕开一百枚蛋的过程中，磕开约 40 枚含珍珠的蛋，其中 12 枚涂成蓝色；同时磕开 60 枚空蛋，其中约 6 枚涂成蓝色。在了解条件概率的过程中，你看到「含珍珠的蓝蛋」的例子，大约会是你看到「空蓝蛋」的例子的两倍。</p>
+<p>Unfortunately, while natural frequencies are a step in the right direction, it probably won’t be enough. When problems are presented in natural frequencies, the proportion of people using Bayesian reasoning rises to around half. A big improvement, but not big enough when you’re talking about real doctors and real patients.
+</p><p class="zh-translation" lang="zh-CN">不幸的是，自然频率虽然方向正确，但大概还不够。用自然频率呈现问题时，使用贝叶斯推理的人比例会升到约一半。这是很大的进步，但若对象是真正的医生和真正的病人，还不够大。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p class="question"> How can I find the priors for a problem?</p><p class="zh-translation" lang="zh-CN">我怎样才能找到某个问题的先验？</p>
+<p> Many commonly used priors are listed in the <em>Handbook of Chemistry and Physics</em>.
+</p><p class="zh-translation" lang="zh-CN">许多常用的先验都列在 <em>Handbook of Chemistry and Physics</em> 里。</p>
+<p class="question"> Where do priors <em>originally</em> come from?</p><p class="zh-translation" lang="zh-CN">先验*最初*是从哪里来的？</p>
+<p> Never ask that question.
+</p><p class="zh-translation" lang="zh-CN">永远别问这个问题。</p>
+<p class="question"> Uh huh. Then where do scientists get their priors?</p><p class="zh-translation" lang="zh-CN">嗯哼。那科学家们的先验是从哪里来的？</p>
+<p> Priors for scientific problems are established by annual vote of the AAAS. In recent years the vote has become fractious and controversial, with widespread acrimony, factional polarization, and several outright assassinations. This may be a front for infighting within the Bayes Council, or it may be that the disputants have too much spare time. No one is really sure.
+</p><p class="zh-translation" lang="zh-CN">科学问题的先验由 AAAS 年度投票确定。近年来，投票变得纷争不断、争议重重，到处是尖刻的敌意、派系极化，还有几起干脆是暗杀。这可能是贝叶斯理事会内部倾轧的幌子，也可能是争论各方闲工夫太多。没人真的说得准。</p>
+<p class="question"> I see. And where does everyone else get their priors?</p><p class="zh-translation" lang="zh-CN">我明白了。那其他人的先验是从哪里来的？</p>
+<p> They download their priors from Kazaa.
+</p><p class="zh-translation" lang="zh-CN">他们从 Kazaa 下载自己的先验。</p>
+<p class="question"> What if the priors I want aren’t available on Kazaa?</p><p class="zh-translation" lang="zh-CN">如果我想要的先验在 Kazaa 上没有呢？</p>
+<p> There’s a small, cluttered antique shop in a back alley of San Francisco’s Chinatown. <em>Don’t ask about the bronze rat.</em>
+</p><p class="zh-translation" lang="zh-CN">旧金山唐人街后巷里有一家狭小杂乱的古董店。<em>别问那只青铜老鼠的事。</em></p>
+<p>Actually, priors are true or false just like the final answer—they reflect reality and can be judged by comparing them against reality. For example, if you think that 920 out of 10,000 women in a sample have breast cancer, and the actual number is 100 out of 10,000, then your priors are wrong. For our particular problem, the priors might have been established by three studies—a study on the case histories of women with breast cancer to see how many of them tested positive on a mammography, a study on women without breast cancer to see how many of them test positive on a mammography, and an epidemiological study on the prevalence of breast cancer in some specific demographic.
+</p><p class="zh-translation" lang="zh-CN">其实，先验和最终答案一样有真有假——它们反映现实，可以通过与现实对照来评判。例如，如果你认为某样本中 10,000 名女性里有 920 人患乳腺癌，而实际数字是 10,000 人中有 100 人，那你的先验就是错的。就我们这个特定问题而言，先验可能是由三项研究确立的——一项研究乳腺癌女性的病史，看其中有多少人在乳房 X 光检查中呈阳性；一项研究非乳腺癌女性，看其中有多少人在检查中呈阳性；还有一项流行病学研究，考察某特定人群中乳腺癌的患病率。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>The probability <span class="equation"><em>P</em>(<em>A</em>,<em>B</em>)</span> is the same as <span class="equation"><em>P</em>(<em>B</em>,<em>A</em>)</span>, but <span class="equation"><em>P</em>(<em>A</em>|<em>B</em>)</span> is not the same thing as <span class="equation"><em>P</em>(<em>B</em>|<em>A</em>)</span>, and <span class="equation"><em>P</em>(<em>A</em>,<em>B</em>)</span> is completely different from <span class="equation"><em>P</em>(<em>A</em>|<em>B</em>)</span>. It’s a common confusion to mix up some or all of these quantities.
+</p><p class="zh-translation" lang="zh-CN">概率 <em>P</em>(<em>A</em>,<em>B</em>) 与 <em>P</em>(<em>B</em>,<em>A</em>) 相同，但 <em>P</em>(<em>A</em>|<em>B</em>) 与 <em>P</em>(<em>B</em>|<em>A</em>) 不是一回事，而 <em>P</em>(<em>A</em>,<em>B</em>) 与 <em>P</em>(<em>A</em>|<em>B</em>) 更是完全不同。把这些量中的一部分或全部搞混，是常见的困惑。</p>
+<p>To get acquainted with all the relationships between them, we’ll play “follow the degrees of freedom.” For example, the two quantities <span class="equation"><em>P</em>(</span>cancer) and <span class="equation"><em>P</em>(</span>¬cancer) have one degree of freedom between them, because of the general law <span class="equation"><em>P</em>(<em>A</em>) + <em>P</em>(¬<em>A</em>) = 1</span>. If you know that <span class="equation"><em>P</em>(¬cancer) = 0.99</span>, you can obtain <span class="equation"><em>P</em>(cancer) = 1 − <em>P</em>(¬cancer) = 0.01</span>.
+</p><p class="zh-translation" lang="zh-CN">为了熟悉它们之间的各种关系，我们来玩「跟着自由度走」。例如，<em>P</em>(cancer) 与 <em>P</em>(¬cancer) 这两个量之间只有一个自由度，因为有普遍定律 <em>P</em>(<em>A</em>) + <em>P</em>(¬<em>A</em>) = 1。如果你知道 <em>P</em>(¬cancer) = 0.99，就能得到 <em>P</em>(cancer) = 1 − <em>P</em>(¬cancer) = 0.01。</p>
+<p>The quantities <span class="equation"><em>P</em>(</span>positive|cancer) and <span class="equation"><em>P</em>(</span>¬positive|cancer) also have only one degree of freedom between them; either a woman with breast cancer gets a positive mammography or she doesn’t. On the other hand, <span class="equation"><em>P</em>(</span>positive|cancer) and <span class="equation"><em>P</em>(</span>positive|¬cancer) have two degrees of freedom. You can have a mammography test that returns positive for 80% of cancer patients and 9.6% of healthy patients, or that returns positive for 70% of cancer patients and 2% of healthy patients, or even a health test that returns “positive” for 30% of cancer patients and 92% of healthy patients. The two quantities, the output of the mammography test for cancer patients and the output of the mammography test for healthy patients, are in mathematical terms independent; one cannot be obtained from the other in any way, and so they have two degrees of freedom between them.
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(positive|cancer) 与 <em>P</em>(¬positive|cancer) 这两个量之间同样只有一个自由度；一位乳腺癌患者要么得到阳性结果，要么没有得到。另一方面，<em>P</em>(positive|cancer) 与 <em>P</em>(positive|¬cancer) 有两个自由度。你可以有一种乳房 X 光检查，对 80% 的癌症患者和 9.6% 的健康人给出阳性结果；也可以对 70% 的癌症患者和 2% 的健康人给出阳性结果；甚至可以有这样一种健康检查，对 30% 的癌症患者和 92% 的健康人给出「阳性」。这两个量——乳房 X 光检查对癌症患者的输出，以及对健康人的输出——在数学上是独立的；一个无法以任何方式从另一个推出，因此它们之间有两个自由度。</p>
+<p>What about <span class="equation"><em>P</em>(</span>positive, cancer), <span class="equation"><em>P</em>(</span>positive|cancer), and <span class="equation"><em>P</em>(</span>cancer)? Here we have three quantities; how many degrees of freedom are there? In this case the equation that must hold is
+</p><p class="zh-translation" lang="zh-CN">那么 <em>P</em>(positive, cancer)、<em>P</em>(positive|cancer) 与 <em>P</em>(cancer) 呢？这里有三个量；它们之间有多少个自由度？在这种情况下，必须成立的等式是</p>
+<p style="text-align: center;"> <em>P</em>(positive, cancer) = <em>P</em>(positive|cancer) × <em>P</em>(cancer).
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(positive, cancer) = <em>P</em>(positive|cancer) × <em>P</em>(cancer).</p>
+<p>This equality reduces the degrees of freedom by one. If we know the fraction of patients with cancer, and the chance that a cancer patient has a positive mammography, we can deduce the fraction of patients who have breast cancer <em>and</em> a positive mammography by multiplying.
+</p><p class="zh-translation" lang="zh-CN">这个等式使自由度减少一个。如果我们知道癌症患者的比例，以及癌症患者得到阳性结果的机会，就能通过相乘推出既患乳腺癌*又*检查呈阳性的患者比例。</p>
+<p>Similarly, if we know the number of patients with breast cancer and positive mammographies, and also the number of patients with breast cancer, we can estimate the chance that a woman with breast cancer gets a positive mammography by dividing: <span class="equation"><em>P</em>(</span>positive|cancer) = <span class="equation"><em>P</em>(</span>positive, cancer<span class="equation">)/<em>P</em>(</span>cancer). In fact, this is exactly how such medical diagnostic tests are calibrated; you do a study on 8,520 women with breast cancer and see that there are 6,816 (or thereabouts) women with breast cancer and positive mammographies, then divide 6,816 by 8,520 to find that 80% of women with breast cancer had positive mammographies. (Incidentally, if you accidentally divide 8,520 by 6,816 instead of the other way around, your calculations will start doing strange things, such as insisting that 125% of women with breast cancer and positive mammographies have breast cancer. This is a common mistake in carrying out Bayesian arithmetic, in my experience.) And finally, if you know <span class="equation"><em>P</em>(</span>positive, cancer) and <span class="equation"><em>P</em>(</span>positive|cancer), you can deduce how many cancer patients there must have been originally. There are two degrees of freedom shared out among the three quantities; if we know any two, we can deduce the third.
+</p><p class="zh-translation" lang="zh-CN">同样，如果我们知道既患乳腺癌又呈阳性的患者人数，也知道乳腺癌患者的人数，就可以通过相除来估计乳腺癌患者得到阳性结果的机会：<em>P</em>(positive|cancer) = <em>P</em>(positive, cancer)/<em>P</em>(cancer)。事实上，医学诊断检验正是这样校准的：你对 8,520 名乳腺癌女性做一项研究，发现其中有 6,816 名（大致如此）既患乳腺癌又呈阳性，然后用 6,816 除以 8,520，得出 80% 的乳腺癌女性曾得到阳性结果。（顺便说一句，如果你不小心把 8,520 除以 6,816，而不是反过来，你的计算就会开始出怪事，比如坚称 125% 的「患乳腺癌且呈阳性」的女性患乳腺癌。依我的经验，这是做贝叶斯算术时常见的错误。）最后，如果你知道 <em>P</em>(positive, cancer) 与 <em>P</em>(positive|cancer)，就能推出最初必定有多少癌症患者。这三个量之间共有两个自由度；只要知道任意两个，就能推出第三个。</p>
+<p>How about <span class="equation"><em>P</em>(</span>positive), <span class="equation"><em>P</em>(</span>positive, cancer), and <span class="equation"><em>P</em>(</span>positive, ¬cancer)? Again there are only two degrees of freedom among these three variables. The equation occupying the extra degree of freedom is
+</p><p class="zh-translation" lang="zh-CN">那么 <em>P</em>(positive)、<em>P</em>(positive, cancer) 与 <em>P</em>(positive, ¬cancer) 呢？这三个变量之间同样只有两个自由度。占用多余那个自由度的等式是</p>
+<p style="text-align: center;"> <em>P</em>(positive) = <em>P</em>(positive, cancer) + <em>P</em>(positive, ¬cancer) .
+</p><p class="zh-translation" lang="zh-CN">即：<em>P</em>(positive) = <em>P</em>(positive, cancer) + <em>P</em>(positive, ¬cancer) .</p>
+<p>This is how <span class="equation"><em>P</em>(</span>positive) is computed to begin with; we figure out the number of women with breast cancer who have positive mammographies, and the number of women without breast cancer who have positive mammographies, then add them together to get the total number of women with positive mammographies. It would be very strange to go out and conduct a study to determine the number of women with positive mammographies— just that one number and nothing else—but in theory you could do so. And if you then conducted another study and found the number of those women who had positive mammographies <em>and</em> breast cancer, you would also know the number of women with positive mammographies and no breast cancer—either a woman with a positive mammography has breast cancer or she doesn’t. In general, <span class="equation"><em>P</em>(<em>A</em>,<em>B</em>) + <em>P</em>(<em>A</em>,¬<em>B</em>) = <em>P</em>(<em>A</em>)</span>. Symmetrically, <span class="equation"><em>P</em>(<em>A</em>,<em>B</em>) + <em>P</em>(¬<em>A</em>,<em>B</em>) = <em>P</em>(<em>B</em>)</span>.
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(positive) 最初就是这样算出来的；我们算出既患乳腺癌又呈阳性的女性人数，以及未患乳腺癌却呈阳性的女性人数，再把两者相加，得到呈阳性的女性总数。专门出去做一项研究，只为确定呈阳性的女性人数——就这一个数字，别的什么都不管——会非常奇怪，但理论上你可以这么做。如果你接着再做一项研究，找出这些呈阳性的女性中既呈阳性*又*患乳腺癌的人数，你也就知道了呈阳性而未患乳腺癌的女性人数——一位呈阳性的女性要么患乳腺癌，要么不患。一般地，<em>P</em>(<em>A</em>,<em>B</em>) + <em>P</em>(<em>A</em>,¬<em>B</em>) = <em>P</em>(<em>A</em>)。对称地，<em>P</em>(<em>A</em>,<em>B</em>) + <em>P</em>(¬<em>A</em>,<em>B</em>) = <em>P</em>(<em>B</em>)。</p>
+<p>What about <span class="equation"><em>P</em>(</span>positive, cancer), <span class="equation"><em>P</em>(</span>positive, ¬cancer), <span class="equation"><em>P</em>(</span>¬positive, cancer), and <span class="equation"><em>P</em>(</span>¬positive, ¬cancer)? You might at first be tempted to think that there are only two degrees of freedom for these four quantities—that you can, for example, get <span class="equation"><em>P</em>(</span>positive, ¬cancer) by multiplying <span class="equation"><em>P</em>(</span>positive) × <span class="equation"><em>P</em>(</span>¬cancer), and thus that all four quantities can be found given only the two quantities <span class="equation"><em>P</em>(</span>positive) and <span class="equation"><em>P</em>(</span>cancer). This is not the case! <span class="equation"><em>P</em>(positive, ¬cancer) = </span><span class="equation"><em>P</em>(</span>positive) × <span class="equation"><em>P</em>(</span>¬cancer) only if the two probabilities are <em>statistically independent</em>—if the chance that a woman has breast cancer has no bearing on whether she has a positive mammography. This amounts to requiring that the two conditional probabilities be equal to each other—a requirement which would eliminate one degree of freedom. If you remember that these four quantities are the groups <em>A</em>, <em>B</em>, <em>C</em>, and <em>D</em>, you can look over those four groups and realize that, in theory, you can put any number of people into the four groups. If you start with a group of 80 women with breast cancer and positive mammographies, there’s no reason why you can’t add another group of 500 women with breast cancer and negative mammographies, followed by a group of 3 women without breast cancer and negative mammographies, and so on. So now it seems like the four quantities have four degrees of freedom. And they would, except that in expressing them as <em>probabilities</em>, we need to normalize them to <em>fractions</em> of the complete group, which adds the constraint that <span class="equation"><em>P</em>(positive, cancer) + <em>P</em>(positive, ¬cancer) + <em>P</em>(¬positive, cancer) + <em>P</em>(¬positive, ¬cancer) = 1</span>. This equation takes up one degree of freedom, leaving three degrees of freedom among the four quantities. If you specify the <em>fractions</em> of women in groups <em>A</em>, <em>B</em>, and <em>D</em>, you can deduce the fraction of women in group <em>C</em>.
+</p><p class="zh-translation" lang="zh-CN">那么 <em>P</em>(positive, cancer)、<em>P</em>(positive, ¬cancer)、<em>P</em>(¬positive, cancer) 与 <em>P</em>(¬positive, ¬cancer) 呢？你起初也许会以为这四个量只有两个自由度——比如，你可以用 <em>P</em>(positive) × <em>P</em>(¬cancer) 得到 <em>P</em>(positive, ¬cancer)，因此只要知道 <em>P</em>(positive) 与 <em>P</em>(cancer) 这两个量，就能求出全部四个量。事实并非如此！只有当两个概率*统计独立*时——即一位女性是否患乳腺癌与她是否呈阳性毫无关系时——才有 <em>P</em>(positive, ¬cancer) = <em>P</em>(positive) × <em>P</em>(¬cancer)。这相当于要求两个条件概率彼此相等，而这一要求会消去一个自由度。如果你记得这四个量就是 <em>A</em>、<em>B</em>、<em>C</em>、<em>D</em> 四组，你就能审视这四组并意识到：理论上，你可以把任意数量的人放进这四个组。如果你一开始有一组 80 名既患乳腺癌又呈阳性的女性，没有理由不能再加一组 500 名患乳腺癌而呈阴性的女性，再加一组 3 名未患乳腺癌而呈阴性的女性，如此等等。所以现在看来这四个量有四个自由度。它们本来确实如此，只是当我们把它们表达为*概率*时，需要把它们归一化为占整个群体的*比例*，这就加上了约束 <em>P</em>(positive, cancer) + <em>P</em>(positive, ¬cancer) + <em>P</em>(¬positive, cancer) + <em>P</em>(¬positive, ¬cancer) = 1。这个等式占用一个自由度，于是在这四个量之间留下三个自由度。如果你指定 <em>A</em>、<em>B</em>、<em>D</em> 三组女性的*比例*，就能推出 <em>C</em> 组女性的比例。</p>
+<p>Given the four groups <em>A</em>, <em>B</em>, <em>C</em>, and <em>D</em>, it is very straightforward to compute everything else:
+</p><p class="zh-translation" lang="zh-CN">给定 <em>A</em>、<em>B</em>、<em>C</em>、<em>D</em> 四组，计算其他一切都很直接：</p>
+<table border="0" class="equation"><tr><td align="right" rowspan="2" style="letter-spacing:normal; " valign="middle"> <em>P</em>(cancer)
+</td><td class="equal_sign" rowspan="2" valign="middle"> =
+</td><td class="numerator" colspan="2" valign="bottom"> <em>A</em> + <em>B</em>
+</td></tr><tr><td class="denominator" colspan="2" style="width:130px;" valign="top"> <em>A</em> + <em>B</em> + <em>C</em> + <em>D</em>
+</td></tr><tr><td align="right" rowspan="2" style="letter-spacing:normal; " valign="middle"> <em>P</em>(¬positive|cancer)
+</td><td class="equal_sign" rowspan="2" valign="middle"> =
+</td><td class="numerator" style="width:85px;" valign="bottom"> <em>B</em>
+</td><td rowspan="2" style="width:60px;" valign="top">  
+</td></tr><tr><td class="denominator" valign="top"> <em>A</em> + <em>B</em> ,
+</td></tr></table>
+<p>and so on. Since <span class="equation">{ <em>A</em>, <em>B</em>, <em>C</em>, <em>D</em>}</span> contains three degrees of freedom, it follows that the entire set of probabilities relating cancer rates to test results contains only three degrees of freedom. Remember that in our problems we always needed <em>three</em> pieces of information—the prior probability and the two conditional probabilities—which, indeed, have three degrees of freedom among them. Actually, for Bayesian problems, any three quantities with three degrees of freedom between them should logically specify the entire problem.
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(cancer)<br/>
+=<br/>
+<em>A</em> + <em>B</em><br/>
+<em>A</em> + <em>B</em> + <em>C</em> + <em>D</em><br/>
+<em>P</em>(¬positive|cancer)<br/>
+=<br/>
+<em>B</em><br/>
+<br/>
+<em>A</em> + <em>B</em> ,<br/>
+<br/>
+依此类推。由于 { <em>A</em>, <em>B</em>, <em>C</em>, <em>D</em>} 含有三个自由度，可知联系癌症发病率与检验结果的整组概率只含有三个自由度。记住，在我们的问题里总是需要*三项*信息——先验概率和两个条件概率——它们之间确实共有三个自由度。实际上，对贝叶斯问题而言，任何三个共含三个自由度的量，在逻辑上都应当足以确定整个问题。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p><em>The probability that a test gives a true positive</em> divided by <em>the probability that a test gives a false positive</em> is known as the <em>likelihood ratio</em> of that test. The likelihood ratio for a positive result summarizes how much a positive result will slide the prior probability. Does the likelihood ratio of a medical test then sum up everything there is to know about the usefulness of the test?
+</p><p class="zh-translation" lang="zh-CN">*检验给出真阳性的概率*除以*检验给出假阳性的概率*，称为该检验的*似然比*。阳性结果的似然比，概括了一个阳性结果会把先验概率滑动多少。那么，一项医学检验的似然比是否就概括了关于这项检验有用性的一切？</p>
+<p>No, it does not! The likelihood ratio sums up everything there is to know about the <em>meaning</em> of a <em>positive</em> result on the medical test, but the meaning of a <em>negative</em> result on the test is not specified, nor is the frequency with which the test is useful. For example, a mammography with a hit rate of 80% for patients with breast cancer and a false positive rate of 9.6% for healthy patients has the same likelihood ratio as a test with an 8% hit rate and a false positive rate of 0.96%. Although these two tests have the same likelihood ratio, the first test is more useful in every way—it detects disease more often, and a negative result is stronger evidence of health.
+</p><p class="zh-translation" lang="zh-CN">不，并非如此！似然比概括了关于医学检验*阳性*结果之*含义*的一切，但检验*阴性*结果的含义并未被指定，这项检验有多大用处、多常派得上用场，也同样没有被说明。例如，一项对乳腺癌患者命中率 80%、对健康人假阳性率 9.6% 的乳房 X 光检查，与一项命中率 8%、假阳性率 0.96% 的检验，具有相同的似然比。尽管这两项检验的似然比相同，第一项在各方面都更有用——它更常检出疾病，而且阴性结果是更坚实的健康证据。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>Suppose that you apply <em>two</em> tests for breast cancer in succession—say, a standard mammography and also some other test which is <em>independent</em> of mammography. Since I don’t know of any such test that is independent of mammography, I’ll invent one for the purpose of this problem, and call it the Tams-Braylor Division Test, which checks to see if any cells are dividing more rapidly than other cells. We’ll suppose that the Tams-Braylor gives a true positive for 90% of patients with breast cancer, and gives a false positive for 5% of patients without cancer. Let’s say the prior prevalence of breast cancer is 1%. If a patient gets a positive result on her mammography <em>and</em> her Tams-Braylor, what is the revised probability she has breast cancer?
+</p><p class="zh-translation" lang="zh-CN">假设你接连做*两*项乳腺癌检验——比如一项标准乳房 X 光检查，再加另一项与乳房 X 光检查*独立*的检验。由于我不知道有哪种这样的检验与乳房 X 光检查独立，我就为此题虚构一项，称之为 Tams-Braylor 分裂检验，它检查是否有细胞比其他细胞分裂得更快。我们假定 Tams-Braylor 对 90% 的乳腺癌患者给出真阳性，对 5% 的非癌症患者给出假阳性。假定乳腺癌的先验患病率为 1%。如果一位受检者的乳房 X 光检查*和* Tams-Braylor 都呈阳性，她患乳腺癌的修正概率是多少？</p>
+<p>One way to solve this problem would be to take the revised probability for a positive mammography, which we already calculated as 7.8%, and plug that into the Tams-Braylor test as the new prior probability. If we do this, we find that the result comes out to 60%.
+</p><p class="zh-translation" lang="zh-CN">解这道题的一种方法是：取我们已算出的乳房 X 光阳性结果的修正概率 7.8%，把它作为新的先验概率代入 Tams-Braylor 检验。这样做的话，结果会是 60%。</p>
+<p>Suppose that the prior prevalence of breast cancer in a demographic is 1%. Suppose that we, as doctors, have a repertoire of three independent tests for breast cancer. Our first test, test <em>A</em>, a mammography, has a likelihood ratio of <span class="equation">80%/9.6% = 8.33</span>. The second test, test <em>B</em>, has a likelihood ratio of 18.0 (for example, from 90% versus 5%); and the third test, test <em>C</em>, has a likelihood ratio of 3.5 (which could be from 70% versus 20%, or from 35% versus 10%; it makes no difference). Suppose a patient gets a positive result on all three tests. What is the probability the patient has breast cancer?
+</p><p class="zh-translation" lang="zh-CN">假设某人群中乳腺癌的先验患病率为 1%。假设我们作为医生，有三项独立的乳腺癌检验。第一项检验 <em>A</em>，即乳房 X 光检查，似然比为 80%/9.6% = 8.33。第二项检验 <em>B</em>，似然比为 18.0（例如来自 90% 对 5%）；第三项检验 <em>C</em>，似然比为 3.5（可以来自 70% 对 20%，也可以来自 35% 对 10%；没有区别）。假设一位受检者三项检验都呈阳性。她患乳腺癌的概率是多少？</p>
+<p>Here’s a fun trick for simplifying the bookkeeping. If the prior prevalence of breast cancer in a demographic is 1%, then 1 out of 100 women have breast cancer, and 99 out of 100 women do not have breast cancer. So if we rewrite the <em>probability</em> of 1% as an <em>odds ratio</em>, the odds are 1:99.
+</p><p class="zh-translation" lang="zh-CN">这里有个简化记账的有趣技巧。如果某人群中乳腺癌的先验患病率为 1%，那么 100 名女性中有 1 人患乳腺癌，100 人中有 99 人不患。因此，如果把 1% 的*概率*改写成*比值*，比值就是 1:99。</p>
+<p>And the likelihood ratios of the three tests <em>A</em>, <em>B</em>, and <em>C</em> are:
+</p><p class="zh-translation" lang="zh-CN">三项检验 <em>A</em>、<em>B</em>、<em>C</em> 的似然比是：</p>
+<table border="0" class="equation" style="letter-spacing:normal; "><tr><td align="right" valign="top"> 8.33 : 1
+</td><td class="equal_sign" valign="top"> =
+</td><td valign="top"> 25 : 3
+</td></tr><tr><td align="right" valign="top"> 18.0 : 1
+</td><td class="equal_sign" valign="top"> =
+</td><td valign="top"> 18 : 1
+</td></tr><tr><td align="right" valign="top"> 3.5 : 1
+</td><td class="equal_sign" valign="top"> =
+</td><td valign="top"> 7 : 2 .
+</td></tr></table>
+<p>The <em>odds</em> for women with breast cancer who score positive on all three tests, versus women without breast cancer who score positive on all three tests, will equal:
+</p><p class="zh-translation" lang="zh-CN">8.33 : 1<br/>
+=<br/>
+25 : 3<br/>
+18.0 : 1<br/>
+=<br/>
+18 : 1<br/>
+3.5 : 1<br/>
+=<br/>
+7 : 2 .<br/>
+<br/>
+在三项检验上都得阳性的乳腺癌女性，与三项检验都得阳性的非乳腺癌女性相比，其*比值*将等于：</p>
+<p style="text-align: center;"> 1 × 25 × 18 × 7 : 99 × 3 × 1 × 2 = 3,150 : 594 .
+</p><p class="zh-translation" lang="zh-CN">1 × 25 × 18 × 7 : 99 × 3 × 1 × 2 = 3,150 : 594 .</p>
+<p>To recover the probability from the odds, we just write:
+</p><p class="zh-translation" lang="zh-CN">要从比值还原出概率，我们只需写：</p>
+<p style="text-align: center;"> 3,150/(3,150 + 594) = 84% .
+</p><p class="zh-translation" lang="zh-CN">3,150/(3,150 + 594) = 84% .</p>
+<p>This always works regardless of how the odds ratios are written; i.e., 8.33:1 is just the same as 25:3 or 75:9. It doesn’t matter in what order the tests are administered, or in what order the results are computed. The proof is left as an exercise for the reader.
+</p><p class="zh-translation" lang="zh-CN">无论比值怎么写，这总是成立；也就是说，8.33:1 与 25:3 或 75:9 完全一样。检验按什么顺序进行、结果按什么顺序计算，都无关紧要。证明留给读者作练习。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>E. T. Jaynes, in <em>Probability Theory With Applications in Science and Engi­neer­ing</em>, suggests that credibility and evidence should be measured in decibels.<span class="citation"><a id="citation5"></a><a href="#footnote5">5</a></span>
+</p><p class="zh-translation" lang="zh-CN">E. T. 杰恩斯在 <em>Probability Theory With Applications in Science and Engineering</em> 中建议，可信度和证据应当用分贝来度量。<a href="#footnote5">5</a></p>
+<p>Decibels?
+</p>
+<p>Decibels are used for measuring exponential differences of intensity. For example, if the sound from an automobile horn carries 10,000 times as much energy (per square meter per second) as the sound from an alarm clock, the automobile horn would be 40 decibels louder. The sound of a bird singing might carry 1,000 times less energy than an alarm clock, and hence would be 30 decibels softer. To get the number of decibels, you take the logarithm base 10 and multiply by 10:
+</p><p class="zh-translation" lang="zh-CN">分贝用于度量强度的指数差异。例如，如果汽车喇叭的声音携带的能量（每平方米每秒）是闹钟声音的 10,000 倍，那么汽车喇叭就比闹钟响 40 分贝。鸟鸣携带的能量也许比闹钟少 1,000 倍，因此比闹钟轻 30 分贝。要得到分贝数，取以 10 为底的对数再乘以 10：</p>
+<p style="text-align: center;"> decibels = 10 log<sub>10</sub> (intensity)
+</p><p class="zh-translation" lang="zh-CN">decibels = 10 log10 (intensity)</p>
+<p>or
+</p>
+<p style="text-align: center;"> intensity = 10<sup>decibels/10</sup> .
+</p><p class="zh-translation" lang="zh-CN">intensity = 10<sup>decibels/10</sup> .</p>
+<p>Suppose we start with a prior probability of 1% that a woman has breast cancer, corresponding to an odds ratio of 1:99. And then we administer three tests of likelihood ratios 25:3, 18:1, and 7:2. You could multiply those numbers… or you <em>could</em> just add their logarithms:
+</p><p class="zh-translation" lang="zh-CN">假设我们从一个先验概率开始：一位女性患乳腺癌的概率为 1%，对应比值 1:99。然后我们施行三项检验，似然比分别为 25:3、18:1 与 7:2。你可以把那些数字相乘……或者你*也可以*直接把它们的对数相加：</p>
+<table border="0" class="equation"><tr><td align="right" valign="top"> 10 log<sub>10</sub>(<span class="fraction">1/99</span>)
+</td><td class="equal_sign" valign="top"> ≈
+</td><td valign="top"> −20
+</td></tr><tr><td align="right" valign="top"> 10 log<sub>10</sub>(<span class="fraction">25/3</span>)
+</td><td class="equal_sign" valign="top"> ≈
+</td><td valign="top"> 9
+</td></tr><tr><td align="right" valign="top"> 10 log<sub>10</sub>(<span class="fraction">18/1</span>)
+</td><td class="equal_sign" valign="top"> ≈
+</td><td valign="top"> 13
+</td></tr><tr><td align="right" valign="top"> 10 log<sub>10</sub>(<span class="fraction">7/2</span>)
+</td><td class="equal_sign" valign="top"> ≈
+</td><td valign="top"> 5 .
+</td></tr></table>
+<p>It starts out as fairly unlikely that a woman has breast cancer—our credibility level is at −20 decibels. Then three test results come in, corresponding to 9, 13, and 5 decibels of evidence. This raises the credibility level by a total of 27 decibels, meaning that the prior credibility of −20 decibels goes to a posterior credibility of 7 decibels. So the odds go from 1:99 to 5:1, and the probability goes from 1% to around 83%.
+</p><p class="zh-translation" lang="zh-CN">10 log10(1/99)<br/>
+≈<br/>
+−20<br/>
+10 log10(25/3)<br/>
+≈<br/>
+9<br/>
+10 log10(18/1)<br/>
+≈<br/>
+13<br/>
+10 log10(7/2)<br/>
+≈<br/>
+5 .<br/>
+<br/>
+起初，一位女性患乳腺癌显得相当不可能——我们的可信度水平为 −20 分贝。接着来了三项检验结果，分别对应 9、13、5 分贝的证据。这把可信度水平总共提高 27 分贝，意味着 −20 分贝的先验可信度变成 7 分贝的后验可信度。于是比值从 1:99 变成 5:1，概率从 1% 变成约 83%。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<blockquote>
+<p>You are a mechanic for gizmos. When a gizmo stops working, it is due to a blocked hose 30% of the time. If a gizmo’s hose is blocked, there is a 45% probability that prodding the gizmo will produce sparks. If a gizmo’s hose is unblocked, there is only a 5% chance that prodding the gizmo will produce sparks. A customer brings you a malfunctioning gizmo. You prod the gizmo and find that it produces sparks. What is the probability that a spark-producing gizmo has a blocked hose?
+</p><p class="zh-translation" lang="zh-CN">你是小装置(gizmo)的修理工。一个小装置停止工作时，30% 的情况是软管堵塞。如果小装置的软管堵塞，戳它一下有 45% 的概率冒出火花。如果软管没堵，戳它一下只有 5% 的机会冒出火花。一位顾客带来一个故障的小装置。你戳了戳，发现它冒出火花。一个冒火花的小装置软管堵塞的概率是多少？</p></blockquote>
+<p>What is the sequence of arithmetical operations that you performed to solve this problem?
+</p><p class="zh-translation" lang="zh-CN">你解这道题时执行了什么算术运算序列？</p>
+<p style="text-align: center;"> (45% × 30%)/(45% × 30% + 5% × 70%)
+</p><p class="zh-translation" lang="zh-CN">(45% × 30%)/(45% × 30% + 5% × 70%)</p>
+<p>or
+</p>
+<p>Similarly, to find the chance that a woman with positive mammography has breast cancer, we computed:
+</p><p class="zh-translation" lang="zh-CN">同样，为求乳房 X 光检查呈阳性的女性患乳腺癌的机会，我们计算了：</p>
+<table border="0" class="equation"><tr><td class="numerator" colspan="4" style="padding-bottom:0.1em; letter-spacing:normal; " valign="top"> <em>P</em>(positive|cancer) × <em>P</em>(cancer)
+</td></tr><tr><td rowspan="2" style="padding-bottom:0; vertical-align:top; " valign="top"> <img alt="" src="original/wiki/uploads/big_left_parens.svg"/>
+</td><td style="padding-bottom:0; " valign="top">  
+</td><td style="padding-bottom:0; padding-top:0.3em; letter-spacing:normal; " valign="top"> <em>P</em>(positive|cancer)×<em>P</em>(cancer)
+</td><td rowspan="2" style="padding-bottom:0; vertical-align:top; " valign="top"> <img alt="" src="original/wiki/uploads/big_right_parens.svg"/>
+</td></tr><tr><td style="padding-top:0.5em; width:2em; " valign="top"> +
+</td><td style="padding-top:0.5em; letter-spacing:normal; " valign="top"> <em>P</em>(positive|¬cancer) × <em>P</em>(¬cancer)
+</td></tr></table>
+<p><em>which is</em>
+</p>
+<table border="0" class="equation"><tr><td class="numerator" style="letter-spacing:normal; " valign="top"> <em>P</em>(positive, cancer)
+</td></tr><tr><td class="denominator" style="letter-spacing:normal; " valign="top"> <em>P</em>(positive, cancer) + <em>P</em>(positive, ¬cancer)
+</td></tr></table>
+<p><em>which is</em>
+</p>
+<table border="0" class="equation"><tr><td class="numerator" style="letter-spacing:normal; " valign="top"> <em>P</em>(positive, cancer)
+</td></tr><tr><td class="denominator" style="letter-spacing:normal; " valign="top"> <em>P</em>(positive)
+</td></tr></table>
+<p><em>which is</em>
+</p>
+<p style="text-align: center;"> <em>P</em>(cancer|positive) .
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(cancer|positive) .</p>
+<p>The fully general form of this calculation is known as <em>Bayes’s Theorem</em> or <em>Bayes’s Rule</em>.
+</p><p class="zh-translation" lang="zh-CN">这一计算的完全一般形式，称为*贝叶斯定理*或*贝叶斯法则*。</p>
+<div style="text-align:center; font-weight:bold; font-size:350%; color:#777; text-shadow:2px 2px 1px #000, 0.5px 0.5px #000, 0.5px -0.5px #000, -0.5px -0.5px #000, -0.5px 0.5px #000; line-height:1.1; ">
+<p style="margin-top: 0.5em; margin-bottom: 0.3em;"> Bayes’s Theorem:
+</p><p class="zh-translation" lang="zh-CN">贝叶斯定理：</p></div>
+<table class="equation" style="font-size:110%; margin-bottom:0em; "><tr><td rowspan="2" valign="top"> <em>P</em>(<em>A</em>|<em>X</em>)
+</td><td class="equal_sign" rowspan="2" valign="top"> =
+</td><td class="numerator" valign="top"> <em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>)
+</td></tr><tr><td class="denominator" valign="top"> <em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>) + <em>P</em>(<em>X</em>|¬<em>A</em>) × <em>P</em>(¬<em>A</em>)
+</td></tr></table>
+<p>When there is some phenomenon <em>A</em> that we want to investigate, and an observation <em>X</em> that is evidence about <em>A</em>—for example, in the previous example, <em>A</em> is breast cancer and <em>X</em> is a positive mammography—Bayes’s Theorem tells us how we should <em>update</em> our probability of <em>A</em>, given the <em>new evidence</em> <em>X</em>.
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(<em>A</em>|<em>X</em>)<br/>
+=<br/>
+<em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>)<br/>
+<em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>) + <em>P</em>(<em>X</em>|¬<em>A</em>) × <em>P</em>(¬<em>A</em>)<br/>
+<br/>
+当我们想考察某种现象 <em>A</em>，而有一个关于 <em>A</em> 的观察 <em>X</em> 作为证据时——例如在前面的例子里，<em>A</em> 是乳腺癌，<em>X</em> 是乳房 X 光检查阳性——贝叶斯定理告诉我们，在给定*新证据* <em>X</em> 的情况下，应当如何*更新*我们对 <em>A</em> 的概率。</p>
+<p>By this point, Bayes’s Theorem may seem blatantly obvious or even tautological, rather than exciting and new. If so, this introduction has <em>entirely succeeded</em> in its purpose.
+</p><p class="zh-translation" lang="zh-CN">到了这一步，贝叶斯定理也许显得显而易见，甚至同义反复，而非令人兴奋的新事物。若果真如此，这篇导论就*完全实现了*它的目的。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>Bayes’s Theorem describes what makes something “evidence” and how much evidence it is. Statistical models are judged by comparison to the <em>Bayesian method</em> because, in statistics, the Bayesian method is as good as it gets—the Bayesian method defines the maximum amount of mileage you can get out of a given piece of evidence, in the same way that thermodynamics defines the maximum amount of work you can get out of a temperature differential. This is why you hear cognitive scientists talking about <em>Bayesian reasoners</em>. In cognitive science, <em>Bayesian reasoner</em> is the technically precise code word that we use to mean <em>rational mind</em>.
+</p><p class="zh-translation" lang="zh-CN">贝叶斯定理描述了是什么使某物成为「证据」，以及它有多大的证据分量。统计模型要对照*贝叶斯方法*来评判，因为在统计学中，贝叶斯方法已经好到不能再好——贝叶斯方法定义了你从给定证据中能获得的里程上限，正如热力学定义了你能从温差中获得的功的上限。这就是为什么你会听到认知科学家谈论*贝叶斯推理者*。在认知科学中，*贝叶斯推理者*是我们用来表示*理性心智*的技术性代码词。</p>
+<p>There are also a number of general heuristics about human reasoning that you can learn from looking at Bayes’s Theorem.
+</p><p class="zh-translation" lang="zh-CN">你还可以从贝叶斯定理中归纳出若干关于人类推理的一般启发式。</p>
+<p>For example, in many discussions of Bayes’s Theorem, you may hear cognitive psychologists saying that people <em>do not take prior frequencies sufficiently into account</em>, meaning that when people approach a problem where there’s some evidence <em>X</em> indicating that condition <em>A</em> might hold true, they tend to judge <em>A</em>’s likelihood solely by how well the evidence <em>X</em> seems to match <em>A</em>, without taking into account the prior frequency of <em>A</em>. If you think, for example, that under the mammography example, the woman’s chance of having breast cancer is in the range of 70%–80%, then this kind of reasoning is insensitive to the prior frequency given in the problem; it doesn’t notice whether 1% of women or 10% of women start out having breast cancer. “Pay more attention to the prior frequency!” is one of the many things that humans need to bear in mind to partially compensate for our built-in inadequacies.
+</p><p class="zh-translation" lang="zh-CN">例如，在许多关于贝叶斯定理的讨论中，你可能会听到认知心理学家说：人们*没有充分考虑先验频率*。意思是，当人们面对一个问题，其中有某种证据 <em>X</em> 表明条件 <em>A</em> 可能成立时，他们往往只凭证据 <em>X</em> 看起来与 <em>A</em> 有多吻合来判断 <em>A</em> 的可能性，而不考虑 <em>A</em> 的先验频率。例如，如果你以为在乳房 X 光检查的例子中，那位女性患乳腺癌的机会在 70%–80% 之间，那么这种推理就对题目给出的先验频率不敏感；它不在意最初是 1% 还是 10% 的女性患乳腺癌。「多注意先验频率！」是人类为部分弥补自身内置缺陷而需要牢记的众多事项之一。</p>
+<p>A related error is to pay too much attention to <span class="equation"><em>P</em>(<em>X</em>|<em>A</em>)</span> and not enough to <span class="equation"><em>P</em>(<em>X</em>|¬<em>A</em>)</span> when determining how much evidence <em>X</em> is for <em>A</em>. The degree to which a result <em>X</em> is <em>evidence for</em> <em>A</em> depends not only on the strength of the statement <em>we’d expect to see result X if A were true</em>, but also on the strength of the statement <em>we <strong>wouldn’t</strong> expect to see result X if A weren’t true</em>. For example, if it is raining, this very strongly implies the grass is wet—<span class="equation"><em>P</em>(</span>wetgrass|rain) ≈ 1— but seeing that the grass is wet doesn’t necessarily mean that it has just rained; perhaps the sprinkler was turned on, or you’re looking at the early morning dew. Since <span class="equation"><em>P</em>(</span>wetgrass|¬rain) is substantially greater than zero, <span class="equation"><em>P</em>(</span>rain|wetgrass) is substantially less than one. On the other hand, if the grass was <em>never</em> wet when it wasn’t raining, then knowing that the grass was wet would <em>always</em> show that it was raining, <span class="equation"><em>P</em>(</span>rain|wetgrass) ≈ 1, even if <span class="equation"><em>P</em>(</span>wetgrass|rain) = 50%; that is, even if the grass only got wet 50% of the times it rained. Evidence is always the result of the <em>differential</em> between the two conditional probabilities. <em>Strong</em> evidence is not the product of a very high probability that A leads to <em>X</em>, but the product of a very <em>low</em> probability that <em>not-A</em> could have led to <em>X</em>.
+</p><p class="zh-translation" lang="zh-CN">一个相关的错误是：在判断 <em>X</em> 对 <em>A</em> 有多大证据分量时，过于关注 <em>P</em>(<em>X</em>|<em>A</em>)，而不够关注 <em>P</em>(<em>X</em>|¬<em>A</em>)。结果 <em>X</em> 作为*支持* <em>A</em> 的证据有多强，不仅取决于「<em>若 A 为真，我们会预期看到结果 X</em>」这一陈述的强度，也取决于「<em>若 A 不为真，我们<strong>不会</strong>预期看到结果 X</em>」这一陈述的强度。例如，如果正在下雨，这非常强烈地意味着草地是湿的——<em>P</em>(wetgrass|rain) ≈ 1——但看到草地湿了，不一定意味着刚下过雨；也许是洒水器开了，或者你看到的是清晨的露水。由于 <em>P</em>(wetgrass|¬rain) 显著大于零，<em>P</em>(rain|wetgrass) 显著小于一。另一方面，如果不下雨时草地*从不*湿，那么知道草地湿了就*总是*表明下过雨，<em>P</em>(rain|wetgrass) ≈ 1，即使 <em>P</em>(wetgrass|rain) = 50%；也就是说，即使只有 50% 的下雨天会把草地弄湿。证据总是两个条件概率之间*差异*的结果。*强*证据不是「A 导致 <em>X</em> 的概率很高」的产物，而是「<em>非-A</em> 也可能导致 <em>X</em> 的概率很*低*」的产物。</p>
+<p>The <em>Bayesian revolution in the sciences</em> is fueled, not only by more and more cognitive scientists suddenly noticing that mental phenomena have Bayesian structure in them; not only by scientists in every field learning to judge their statistical methods by comparison with the Bayesian method; but also by the idea that <em>science itself is a special case of Bayes’s Theorem; experimental evidence is Bayesian evidence</em>. The Bayesian revolutionaries hold that when you perform an experiment and get evidence that “confirms” or “disconfirms” your theory, this confirmation and disconfirmation is governed by the Bayesian rules. For example, you have to take into account not only whether your theory predicts the phenomenon, but whether other possible explanations also predict the phenomenon.
+</p><p class="zh-translation" lang="zh-CN">*科学中的贝叶斯革命*的动力，不仅来自越来越多的认知科学家突然注意到心理现象中带有贝叶斯结构；不仅来自各领域的科学家学会用贝叶斯方法来评判自己的统计方法；也来自这样一种观念：<em>科学本身是贝叶斯定理的一个特例；实验证据就是贝叶斯证据</em>。贝叶斯革命派主张，当你做实验并得到「证实」或「否证」你的理论的证据时，这种证实和否证受贝叶斯规则支配。例如，你不仅必须考虑你的理论是否预测了该现象，还必须考虑其他可能的解释是否也预测了该现象。</p>
+<p>Previously, the most popular philosophy of science was probably Karl Popper’s <em>falsificationism</em>—this is the old philosophy that the Bayesian revolution is currently dethroning. Karl Popper’s idea that theories can be definitely falsified, but never definitely confirmed, is yet another special case of the Bayesian rules; if <span class="equation"><em>P</em>(<em>X</em>|<em>A</em>) ≈ 1</span>—if the theory makes a definite prediction—then observing ¬<em>X</em> very strongly falsifies <em>A</em>. On the other hand, if <span class="equation"><em>P</em>(<em>X</em>|<em>A</em>) ≈ 1</span>, and we observe <em>X</em>, this doesn’t definitely confirm the theory; there might be some other condition <em>B</em> such that <span class="equation"><em>P</em>(<em>X</em>|<em>B</em>) ≈ 1</span>, in which case observing <em>X</em> doesn’t favor <em>A</em> over <em>B</em>. For observing <em>X</em> to definitely confirm A, we would have to know, not that <span class="equation"><em>P</em>(<em>X</em>|<em>A</em>) ≈ 1</span>, but that <span class="equation"><em>P</em>(<em>X</em>|¬<em>A</em>) ≈ 0</span>, which is something that we can’t know because we can’t range over all possible alternative explanations. For example, when Einstein’s theory of General Relativity toppled Newton’s incredibly well-confirmed theory of gravity, it turned out that all of Newton’s predictions were just a special case of Einstein’s predictions.
+</p><p class="zh-translation" lang="zh-CN">此前最流行的科学哲学，大概是卡尔·波普尔(Karl Popper)的*证伪主义*——这正是贝叶斯革命目前正在推翻的旧哲学。波普尔认为理论可以被明确证伪、却永远不能被明确证实，这一观念同样是贝叶斯规则的又一个特例：如果 <em>P</em>(<em>X</em>|<em>A</em>) ≈ 1——如果理论作出了明确预测——那么观察到 ¬<em>X</em> 就非常强烈地证伪了 <em>A</em>。另一方面，如果 <em>P</em>(<em>X</em>|<em>A</em>) ≈ 1，而我们观察到了 <em>X</em>，这并不能明确证实该理论；可能存在某种其他条件 <em>B</em>，使 <em>P</em>(<em>X</em>|<em>B</em>) ≈ 1，此时观察到 <em>X</em> 并不使 <em>A</em> 优于 <em>B</em>。要让观察 <em>X</em> 明确证实 A，我们必须知道的不是 <em>P</em>(<em>X</em>|<em>A</em>) ≈ 1，而是 <em>P</em>(<em>X</em>|¬<em>A</em>) ≈ 0，而这是无法知道的，因为我们无法遍历所有可能的替代解释。例如，当爱因斯坦的广义相对论推翻牛顿那被极其充分地证实的引力理论时，结果发现牛顿的全部预测都只是爱因斯坦预测的一个特例。</p>
+<p>You can even formalize Popper’s philosophy mathematically. The likelihood ratio for <em>X</em>, the quantity <span class="equation"><em>P</em>(<em>X</em>|<em>A</em>)/<em>P</em>(<em>X</em>|¬<em>A</em>)</span>, determines how much observing <em>X</em> slides the probability for <em>A</em>; the likelihood ratio is what says how strong <em>X</em> is as evidence. Well, in your theory <em>A</em>, you can predict <em>X</em> with probability 1, if you like; but you can’t control the denominator of the likelihood ratio, <span class="equation"><em>P</em>(<em>X</em>|¬<em>A</em>)</span>—there will always be some alternative theories that also predict <em>X</em>, and while we go with the simplest theory that fits the current evidence, you may someday encounter some evidence that an alternative theory predicts but your theory does not. That’s the hidden gotcha that toppled Newton’s theory of gravity. So there’s a limit on how much mileage you can get from successful predictions; there’s a limit on how high the likelihood ratio goes for <em>confirmatory</em> evidence.
+</p><p class="zh-translation" lang="zh-CN">你甚至可以把波普尔的哲学数学化。<em>X</em> 的似然比，即量 <em>P</em>(<em>X</em>|<em>A</em>)/<em>P</em>(<em>X</em>|¬<em>A</em>)，决定了观察到 <em>X</em> 会把 <em>A</em> 的概率滑动多少；似然比才说明 <em>X</em> 作为证据有多强。那么，在你的理论 <em>A</em> 中，你尽可以以概率 1 预测 <em>X</em>；但你无法控制似然比的分母 <em>P</em>(<em>X</em>|¬<em>A</em>)——总会有一些替代理论也预测 <em>X</em>，而尽管我们采用与当前证据相符的最简单理论，你总有一天可能遇到某种证据，某个替代理论预测它，而你的理论不预测。这正是推翻牛顿引力理论的那个隐藏陷阱。所以，成功预测能带来的里程是有限的；*证实性*证据的似然比能升到多高，也是有限的。</p>
+<p>On the other hand, if you encounter some piece of evidence <em>Y</em> that is definitely <em>not</em> predicted by your theory, this is <em>enormously</em> strong evidence against your theory. If <span class="equation"><em>P</em>(<em>Y</em>|<em>A</em>)</span> is infinitesimal, then the likelihood ratio will also be infinitesimal. For example, if <span class="equation"><em>P</em>(<em>Y</em>|<em>A</em>)</span> is 0.0001%, and <span class="equation"><em>P</em>(<em>Y</em>|¬<em>A</em>)</span> is 1%, then the likelihood ratio <span class="equation"><em>P</em>(<em>Y</em>|<em>A</em>)/<em>P</em>(<em>Y</em>|¬<em>A</em>)</span> will be 1:10,000. That’s −40 decibels of evidence! Or, flipping the likelihood ratio, if <span class="equation"><em>P</em>(<em>Y</em>|<em>A</em>)</span> is <em>very small</em>, then <span class="equation"><em>P</em>(<em>Y</em>|¬<em>A</em>)/<em>P</em>(<em>Y</em>|<em>A</em>)</span> will be very large, meaning that observing <em>Y</em> greatly favors ¬<em>A</em> over <em>A</em>. Falsification is much stronger than confirmation. This is a consequence of the earlier point that <em>very strong</em> evidence is not the product of a very high probability that <em>A</em> leads to <em>X</em>, but the product of a very <em>low</em> probability that <em>not-A</em> could have led to <em>X</em>. This is the precise Bayesian rule that underlies the heuristic value of Popper’s falsificationism.
+</p><p class="zh-translation" lang="zh-CN">另一方面，如果你遇到某条证据 <em>Y</em>，而你的理论明确*不*预测它，这就是*极其*不利于你理论的强证据。如果 <em>P</em>(<em>Y</em>|<em>A</em>) 极小，那么似然比也会极小。例如，如果 <em>P</em>(<em>Y</em>|<em>A</em>) 是 0.0001%，而 <em>P</em>(<em>Y</em>|¬<em>A</em>) 是 1%，那么似然比 <em>P</em>(<em>Y</em>|<em>A</em>)/<em>P</em>(<em>Y</em>|¬<em>A</em>) 就是 1:10,000。那是 −40 分贝的证据！或者把似然比倒过来：如果 <em>P</em>(<em>Y</em>|<em>A</em>) <em>非常小</em>，那么 <em>P</em>(<em>Y</em>|¬<em>A</em>)/<em>P</em>(<em>Y</em>|<em>A</em>) 就会非常大，意味着观察到 <em>Y</em> 大大有利于 ¬<em>A</em> 而非 <em>A</em>。证伪比证实强得多。这是前面那个论点的推论：*非常强*的证据不是「<em>A</em> 导致 <em>X</em> 的概率很高」的产物，而是「<em>非-A</em> 也可能导致 <em>X</em> 的概率很*低*」的产物。这就是波普尔证伪主义之启发价值的精确贝叶斯规则基础。</p>
+<p>Similarly, Popper’s dictum that an idea must be falsifiable can be interpreted as a manifestation of the Bayesian conservation-of-probability rule; if a result <em>X</em> is positive evidence for the theory, then the result ¬<em>X</em> would have disconfirmed the theory to some extent. If you try to interpret both <em>X</em> and ¬<em>X</em> as “confirming” the theory, the Bayesian rules say this is impossible! To increase the probability of a theory you <em>must</em> expose it to tests that can potentially decrease its probability; this is not just a rule for detecting would-be cheaters in the social process of science, but a consequence of Bayesian probability theory. On the other hand, Popper’s idea that there is <em>only</em> falsification and <em>no such thing</em> as confirmation turns out to be incorrect. Bayes’s Theorem shows that falsification is <em>very</em> strong evidence compared to confirmation, but falsification is still probabilistic in nature; it is not governed by fundamentally different rules from confirmation, as Popper argued.
+</p><p class="zh-translation" lang="zh-CN">同样，波普尔「一个观念必须可证伪」的箴言，可以解释为贝叶斯概率守恒规则的一种表现：如果结果 <em>X</em> 是支持该理论的正面证据，那么结果 ¬<em>X</em> 就会在某种程度上否证该理论。如果你试图把 <em>X</em> 和 ¬<em>X</em> 都解释为「证实」该理论，贝叶斯规则说这是不可能的！要提高一个理论的概率，你*必须*让它接受可能降低其概率的检验；这不仅是一条在科学的社会过程中识别潜在作弊者的规则，也是贝叶斯概率论的推论。另一方面，波普尔认为*只有*证伪、*不存在*证实这回事，结果证明是不对的。贝叶斯定理表明，与证实相比，证伪是*非常*强的证据，但证伪在本质上仍然是概率性的；它并不像波普尔所主张的那样，受与证实根本不同的规则支配。</p>
+<p>So we find that many phenomena in the cognitive sciences, plus the statistical methods used by scientists, plus the scientific method itself, are all turning out to be special cases of Bayes’s Theorem. Hence the Bayesian revolution.
+</p><p class="zh-translation" lang="zh-CN">于是我们发现，认知科学中的许多现象、科学家使用的统计方法，以及科学方法本身，结果都是贝叶斯定理的特例。这就是贝叶斯革命的由来。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>Having introduced Bayes’s Theorem explicitly, we can explicitly discuss its components.
+</p><p class="zh-translation" lang="zh-CN">既然已经明确介绍了贝叶斯定理，我们就可以明确讨论它的各个组成部分。</p>
+<table class="equation"><tr><td rowspan="2" valign="top"> <em>P</em>(<em>A</em>|<em>X</em>)
+</td><td class="equal_sign" rowspan="2" valign="top"> =
+</td><td class="numerator" valign="top"> <em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>)
+</td></tr><tr><td class="denominator" valign="top"> <em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>) + <em>P</em>(<em>X</em>|¬<em>A</em>) × <em>P</em>(¬<em>A</em>)
+</td></tr></table>
+<p>We’ll start with <span class="equation"><em>P</em>(<em>A</em>|<em>X</em>)</span>. If you ever find yourself getting confused about what’s <em>A</em> and what’s <em>X</em> in Bayes’s Theorem, start with <span class="equation"><em>P</em>(<em>A</em>|<em>X</em>)</span> on the left side of the equation; that’s the simplest part to interpret. In <span class="equation"><em>P</em>(<em>A</em>|<em>X</em>)</span>, <em>A</em> is the thing we want to know about. <em>X</em> is how we’re observing it; <em>X</em> is the evidence we’re using to make inferences about <em>A</em>. Remember that for every expression <span class="equation"><em>P</em>(<em>Q</em>|<em>P</em>)</span>, we want to know about the probability for <em>Q</em> given <em>P</em>, the degree to which <em>P</em> implies <em>Q</em>—a more sensible notation, which it is now too late to adopt, would be <span class="equation"><em>P</em>(<em>Q</em> ← <em>P</em>)</span>.
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(<em>A</em>|<em>X</em>)<br/>
+=<br/>
+<em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>)<br/>
+<em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>) + <em>P</em>(<em>X</em>|¬<em>A</em>) × <em>P</em>(¬<em>A</em>)<br/>
+<br/>
+我们从 <em>P</em>(<em>A</em>|<em>X</em>) 开始。如果你曾在贝叶斯定理中搞不清哪个是 <em>A</em>、哪个是 <em>X</em>，就从等式左边的 <em>P</em>(<em>A</em>|<em>X</em>) 开始；那是最好解释的部分。在 <em>P</em>(<em>A</em>|<em>X</em>) 中，<em>A</em> 是我们想了解的东西。<em>X</em> 是我们观察它的方式；<em>X</em> 是我们用来对 <em>A</em> 作推断的证据。记住，对每个表达式 <em>P</em>(<em>Q</em>|<em>P</em>)，我们想知道的是在给定 <em>P</em> 时 <em>Q</em> 的概率，即 <em>P</em> 蕴含 <em>Q</em> 的程度——一种更合理的记法会写成 <em>P</em>(<em>Q</em> ← <em>P</em>)，但现在改用已经太晚了。</p>
+<p><span class="equation"><em>P</em>(<em>Q</em>|<em>P</em>)</span> is closely related to <span class="equation"><em>P</em>(<em>Q</em>,<em>P</em>)</span>, but they are not identical. Expressed as a probability or a fraction, <span class="equation"><em>P</em>(<em>Q</em>,<em>P</em>)</span> is the proportion of things that have property <em>Q</em> and property <em>P</em> among all things; e.g., the proportion of “women with breast cancer and a positive mammography” within the group of all women. If the total number of women is 10,000, and 80 women have breast cancer and a positive mammography, then <span class="equation"><em>P</em>(<em>Q</em>,<em>P</em>)</span> is 80/10,000 = 0.8%. You might say that the absolute quantity, 80, is being normalized to a probability relative to the group of all women. Or to make it clearer, suppose that there’s a group of 641 women with breast cancer and a positive mammography within a total sample group of 89,031 women. Six hundred and forty-one is the absolute quantity. If you pick out a random woman from the entire sample, then the probability you’ll pick a woman with breast cancer and a positive mammography is <span class="equation"><em>P</em>(<em>Q</em>,<em>P</em>)</span>, or 0.72% (in this example).
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(<em>Q</em>|<em>P</em>) 与 <em>P</em>(<em>Q</em>,<em>P</em>) 密切相关，但二者并不相同。表示为概率或比例，<em>P</em>(<em>Q</em>,<em>P</em>) 是在所有事物中同时具有性质 <em>Q</em> 和性质 <em>P</em> 的事物所占的比例；例如，「患乳腺癌且乳房 X 光检查呈阳性的女性」在全体女性中所占的比例。如果女性总数为 10,000，而有 80 名女性患乳腺癌且呈阳性，那么 <em>P</em>(<em>Q</em>,<em>P</em>) 就是 80/10,000 = 0.8%。你可以说，绝对数量 80 被归一化为相对于全体女性这一群体的概率。或者更清楚地说，假设在 89,031 名女性的总样本中，有一组 641 名患乳腺癌且呈阳性的女性。六百四十一是绝对数量。如果你从整个样本中随机挑一位女性，那么你挑到患乳腺癌且呈阳性女性的概率就是 <em>P</em>(<em>Q</em>,<em>P</em>)，在这个例子里是 0.72%。</p>
+<p>On the other hand, <span class="equation"><em>P</em>(<em>Q</em>|<em>P</em>)</span> is the proportion of things that have property <em>Q</em> and property <em>P</em> among <em>all things that have P</em>; e.g., the proportion of women with breast cancer and a positive mammography within the group of <em>all women with positive mammographies</em>. If there are 641 women with breast cancer and positive mammographies, 7,915 women with positive mammographies, and 89,031 women, then <span class="equation"><em>P</em>(<em>Q</em>,<em>P</em>)</span> is the probability of getting one of those 641 women if you’re picking at random from the entire group of 89,031, while <span class="equation"><em>P</em>(<em>Q</em>|<em>P</em>)</span> is the probability of getting one of those 641 women if you’re picking at random from the smaller group of 7,915.
+</p><p class="zh-translation" lang="zh-CN">另一方面，<em>P</em>(<em>Q</em>|<em>P</em>) 是在*所有具有 P 的事物*中，同时具有性质 <em>Q</em> 和性质 <em>P</em> 的事物所占的比例；例如，「患乳腺癌且乳房 X 光检查呈阳性的女性」在*所有乳房 X 光检查呈阳性的女性*这一群体中所占的比例。如果有 641 名患乳腺癌且呈阳性的女性、7,915 名呈阳性的女性、89,031 名女性，那么 <em>P</em>(<em>Q</em>,<em>P</em>) 是你从 89,031 人的整个群体中随机挑选时挑到那 641 名女性之一的概率，而 <em>P</em>(<em>Q</em>|<em>P</em>) 是你从 7,915 人这个较小群体中随机挑选时挑到那 641 名女性之一的概率。</p>
+<p>In a sense, <span class="equation"><em>P</em>(<em>Q</em>|<em>P</em>)</span> really means <span class="equation"><em>P</em>(<em>Q</em>,<em>P</em>|<em>P</em>)</span>, but specifying the extra <em>P</em> all the time would be redundant. You already <em>know</em> it has property <em>P</em>, so the property you’re <em>investigating</em> is <em>Q</em>—even though you’re looking at the size of group <span class="equation">(<em>Q</em>,<em>P</em>)</span> within group <em>P</em>, not the size of group <em>Q</em> within group <em>P</em>(which would be nonsense). This is what it means to take the property on the right-hand side as <em>given</em>; it means you know you’re working only within the group of things that have property <em>P</em>. When you constrict your focus of attention to see only this smaller group, many other probabilities change. If you’re taking <em>P</em> as <em>given</em>, then <span class="equation"><em>P</em>(<em>Q</em>,<em>P</em>)</span> equals just <span class="equation"><em>P</em>(<em>Q</em>)</span>—at least, <em>relative to the group P</em> . The <em>old</em> <span class="equation"><em>P</em>(<em>Q</em>)</span>, the frequency of “things that have property <em>Q</em> within the entire sample,” is revised to the new frequency of “things that have property <em>Q</em> within the subsample of things that have property <em>P</em>.” If <em>P</em> is <em>given</em>, if <em>P</em> is our entire world, then looking for <span class="equation">(<em>Q</em>,<em>P</em>)</span> is the same as looking for just <em>Q</em>.
+</p><p class="zh-translation" lang="zh-CN">在某种意义上，<em>P</em>(<em>Q</em>|<em>P</em>) 其实意味着 <em>P</em>(<em>Q</em>,<em>P</em>|<em>P</em>)，但每次都把那个额外的 <em>P</em> 写出来是多余的。你已经*知道*它具有性质 <em>P</em>，所以你要*考察*的性质是 <em>Q</em>——尽管你是在看群体 <em>P</em> 内群体 (<em>Q</em>,<em>P</em>) 的大小，而不是群体 <em>P</em> 内群体 <em>Q</em> 的大小（那毫无意义）。这就是把右侧的性质当作*给定*的意思；它意味着你知道自己只在具有性质 <em>P</em> 的事物群体内工作。当你把注意力收缩到只看这个较小的群体时，许多其他概率都会改变。如果你把 <em>P</em> 当作*给定*，那么 <em>P</em>(<em>Q</em>,<em>P</em>) 就等于 <em>P</em>(<em>Q</em>)——至少是*相对于群体 P* 而言。<em>旧的</em> <em>P</em>(<em>Q</em>)，即「在整个样本中具有性质 <em>Q</em> 的事物」的频率，被修正为新的频率：「在具有性质 <em>P</em> 的事物子样本中具有性质 <em>Q</em> 的事物」的频率。如果 <em>P</em> 是*给定*的，如果 <em>P</em> 就是我们的整个世界，那么寻找 (<em>Q</em>,<em>P</em>) 就等同于寻找 <em>Q</em>。</p>
+<p>If you constrict your focus of attention to only the population of eggs that are painted blue, then suddenly “the probability that an egg contains a pearl” becomes a different number; this proportion is different for the population of blue eggs than the population of all eggs. The <em>given</em>, the property that constricts our focus of attention, is always on the <em>right</em> side of <span class="equation"><em>P</em>(<em>Q</em>|<em>P</em>)</span>; the <em>P</em> becomes our world, the entire thing we see, and on the other side of the “given” <em>P</em> always has probability 1—that is what it means to take <em>P</em> as given. So <span class="equation"><em>P</em>(<em>Q</em>|<em>P</em>)</span> means “If <em>P</em> has probability 1, what is the probability of <em>Q</em>?” or “If we constrict our attention to only things or events where <em>P</em> is true, what is the probability of <em>Q</em>?” The statement <em>Q</em>, on the other side of the given, is <em>not</em> certain—its probability may be 10% or 90% or any other number. So when you use Bayes’s Theorem, and you write the part on the left side as <span class="equation"><em>P</em>(<em>A</em>|<em>X</em>)</span>—how to <em>update</em> the probability of <em>A</em> after seeing <em>X</em>, the new probability of <em>A</em> <em>given</em> that we know <em>X</em>, the degree to which <em>X implies A</em>—you can tell that <em>X</em> is always the <em>observation</em> or the <em>evidence</em>, and <em>A</em> is the property being investigated, the thing you want to know about.
+</p><p class="zh-translation" lang="zh-CN">如果你把注意力收缩到只包括涂成蓝色的蛋这一总体，那么「一枚蛋含珍珠的概率」会突然变成一个不同的数字；这个比例在蓝蛋总体中与在所有蛋的总体中不同。<em>给定</em>，即收缩我们注意力的那个性质，总是位于 <em>P</em>(<em>Q</em>|<em>P</em>) 的*右*侧；<em>P</em> 成为我们的世界，成为我们所看到的全部，而在「给定」的另一侧，<em>P</em> 的概率总是 1——把 <em>P</em> 当作给定，就是这个意思。所以 <em>P</em>(<em>Q</em>|<em>P</em>) 意味着「如果 <em>P</em> 的概率为 1，<em>Q</em> 的概率是多少？」，或者说「如果我们把注意力收缩到只有 <em>P</em> 为真的事物或事件，<em>Q</em> 的概率是多少？」。位于给定另一侧的陈述 <em>Q</em>，*并不*确定——它的概率可能是 10%、90%，或任何其他数字。所以，当你使用贝叶斯定理，把等式左边写成 <em>P</em>(<em>A</em>|<em>X</em>)——在看到 <em>X</em> 之后如何*更新* <em>A</em> 的概率，即*给定*已知 <em>X</em> 时 <em>A</em> 的新概率，<em>X 蕴含 A</em> 的程度——你就能看出，<em>X</em> 总是*观察*或*证据*，而 <em>A</em> 是被考察的性质，是你想了解的东西。</p>
+<div class="wrapper">
+<hr/>
+</div>
+<p>The right side of Bayes’s Theorem is derived from the left side through these steps:
+</p><p class="zh-translation" lang="zh-CN">贝叶斯定理的右侧是通过以下步骤从左侧推导出来的：</p>
+<div style="margin:auto; display:table; ">
+<table border="0" class="equation" style="margin-left:0px; margin-bottom:0.1em; "><tr><td valign="top"> <em>P</em>(<em>A</em>|<em>X</em>)
+</td><td class="equal_sign" valign="top"> =
+</td><td valign="top"> <em>P</em>(<em>A</em>|<em>X</em>)
+</td></tr></table>
+<table border="0" class="equation" style="margin-left:0px; margin-bottom:0.1em; "><tr><td rowspan="2" valign="top"> <em>P</em>(<em>A</em>|<em>X</em>)
+</td><td class="equal_sign" rowspan="2" valign="top"> =
+</td><td class="numerator" valign="top"> <em>P</em>(<em>X</em>,<em>A</em>)
+</td></tr><tr><td class="denominator" valign="top"> <em>P</em>(<em>X</em>)
+</td></tr></table>
+<table border="0" class="equation" style="margin-left:0px; margin-bottom:0.1em; "><tr><td rowspan="2" valign="top"> <em>P</em>(<em>A</em>|<em>X</em>)
+</td><td class="equal_sign" rowspan="2" valign="top"> =
+</td><td class="numerator" valign="top"> <em>P</em>(<em>X</em>,<em>A</em>)
+</td></tr><tr><td class="denominator" valign="top"> <em>P</em>(<em>X</em>,<em>A</em>) + <em>P</em>(<em>X</em>,¬<em>A</em>)
+</td></tr></table>
+<table border="0" class="equation" style="margin-left:0px; "><tr><td rowspan="2" valign="top"> <em>P</em>(<em>A</em>|<em>X</em>)
+</td><td class="equal_sign" rowspan="2" valign="top"> =
+</td><td class="numerator" colspan="2" valign="top"> <em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>)
+</td></tr><tr><td class="denominator" colspan="2" valign="top"> <em>P</em>(<em>X</em>|<em>A</em>) × <em>P</em>(<em>A</em>) + <em>P</em>(<em>X</em>|¬<em>A</em>) × <em>P</em>(¬<em>A</em>)
+</td></tr></table>
+</div>
+<p>Once the derivation is finished, all the implications on the right side of the equation are of the form <span class="equation"><em>P</em>(<em>X</em>|<em>A</em>)</span> or <span class="equation"><em>P</em>(<em>X</em>|¬<em>A</em>)</span>, while the implication on the left side is <span class="equation"><em>P</em>(<em>A</em>|<em>X</em>)</span>. The symmetry arises because the elementary <em>causal relations</em> are generally implications from facts to observations, e.g., from breast cancer to positive mammography. The elementary <em>steps in reasoning</em> are generally implications from observations to facts, e.g., from a positive mammography to breast cancer. The left side of Bayes’s Theorem is an elementary <em>inferential</em> step from the observation of positive mammography to the conclusion of an increased probability of breast cancer. Implication is written right-to-left, so we write <span class="equation"><em>P</em>(</span>cancer|positive) on the left side of the equation. The right side of Bayes’s Theorem describes the elementary <em>causal</em> steps—for example, from breast cancer to a positive mammography—and so the implications on the right side of Bayes’s Theorem take the form <span class="equation"><em>P</em>(</span>positive|cancer) or <span class="equation"><em>P</em>(</span>positive|¬cancer).
+</p>
+<p>And that’s Bayes’s Theorem. Rational inference on the left end, physical causality on the right end; an equation with mind on one side and reality on the other. Remember how the scientific method turned out to be a special case of Bayes’s Theorem? If you wanted to put it poetically, you could say that Bayes’s Theorem binds reasoning into the physical universe.
+</p><p class="zh-translation" lang="zh-CN">这就是贝叶斯定理。左端是理性推断，右端是物理因果；一条等式，一边是心智，一边是现实。还记得科学方法如何被证明是贝叶斯定理的一个特例吗？如果你想说得诗意一点，可以说：贝叶斯定理把推理编织进了物理宇宙。</p>
+<p>Okay, we’re done.
+</p><p class="zh-translation" lang="zh-CN">好了，我们讲完了。</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="http://yudkowsky.net/rational/bayes" rel="nofollow"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<p style="text-align: center;"> Reverend Bayes says:
+</p><p class="zh-translation" lang="zh-CN">贝叶斯牧师说：</p>
+<p style="text-align: center;">   <img alt="portrait of Reverend Thomas Bayes" src="original/wiki/uploads/Bayes-mugshot.png" title="portrait of Reverend Thomas Bayes"/>  
+</p>
+<p style="text-align: center;"> You are now an initiate of the Bayesian Conspiracy.
+</p><p class="zh-translation" lang="zh-CN">你现在是贝叶斯阴谋的一名新入门者了。</p>
+<div class="footnotes">
+<p><a id="footnote1"></a> <span class="footnote"> Ward Casscells, Arno Schoenberger, and Thomas Graboys, “Interpretation by Physicians of Clinical Laboratory Results,” <em>New England Journal of Medicine</em> 299 (1978): 999–1001. </span><span class="back_to_citation_link"><a href="#citation1">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Ward Casscells、Arno Schoenberger 与 Thomas Graboys，《医生对临床实验室结果的解读》，<em>New England Journal of Medicine</em> 299 (1978)：999–1001。<a href="#citation1">↩︎</a></p>
+<p><a id="footnote2"></a> <span class="footnote"> David M. Eddy, “Probabilistic Reasoning in Clinical Medicine: Problems and Opportunities,” in <em>Judgement Under Uncertainty: Heuristics and Biases</em>, ed. Daniel Kahneman, Paul Slovic, and Amos Tversky (Cambridge University Press, 1982). </span><span class="back_to_citation_link"><a href="#citation2">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">David M. Eddy，《临床医学中的概率推理：问题与机会》，收于 <em>Judgement Under Uncertainty: Heuristics and Biases</em>，Daniel Kahneman、Paul Slovic 与 Amos Tversky 编(Cambridge University Press, 1982)。<a href="#citation2">↩︎</a></p>
+<p><a id="footnote3"></a> <span class="footnote"> Gerd Gigerenzer and Ulrich Hoffrage, “How to Improve Bayesian Reasoning without Instruction: Frequency Formats,” <em>Psychological Review</em> 102 (1995): 684–704. </span><span class="back_to_citation_link"><a href="#citation3">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Gerd Gigerenzer 与 Ulrich Hoffrage，《如何不靠教导改善贝叶斯推理：频率格式》，<em>Psychological Review</em> 102 (1995)：684–704。<a href="#citation3">↩︎</a></p>
+<p><a id="footnote4"></a> <span class="footnote"> Ibid. </span><span class="back_to_citation_link"><a href="#citation4">↩︎</a></span>
+</p>
+<p><a id="footnote5"></a> <span class="footnote"> Edwin T. Jaynes, “Probability Theory, with Applications in Science and Engineering,” Unpublished manuscript (1974). </span><span class="back_to_citation_link"><a href="#citation5">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">Edwin T. Jaynes，《概率论及其在科学与工程中的应用》，未刊手稿(1974)。<a href="#citation5">↩︎</a></p></div>
+<div class="bottom_nav bottom_nav_sequence">
+<p><a class="wikilink" href="Thirty-Seven-Ways-That-Words-Can-Be-Wrong.html">37 Ways That Words Can Be Wrong</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-III-The-Machine-In-The-Ghost.html">Book</a>
+</p>
+<p><a class="wikilink" href="Book-IV-Mere-Reality.html">Book IV: Mere Reality</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

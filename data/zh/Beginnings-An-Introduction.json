@@ -1,0 +1,122 @@
+{
+ "slug": "Beginnings-An-Introduction",
+ "title": "开端：导论",
+ "blocks": [
+  {
+   "t": "p",
+   "x": "文/罗布·本辛格(Rob Bensinger)"
+  },
+  {
+   "t": "p",
+   "x": "本书是*Rationality: From AI to Zombies*（《理性：从人工智能到僵尸》）的最后一卷，与其说它是一个结论，不如说它是一份行动号召。*Becoming Stronger*（《变得更强》）的功用是为进一步探究提供跳板；本着这一点，我将以列举一些资源作结——读者可以借这些资源走出这些序列，去寻求对贝叶斯主义更完整的理解。"
+  },
+  {
+   "t": "p",
+   "x": "本书以贝叶斯概率论与决策论来界定规范性理性(normative rationality)，这在认知科学中是标准做法。要了解启发式与偏差研究路径的入门读物，可参阅 Baron 的 *Thinking and Deciding*。[1][8] 要了解该领域的一般性导论，可参阅 *Oxford Handbook of Thinking and Reasoning*。[2][9]"
+  },
+  {
+   "t": "p",
+   "x": "本书中关于理性之*哲学*的论证则更具争议。例如，尤德科夫斯基主张，理性的行动者在[纽科姆问题][10]中应当只取一个盒子(one-box)——这在从事研究工作的决策理论家中属于少数派立场。[3][11]（关于纽科姆问题的非技术性描述，见 [Holt][12]。[4][13]）Gary Drescher 的 *Good and Real* 在科学哲学与决策论上独立得出了许多与尤德科夫斯基相同的结论。[5][14]因此，它堪称对 *Rationality: From AI to Zombies* 核心哲学内容的一部出色的专著式论述。"
+  },
+  {
+   "t": "p",
+   "x": "[Talbott][15] 区分了贝叶斯认识论中的若干种观点，其中包括 E. T. 杰恩斯(E. T. Jaynes)的立场：并非所有可能的先验都同样合理。[6][16],[7][17]与杰恩斯一样，尤德科夫斯基希望用一套关于先验的最优性标准，来补充信念修正的贝叶斯最优性标准。这使尤德科夫斯基与那些希望通过改进理想推理理论来更好地理解通用人工智能的研究者站在一起，例如 Marcus Hutter。[8][18]关于将知识理论自然化的哲学努力的更广泛讨论，见 Feldman。[9][19]"
+  },
+  {
+   "t": "p",
+   "x": "「贝叶斯主义」常与「频率主义」相对照。一些频率主义者批评贝叶斯主义者把概率当作主观的信念状态，而不是事件的客观频率。[Kruschke][20] 与 [Yudkowsky][21] 回应说，频率主义其实比贝叶斯主义更「主观」，因为频率主义的概率赋值依赖于实验者的意图。[10][22]"
+  },
+  {
+   "t": "p",
+   "x": "重要的是，不应把这一哲学分歧与贝叶斯式数据分析方法和频率主义数据分析方法之间的区别混为一谈——两者只要使用得当，都可以很有用。自 1980 年代以来，贝叶斯统计工具的使用成本已降低，其信息量、直觉性与普适性也日益得到更广泛的认可，从而在许多科学中引发了「贝叶斯革命」。然而，传统的频率主义方法仍然更受欢迎，在某些情境下它们仍明显优于贝叶斯方法。Kruschke 的 *Doing Bayesian Data Analysis* 是该主题一部有趣且易读的入门书。[11][23]"
+  },
+  {
+   "t": "p",
+   "x": "有证据表明，统计学训练——以及心理学等其他一些领域的训练——能提升课堂之外的推理能力；有鉴于此，统计素养与克服偏差这一事业直接相关。（形式逻辑与非形式谬误的课程则未显示出类似的作用。）[12][24],[13][25]"
+  },
+  {
+   "t": "h3",
+   "x": "### 一门尚在襁褓中的技艺"
+  },
+  {
+   "t": "p",
+   "x": "我们以三个关于个体与集体自我提升的序列作结。「[尤德科夫斯基的成长][26]」最后一次深入展示非理性信念的动态，这一次聚焦于作者本人的思想历程。「[挑战困难][27]」追问解决一个真正困难的问题需要什么——包括那些超出认识论理性的要求。最后，「[技艺与社群][28]」讨论理性团体与群体理性，并提出这些问题："
+  },
+  {
+   "t": "list",
+   "x": "*   理性可以学习、可以教授吗？ \n*   如果可以，能有多大改善？ \n*   在理性干预中，我们如何确信自己看到的是真实效果，并且找对了原因？ \n*   什么样的社群规范能让这个自我提升的过程更容易？ \n*   我们能否在不牺牲思想与行动自由的前提下，就大规模问题有效协作？"
+  },
+  {
+   "t": "p",
+   "x": "最重要的是：还缺什么？下一代理性入门读物里应该有什么——那些将取代本书、改进其风格、检验其处方、补充其内容，并朝着全新方向开枝散叶的读物？"
+  },
+  {
+   "t": "p",
+   "x": "尽管尤德科夫斯基写这些文章，是出于他自己的哲学失误以及在 AI 理论上的职业困境，但最终形成的材料已证明对远为广泛的读者群有用。最初的博客文章催生了 *Less Wrong* 的成长——这是一个由知识分子与生活黑客组成的社群，他们在认知科学、计算机科学与哲学上有共同兴趣。尤德科夫斯基与 *Less Wrong* 上的其他作者帮助播下了有效利他运动的种子，这是一项充满活力而大胆的事业，旨在找出最具影响力的人道主义慈善机构与事业。这些写作还促成了应用理性中心(Center for Applied Rationality)的建立，这家非营利组织试图把理性科学的成果转化为可用于自我提升的技术。"
+  },
+  {
+   "t": "p",
+   "x": "我不知道接下来会是什么——还有哪些不同寻常的项目或想法可能从这些书页中汲取灵感。我们当然不缺全球性挑战，而应用理性的技艺仍是一门新生的、尚未成形的技艺。理性主义者并不多，而未竟之事有很多。"
+  },
+  {
+   "t": "p",
+   "x": "但无论你接下来去往何处，读者——愿你能圆满达成自己的目的。"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "list",
+   "x": "1. Jonathan Baron，*Thinking and Deciding*（《思考与决策》，Cambridge University Press, 2007）。[↩][29]"
+  },
+  {
+   "t": "list",
+   "x": "2. Keith J. Holyoak 与 Robert G. Morrison，*The Oxford Handbook of Thinking and Reasoning*(Oxford University Press, 2013)。[↩][30]"
+  },
+  {
+   "t": "list",
+   "x": "3. Bourget 与 Chalmers，《哲学家们相信什么？》[↩][31]"
+  },
+  {
+   "t": "list",
+   "x": "4. Holt，《在盒子里思考》。[↩][32]"
+  },
+  {
+   "t": "list",
+   "x": "5. Gary L. Drescher，*Good and Real: Demystifying Paradoxes from Physics to Ethics*（《善与真：从物理学到伦理学去魅悖论》，Cambridge, MA: MIT Press, 2006）。[↩][33]"
+  },
+  {
+   "t": "list",
+   "x": "6. William Talbott，《贝叶斯认识论》，载 *The Stanford Encyclopedia of Philosophy*，2013 年秋季版，Edward N. Zalta 编。[↩][34]"
+  },
+  {
+   "t": "list",
+   "x": "7. Jaynes，*Probability Theory*。[↩][35]"
+  },
+  {
+   "t": "list",
+   "x": "8. Marcus Hutter，*Universal Artificial Intelligence: Sequential Decisions Based On Algorithmic Probability*（《通用人工智能：基于算法概率的序列决策》，Berlin: Springer, 2005），doi:10.1007/b138233。[↩][36]"
+  },
+  {
+   "t": "list",
+   "x": "9. Richard Feldman，《自然化认识论》，载 *The Stanford Encyclopedia of Philosophy*，2012 年夏季版，Edward N. Zalta 编。[↩][37]"
+  },
+  {
+   "t": "list",
+   "x": "10. John K. Kruschke，《该相信什么：用于数据分析的贝叶斯方法》，*Trends in Cognitive Sciences* 14, no. 7 (2010)：293–300。[↩][38]"
+  },
+  {
+   "t": "list",
+   "x": "11. John K. Kruschke，*Doing Bayesian Data Analysis, Second Edition: A Tutorial with R, JAGS, and Stan*（《贝叶斯数据分析：基于 R、JAGS 与 Stan 的教程》第二版，Academic Press, 2014）。[↩][39]"
+  },
+  {
+   "t": "list",
+   "x": "12. Geoffrey T. Fong、David H. Krantz 与 Richard E. Nisbett，《统计训练对思考日常问题的影响》，*Cognitive Psychology* 18, no. 3 (1986)：253–292，doi:10.1016/0010-0285(86)90001-0。[↩][40]"
+  },
+  {
+   "t": "list",
+   "x": "13. Paul J. H. Schoemaker，《统计知识在赌博决策中的作用：矩方法与风险维度方法的比较》，*Organizational Behavior and Human Performance* 24, no. 1 (1979)：1–17。[↩][41]"
+  }
+ ]
+}

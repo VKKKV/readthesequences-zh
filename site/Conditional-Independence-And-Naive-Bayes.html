@@ -1,0 +1,283 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Conditional Independence, and Naive Bayes  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+.equation img { vertical-align: middle; position: relative; bottom: 0.1em; }
+
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/Conditional-Independence-And-Naive-Bayes?action=source" target="blank" title="View PmWiki source for “Conditional Independence, and Naive Bayes”">Source</a><a class="wikilink" href="https://www.readthesequences.com/Conditional-Independence-And-Naive-Bayes?action=markdown" target="blank" title="View “Conditional Independence, and Naive Bayes” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Conditional-Independence-And-Naive-Bayes" rel="nofollow" title="View the Talk page for “Conditional Independence, and Naive Bayes”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Conditional Independence, <br clear="all"/>and Naive Bayes</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>Previously I spoke of <a class="wikilink" href="Mutual-Information-And-Density-In-Thingspace.html">mutual information</a> between <em>X</em> and <em>Y</em>, written <span class="equation"><em>I</em>(<em>X</em>;<em>Y</em>)</span>, which is the difference between the entropy of the joint probability distribution, <span class="equation"><em>H</em>(<em>X</em>,<em>Y</em>)</span>, and the entropies of the marginal distributions, <span class="equation"><em>H</em>(<em>X</em>)</span> + <em>H</em>(<em>Y</em>).
+</p><p class="zh-translation" lang="zh-CN">前面我谈到过 <em>X</em> 与 <em>Y</em> 之间的<a href="Mutual-Information-And-Density-In-Thingspace.html">互信息</a>，记作 <em>I</em>(<em>X</em>;<em>Y</em>)，它是联合概率分布的熵 <em>H</em>(<em>X</em>,<em>Y</em>) 与边缘分布的熵 <em>H</em>(<em>X</em>) + <em>H</em>(<em>Y</em>) 之差。</p>
+<p>I gave the example of a variable <em>X</em>, having eight states, <em>X</em><sub>1</sub> through <em>X</em><sub>8</sub>, which are all equally probable if we have not yet encountered any evidence; and a variable <em>Y</em>, with states <em>Y</em><sub>1</sub> through <em>Y</em><sub>4</sub>, which are all equally probable if we have not yet encountered any evidence. Then if we calculate the marginal entropies <span class="equation"><em>H</em>(<em>X</em>)</span> and <span class="equation"><em>H</em>(<em>Y</em>)</span>, we will find that <em>X</em> has 3 bits of entropy, and <em>Y</em> has 2 bits.
+</p><p class="zh-translation" lang="zh-CN">我举的例子是：变量 <em>X</em> 有八个状态，*X*1 到 *X*8，如果我们尚未遇到任何证据，它们全都等概率；变量 <em>Y</em> 有状态 *Y*1 到 *Y*4，如果我们尚未遇到任何证据，它们也全都等概率。那么计算边缘熵 <em>H</em>(<em>X</em>) 与 <em>H</em>(<em>Y</em>)，我们会发现 <em>X</em> 有 3 比特的熵，<em>Y</em> 有 2 比特。</p>
+<p>However, we also know that <em>X</em> and <em>Y</em> are both even or both odd; and this is all we know about the relation between them. So for the joint distribution <span class="equation">(<em>X</em>,<em>Y</em>)</span> there are only 16 possible states, all equally probable, for a joint entropy of 4 bits. This is a 1-bit entropy defect, compared to 5 bits of entropy if <em>X</em> and <em>Y</em> were independent. This entropy defect is the mutual information—the information that <em>X</em> tells us about <em>Y</em>, or vice versa, so that we are not as uncertain about one after having learned the other.
+</p><p class="zh-translation" lang="zh-CN">然而，我们还知道 <em>X</em> 与 <em>Y</em> 要么同为偶数、要么同为奇数；关于它们之间的关系，我们知道的就只有这些。所以联合分布（<em>X</em>,<em>Y</em>）只有 16 个可能状态，全都等概率，联合熵为 4 比特。与 <em>X</em> 和 <em>Y</em> 相互独立时的 5 比特熵相比，这有 1 比特的熵亏损。这个熵亏损就是互信息——即 <em>X</em> 告诉我们的关于 <em>Y</em> 的信息，或者反过来，正因如此，在得知其中一个之后，我们对另一个就不那么不确定了。</p>
+<p>Suppose, however, that there exists a third variable <em>Z</em>. The variable <em>Z</em> has two states, “even” and “odd,” perfectly correlated to the evenness or oddness of <span class="equation">(<em>X</em>,<em>Y</em>)</span>. In fact, we’ll suppose that <em>Z</em> is just the question “Are <em>X</em> and <em>Y</em> even or odd?”
+</p><p class="zh-translation" lang="zh-CN">不过，假设还存在第三个变量 <em>Z</em>。变量 <em>Z</em> 有两个状态，“偶数”与“奇数”，与（<em>X</em>,<em>Y</em>）的奇偶性完全相关。事实上，我们假设 <em>Z</em> 就是“<em>X</em> 与 <em>Y</em> 是偶数还是奇数？”这个问题。</p>
+<p>If we have no evidence about <em>X</em> and <em>Y</em>, then <em>Z</em> itself necessarily has 1 bit of entropy on the information given. There is 1 bit of mutual information between <em>Z</em> and <em>X</em>, and 1 bit of mutual information between <em>Z</em> and <em>Y</em>. And, as previously noted, 1 bit of mutual information between <em>X</em> and <em>Y</em>. So how much entropy for the whole system <span class="equation">(<em>X</em>,<em>Y</em>,<em>Z</em>)</span>? You might naively expect that
+</p><p class="zh-translation" lang="zh-CN">如果我们没有关于 <em>X</em> 与 <em>Y</em> 的证据，那么根据已知信息，<em>Z</em> 本身必然有 1 比特的熵。<em>Z</em> 与 <em>X</em> 之间有 1 比特互信息，<em>Z</em> 与 <em>Y</em> 之间有 1 比特互信息。而且如前所述，<em>X</em> 与 <em>Y</em> 之间有 1 比特互信息。那么整个系统（<em>X</em>,<em>Y</em>,<em>Z</em>）的熵是多少？你也许会天真地以为</p>
+<p class="equation" style="text-align: center;"> <em>H</em>(<em>X</em>,<em>Y</em>,<em>Z</em>) = <em>H</em>(<em>X</em>) + <em>H</em>(<em>Y</em>) + <em>H</em>(<em>Z</em>) − <em>I</em>(<em>X</em>;<em>Z</em>) − <em>I</em>(<em>Z</em>;<em>Y</em>) − <em>I</em>(<em>X</em>;<em>Y</em>) ,
+</p><p class="zh-translation" lang="zh-CN">即：<em>H</em>(<em>X</em>,<em>Y</em>,<em>Z</em>) = <em>H</em>(<em>X</em>) + <em>H</em>(<em>Y</em>) + <em>H</em>(<em>Z</em>) − <em>I</em>(<em>X</em>;<em>Z</em>) − <em>I</em>(<em>Z</em>;<em>Y</em>) − <em>I</em>(<em>X</em>;<em>Y</em>) ，</p>
+<p>but this turns out not to be the case.
+</p><p class="zh-translation" lang="zh-CN">但事实并非如此。</p>
+<p>The joint system <span class="equation">(<em>X</em>,<em>Y</em>,<em>Z</em>)</span> only has 16 possible states—since <em>Z</em> is just the question “Are <em>X</em> and <em>Y</em> even or odd?”—so <span class="equation"><em>H</em>(<em>X</em>,<em>Y</em>,<em>Z</em>) = 4</span> bits. But if you calculate the formula just given, you get
+</p><p class="zh-translation" lang="zh-CN">联合系统（<em>X</em>,<em>Y</em>,<em>Z</em>）只有 16 个可能状态——因为 <em>Z</em> 无非就是“<em>X</em> 与 <em>Y</em> 是偶数还是奇数？”这个问题——所以 <em>H</em>(<em>X</em>,<em>Y</em>,<em>Z</em>) = 4 比特。但如果你按刚才给出的公式计算，你会得到</p>
+<p style="text-align: center;"> (3 + 2 + 1 − 1 − 1 − 1) bits = 3 bits = <span class="smallcaps"><a class="urllink" href="https://www.youtube.com/watch?v=tRVUOGUmxJI" rel="nofollow">Wrong!</a></span>
+</p><p class="zh-translation" lang="zh-CN">(3 + 2 + 1 − 1 − 1 − 1) 比特 = 3 比特 = <a href="https://www.youtube.com/watch?v=tRVUOGUmxJI" rel="noopener" target="_blank">错！</a></p>
+<p>Why? Because if you have the mutual information between <em>X</em> and <em>Z</em>, and the mutual information between <em>Z</em> and <em>Y</em>, that may include some of the same mutual information that we’ll calculate exists between <em>X</em> and <em>Y</em>. In this case, for example, knowing that <em>X</em> is even tells us that <em>Z</em> is even, and knowing that <em>Z</em> is even tells us that <em>Y</em> is even, but this is the same information that <em>X</em> would tell us about <em>Y</em>. We <a class="wikilink" href="Fake-Causality.html">double-counted</a> some of our knowledge, and so came up with too little entropy.
+</p><p class="zh-translation" lang="zh-CN">为什么？因为如果你有 <em>X</em> 与 <em>Z</em> 之间的互信息，又有 <em>Z</em> 与 <em>Y</em> 之间的互信息，这其中可能包含了我们要算出的 <em>X</em> 与 <em>Y</em> 之间那部分相同的互信息。比如在这个例子里，知道 <em>X</em> 是偶数就告诉我们 <em>Z</em> 是偶数，知道 <em>Z</em> 是偶数就告诉我们 <em>Y</em> 是偶数，但这与 <em>X</em> 会告诉我们的关于 <em>Y</em> 的信息是同一份信息。我们<a href="Fake-Causality.html">重复计算</a>了自己的某些知识，于是得出了过小的熵。</p>
+<p>The correct formula is (I believe):
+</p><p class="zh-translation" lang="zh-CN">正确的公式是（我相信）：</p>
+<p class="equation" style="text-align: center;"> <em>H</em>(<em>X</em>,<em>Y</em>,<em>Z</em>) = <em>H</em>(<em>X</em>) + <em>H</em>(<em>Y</em>) + <em>H</em>(<em>Z</em>) − <em>I</em>(<em>X</em>;<em>Z</em>) − <em>I</em>(<em>Z</em>;<em>Y</em>) − <em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>).
+</p><p class="zh-translation" lang="zh-CN">也即：<em>H</em>(<em>X</em>,<em>Y</em>,<em>Z</em>) = <em>H</em>(<em>X</em>) + <em>H</em>(<em>Y</em>) + <em>H</em>(<em>Z</em>) − <em>I</em>(<em>X</em>;<em>Z</em>) − <em>I</em>(<em>Z</em>;<em>Y</em>) − <em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>)。</p>
+<p>Here the last term, <span class="equation"><em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>)</span>, means, “the information that <em>X</em> tells us about <em>Y</em>, given that we already know <em>Z</em>.” In this case, X doesn’t tell us anything about <em>Y</em>, given that we already know <em>Z</em>, so the term comes out as zero—and the equation gives the correct answer. There, isn’t that nice?
+</p><p class="zh-translation" lang="zh-CN">这里最后一项 <em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>) 的意思是：“在已知 <em>Z</em> 的条件下，<em>X</em> 告诉我们的关于 <em>Y</em> 的信息。”在这个例子里，已知 <em>Z</em> 之后，X 不会告诉我们任何关于 <em>Y</em> 的信息，所以这一项算出来是零——方程就给出了正确答案。怎么样，不错吧？</p>
+<p>“No,” you <a class="wikilink" href="A-Technical-Explanation-Of-Technical-Explanation.html">correctly</a> reply, “for you have not told me how to calculate <em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>), only given me a verbal argument that it ought to be zero.”
+</p><p class="zh-translation" lang="zh-CN">“不，”你<a href="A-Technical-Explanation-Of-Technical-Explanation.html">正确地</a>答道，“因为你没有告诉我怎样计算 <em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>)，只给了我一个口头论证说它应当是零。”</p>
+<p>We calculate <span class="equation"><em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>)</span> just the way you would expect. We know <span class="equation"><em>I</em>(<em>X</em>;<em>Y</em>) = <em>H</em>(<em>X</em>) + <em>H</em>(<em>Y</em>) − <em>H</em>(<em>X</em>,<em>Y</em>)</span>, so
+</p><p class="zh-translation" lang="zh-CN">我们计算 <em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>) 的方式正如你所料。我们知道 <em>I</em>(<em>X</em>;<em>Y</em>) = <em>H</em>(<em>X</em>) + <em>H</em>(<em>Y</em>) − <em>H</em>(<em>X</em>,<em>Y</em>)，所以</p>
+<p class="equation" style="text-align: center;"> <em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>) = <em>H</em>(<em>X</em>|<em>Z</em>) + <em>H</em>(<em>Y</em>|<em>Z</em>) − <em>H</em>(<em>X</em>,<em>Y</em>|<em>Z</em>).
+</p><p class="zh-translation" lang="zh-CN">于是：<em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>) = <em>H</em>(<em>X</em>|<em>Z</em>) + <em>H</em>(<em>Y</em>|<em>Z</em>) − <em>H</em>(<em>X</em>,<em>Y</em>|<em>Z</em>)。</p>
+<p>And now, I suppose, you want to know how to calculate the conditional entropy? Well, the <em>original</em> formula for the entropy is
+</p><p class="zh-translation" lang="zh-CN">那么现在，我想你想知道怎样计算条件熵了。嗯，熵的*原始*公式是</p>
+<p class="equation" style="text-align: center;"> <em>H</em>(<em>S</em>) = <span class="bigsigma">Σ<sub><em>i</em></sub><sup> </sup></span>−<em>P</em>(<em>S<sub>i</sub></em>) × log<sub> 2</sub>(<em>P</em>(<em>S<sub>i</sub></em>)).
+</p><p class="zh-translation" lang="zh-CN"><em>H</em>(<em>S</em>) = Σ*i*<sup> </sup>−<em>P</em>(<em>Si</em>) × log 2(<em>P</em>(<em>Si</em>)).</p>
+<p>If we then learned a new fact <em>Z</em><sub>0</sub>, our remaining uncertainty about <em>S</em> would be
+</p><p class="zh-translation" lang="zh-CN">如果我们随后得知一个新事实 *Z*0，我们对 <em>S</em> 的剩余不确定性会是</p>
+<p class="equation" style="text-align: center;"> <em>H</em>(<em>S</em>|<em>Z</em><sub>0</sub>) = <span class="bigsigma">Σ<sub><em>i</em></sub><sup> </sup></span>−<em>P</em>(<em>S<sub>i</sub></em>|<em>Z</em><sub>0</sub>)log<sub>2</sub>(<em>P</em>(<em>Si</em>|<em>Z</em><sub>0</sub>)).
+</p><p class="zh-translation" lang="zh-CN"><em>H</em>(<em>S</em>|*Z*0) = Σ*i*<sup> </sup>−<em>P</em>(<em>Si</em>|*Z*0)log2(<em>P</em>(<em>Si</em>|*Z*0)).</p>
+<p>So if we’re going to learn a new fact <em>Z</em>, but we don’t know which <em>Z</em> yet, then, on average, we expect to be around this uncertain of <em>S</em> afterward:
+</p><p class="zh-translation" lang="zh-CN">所以，如果我们将要得知一个新事实 <em>Z</em>，但还不知道是哪个 <em>Z</em>，那么平均而言，我们预期事后对 <em>S</em> 的不确定性大约就是这个程度：</p>
+<p class="equation" style="text-align: center;"> <em>H</em>(<em>S</em>|<em>Z</em>) = <span class="bigsigma">Σ<sub><em>j</em></sub><sup> </sup></span> <img alt="left (opening) parenthesis" src="original/wiki/uploads/big_left_parens.svg" title="left (opening) parenthesis"/>﻿<em>P</em>(<em>Z<sub>j</sub></em>)<span class="bigsigma">Σ<sub><em>i</em></sub><sup> </sup></span>−<em>P</em>(<em>S<sub>i</sub></em>|<em>Z<sub>j</sub></em>)log<sub>2</sub>(<em>P</em>(<em>S<sub>i</sub></em>|<em>Z<sub>j</sub></em>))﻿<img alt="right (closing) parenthesis" src="original/wiki/uploads/big_right_parens.svg" title="right (closing) parenthesis"/>.
+</p><p class="zh-translation" lang="zh-CN"><em>H</em>(<em>S</em>|<em>Z</em>) = Σ*j*<sup> </sup> [图：左（开）括号]<em>P</em>(<em>Zj</em>)Σ*i*<sup> </sup>−<em>P</em>(<em>Si</em>|<em>Zj</em>)log2(<em>P</em>(<em>Si</em>|<em>Zj</em>))[图：右（闭）括号]。</p>
+<p>And that’s how one calculates conditional entropies; from which, in turn, we can get the conditional mutual information.
+</p><p class="zh-translation" lang="zh-CN">条件熵就是这样计算的；由此，我们又可以进而得到条件互信息。</p>
+<p>There are <em>all sorts</em> of ancillary theorems here, like
+</p><p class="zh-translation" lang="zh-CN">这里还有*各种各样*的附属定理，比如</p>
+<p class="equation" style="text-align: center;"> <em>H</em>(<em>X</em>|<em>Y</em>) = <em>H</em>(<em>X</em>,<em>Y</em>) − <em>H</em>(<em>Y</em>)
+</p><p class="zh-translation" lang="zh-CN"><em>H</em>(<em>X</em>|<em>Y</em>) = <em>H</em>(<em>X</em>,<em>Y</em>) − <em>H</em>(<em>Y</em>)</p>
+<p>and
+</p>
+<p class="equation" style="text-align: center;"> if <em>I</em>(<em>X</em>;<em>Z</em>) = 0 and <em>I</em>(<em>Y</em>;<em>X</em>|<em>Z</em>) = 0 then <em>I</em>(<em>X</em>;<em>Y</em>) = 0,
+</p><p class="zh-translation" lang="zh-CN">如果 <em>I</em>(<em>X</em>;<em>Z</em>) = 0 且 <em>I</em>(<em>Y</em>;<em>X</em>|<em>Z</em>) = 0，那么 <em>I</em>(<em>X</em>;<em>Y</em>) = 0，</p>
+<p>but I’m not going to go into those.
+</p><p class="zh-translation" lang="zh-CN">但我不打算深入讲这些。</p>
+<p>“But,” you ask, “what does <em>this</em> have to do with the nature of words and their hidden Bayesian structure?”
+</p><p class="zh-translation" lang="zh-CN">“可是，”你问，“*这*与词语的本质、与它们隐藏的贝叶斯结构，又有什么关系？”</p>
+<p>I am just so <em>unspeakably</em> glad that you asked that question, because I was planning to tell you whether you liked it or not. But first there are a couple more preliminaries.
+</p><p class="zh-translation" lang="zh-CN">我真是*说不出的*高兴你问了这个问题，因为我本来就打算不管你喜欢不喜欢都要告诉你。但首先还有几项预备知识。</p>
+<p>You will remember—yes, you <em>will</em> remember—that there is a duality between mutual information and Bayesian evidence. Mutual information is positive if and only if the probability of at least some joint events <span class="equation"><em>P</em>(<em>x</em>,<em>y</em>)</span> does not equal the product of the probabilities of the separate events <span class="equation"><em>P</em>(<em>x</em>)<em>P</em>(<em>y</em>)</span>. This, in turn, is exactly equivalent to the condition that Bayesian evidence exists between <em>x</em> and <em>y</em>:
+</p><p class="zh-translation" lang="zh-CN">你会记得——是的，你*会*记得——互信息与贝叶斯证据之间存在一种对偶性。互信息为正，当且仅当至少某些联合事件 <em>P</em>(<em>x</em>,<em>y</em>) 的概率不等于各独立事件概率之积 <em>P</em>(<em>x</em>)<em>P</em>(<em>y</em>)。这又恰好等价于 <em>x</em> 与 <em>y</em> 之间存在贝叶斯证据这一条件：</p>
+<table border="0" class="equation"><tr><td align="right" valign="top"> <em>I</em>(<em>X</em>;<em>Y</em>)
+</td><td class="equal_sign" valign="top"> &gt;
+</td><td valign="top"> 0 ⇒
+</td></tr><tr><td align="right" valign="top"> <em>P</em>(<em>x</em>,<em>y</em>)
+</td><td class="equal_sign" valign="top"> ≠
+</td><td valign="top"> <em>P</em>(<em>x</em>)<em>P</em>(<em>y</em>)
+</td></tr><tr><td class="numerator" valign="top"> <em>P</em>(<em>x</em>,<em>y</em>)
+</td><td class="equal_sign" rowspan="2" valign="top"> ≠
+</td><td rowspan="2" valign="top"> <em>P</em>(<em>x</em>)
+</td></tr><tr><td align="center" class="denominator" valign="top"> <em>P</em>(<em>y</em>)
+</td></tr><tr><td valign="top"> <em>P</em>(<em>x</em>|<em>y</em>)
+</td><td class="equal_sign" valign="top"> ≠
+</td><td valign="top"> <em>P</em>(<em>x</em>)
+</td></tr></table>
+<p>If you’re conditioning on <em>Z</em>, you just adjust the whole derivation accordingly:
+</p><p class="zh-translation" lang="zh-CN"><em>I</em>(<em>X</em>;<em>Y</em>)<br/>
+&gt;<br/>
+0 ⇒<br/>
+<em>P</em>(<em>x</em>,<em>y</em>)<br/>
+≠<br/>
+<em>P</em>(<em>x</em>)<em>P</em>(<em>y</em>)<br/>
+<em>P</em>(<em>x</em>,<em>y</em>)<br/>
+≠<br/>
+<em>P</em>(<em>x</em>)<br/>
+<em>P</em>(<em>y</em>)<br/>
+<em>P</em>(<em>x</em>|<em>y</em>)<br/>
+≠<br/>
+<em>P</em>(<em>x</em>)<br/>
+<br/>
+如果你是在对 <em>Z</em> 取条件，只需相应调整整个推导：</p>
+<table border="0" class="equation"><tr><td style="width: 50px; " valign="top">  
+</td><td align="right" style="width:90px; " valign="top"> <em>I</em>(<em>X</em>;<em>Y</em>|<em>Z</em>)
+</td><td class="equal_sign" valign="top"> &gt;
+</td><td valign="top"> 0 ⇒
+</td></tr><tr><td valign="top">  
+</td><td align="right" valign="top"> <em>P</em>(<em>x</em>,<em>y</em>|<em>z</em>)
+</td><td class="equal_sign" valign="top"> ≠
+</td><td valign="top"> <em>P</em>(<em>x</em>|<em>z</em>)<em>P</em>(<em>y</em>|<em>z</em>)
+</td></tr><tr><td rowspan="2" valign="top">  
+</td><td class="numerator" valign="top"> <em>P</em>(<em>x</em>,<em>y</em>|<em>z</em>)
+</td><td class="equal_sign" rowspan="2" valign="top"> ≠
+</td><td rowspan="2" valign="top"> <em>P</em>(<em>x</em>|<em>z</em>)
+</td></tr><tr><td class="denominator" valign="top"> <em>P</em>(<em>y</em>|<em>z</em>)
+</td></tr><tr><td class="numerator" colspan="2" valign="top"> (<em>P</em>(<em>x</em>,<em>y</em>,<em>z</em>)/<em>P</em>(<em>z</em>))
+</td><td class="equal_sign" rowspan="2" valign="top"> ≠
+</td><td rowspan="2" valign="top"> <em>P</em>(<em>x</em>|<em>z</em>)
+</td></tr><tr><td class="denominator" colspan="2" valign="top"> (<em>P</em>(<em>y</em>,<em>z</em>)/<em>P</em>(<em>z</em>))
+</td></tr><tr><td rowspan="2" valign="top">  
+</td><td class="numerator" valign="top"> <em>P</em>(<em>x</em>,<em>y</em>,<em>z</em>)
+</td><td class="equal_sign" rowspan="2" valign="top"> ≠
+</td><td rowspan="2" valign="top"> <em>P</em>(<em>x</em>|<em>z</em>)
+</td></tr><tr><td class="denominator" valign="top"> <em>P</em>(<em>y</em>,<em>z</em>)
+</td></tr><tr><td rowspan="2" valign="top">  
+</td><td align="right" valign="top"> <em>P</em>(<em>x</em>|<em>y</em>,<em>z</em>)
+</td><td class="equal_sign" valign="top"> ≠
+</td><td valign="top"> <em>P</em>(<em>x</em>|<em>z</em>).
+</td></tr></table>
+<p>Which last line reads “Even knowing <em>Z</em>, learning <em>Y</em> still changes our beliefs about <em>X</em>.”
+</p>
+<p>Conversely, as in our original case of <em>Z</em> being “even” or “odd,” <em>Z</em> <a class="wikilink" href="Argument-Screens-Off-Authority.html">screens off</a> <em>X</em> from <em>Y</em>—that is, if we know that <em>Z</em> is “even,” learning that <em>Y</em> is in state <em>Y</em><sub>4</sub> tells us <em>nothing more</em> about whether <em>X</em> is <em>X</em><sub>2</sub>, <em>X</em><sub>4</sub>, <em>X</em><sub>6</sub>, or <em>X</em><sub>8</sub>. Or if we know that <em>Z</em> is “odd,” then learning that <em>X</em> is <em>X</em><sub>5</sub> tells us nothing more about whether <em>Y</em> is <em>Y</em><sub>1</sub> or <em>Y</em><sub>3</sub>. Learning <em>Z</em> has rendered <em>X</em> and <em>Y</em> <em>conditionally independent</em>.
+</p><p class="zh-translation" lang="zh-CN">反过来，正如我们最初那个 <em>Z</em> 为“偶数”或“奇数”的例子，<em>Z</em> 把 <em>X</em> 与 <em>Y</em> <a href="Argument-Screens-Off-Authority.html">屏蔽</a>开来——也就是说，如果我们知道 <em>Z</em> 是“偶数”，那么得知 <em>Y</em> 处于状态 *Y*4 并不会*再多*告诉我们任何关于 <em>X</em> 是 *X*2、*X*4、*X*6 还是 *X*8 的信息。或者，如果我们知道 <em>Z</em> 是“奇数”，那么得知 <em>X</em> 是 *X*5 也不会再多告诉我们 <em>Y</em> 是 *Y*1 还是 *Y*3。得知 <em>Z</em> 使得 <em>X</em> 与 <em>Y</em> *条件独立*了。</p>
+<p>Conditional independence is a hugely important concept in probability theory—to cite just one example, without conditional independence, the universe would have no structure.
+</p><p class="zh-translation" lang="zh-CN">条件独立是概率论中一个极其重要的概念——仅举一例：没有条件独立，宇宙就不会有任何结构。</p>
+<p>Here, though, I only intend to talk about one particular kind of conditional independence—the case of a central variable that screens off other variables surrounding it, like a central body with tentacles.
+</p><p class="zh-translation" lang="zh-CN">不过，这里我只想谈一种特定类型的条件独立——即一个中心变量把它周围的其它变量屏蔽开来的情形，就像一个长着触手的中心体。</p>
+<p>Let there be five variables <em>U</em>, <em>V</em>, <em>W</em>, <em>X</em>, and <em>Y</em>; and moreover, suppose that for every pair of these variables, one variable is evidence about the other. If you select <em>U</em> and <em>W</em>, for example, then learning <em>U</em> = <em>U</em><sub>1</sub> will tell you something you didn’t know before about the probability that <em>W</em> = <em>W</em><sub>1</sub>.
+</p><p class="zh-translation" lang="zh-CN">设有五个变量 <em>U</em>、<em>V</em>、<em>W</em>、<em>X</em>、<em>Y</em>；并且，假设对其中任意一对变量，一个变量都是关于另一个变量的证据。比如你选 <em>U</em> 和 <em>W</em>，那么得知 <em>U</em> = *U*1 会告诉你一些你此前不知道的、关于 <em>W</em> = *W*1 之概率的信息。</p>
+<p>An unmanageable inferential mess? Evidence gone wild? Not necessarily.
+</p><p class="zh-translation" lang="zh-CN">无法收拾的推断乱局？证据失控？未必。</p>
+<p>Maybe <em>U</em> is “Speaks a language,” <em>V</em> is “Two arms and ten digits,” <em>W</em> is “Wears clothes,” <em>X</em> is “Poisonable by hemlock,” and <em>Y</em> is “Red blood.” Now if you encounter a thing-in-the-world, that might be an apple and might be a rock, and you learn that this thing speaks Chinese, you are liable to assess a much higher probability that it wears clothes; and if you learn that the thing is not poisonable by hemlock, you will assess a somewhat lower probability that it has red blood.
+</p><p class="zh-translation" lang="zh-CN">也许 <em>U</em> 是“会说一门语言”，<em>V</em> 是“有两条手臂和十根手指”，<em>W</em> 是“穿衣服”，<em>X</em> 是“可被毒芹毒死”，<em>Y</em> 是“红色的血”。现在，如果你遇到一个世间之物，它可能是个苹果，也可能是块石头，而你得知这东西说中文，你大概会大幅调高它穿衣服的概率；如果你得知这东西不能被毒芹毒死，你会调低一些它有红色血液的概率。</p>
+<p>Now some of these rules are stronger than others. There is the case of Fred, who is missing a finger due to a volcano accident, and the case of Barney the Baby who doesn’t speak yet, and the case of Irving the IRCBot who emits sentences but has no blood. So if we learn that a certain thing is not wearing clothes, that doesn’t screen off everything that its speech capability can tell us about its blood color. If the thing doesn’t wear clothes but <em>does</em> talk, maybe it’s Nude Nellie.
+</p><p class="zh-translation" lang="zh-CN">现在，这些规则中有一些比另一些更强。有弗雷德这种情况：他因为一场火山事故少了一根手指；有还不会说话的婴儿巴尼；还有会吐出句子却没有血液的 IRCBot 欧文。所以，如果我们得知某样东西没穿衣服，这并不能屏蔽掉它的言语能力就它的血色所能告诉我们的一切。如果这东西不穿衣服但*确实*会说话，也许它是裸体内莉。</p>
+<p>This makes the case more interesting than, say, five integer variables that are all odd or all even, but otherwise uncorrelated. In that case, knowing any one of the variables would screen off everything that knowing a second variable could tell us about a third variable.
+</p><p class="zh-translation" lang="zh-CN">这使得这个案例比——比如说——五个全为奇数或全为偶数、除此之外互不相关的整数变量更有意思。在那种情况下，知道其中任何一个变量，都会屏蔽掉知道第二个变量就第三个变量所能告诉你的一切。</p>
+<p>But here, we have dependencies that don’t go away as soon as we learn just one variable, as the case of Nude Nellie shows. So is it an unmanageable inferential inconvenience?
+</p><p class="zh-translation" lang="zh-CN">但在这里，我们有一些依赖关系，并不会因为我们只得知一个变量就消失，裸体内莉的例子就说明了这一点。那么，这是一种无法收拾的推断麻烦吗？</p>
+<p>Fear not! For there may be some <em>sixth</em> variable <em>Z</em>, which, if we knew it, really <em>would</em> screen off every pair of variables from each other. There may be some variable <em>Z</em>—even if we have to <em>construct</em> <em>Z</em> rather than observing it directly—such that:
+</p><p class="zh-translation" lang="zh-CN">别怕！因为可能存在某个*第六*变量 <em>Z</em>，如果我们知道它，它*真的会*把每一对变量彼此屏蔽开来。可能存在某个变量 <em>Z</em>——即便我们必须*构造* <em>Z</em> 而不是直接观察它——使得：</p>
+<table border="0" class="equation"><tr><td align="right" valign="top"> <em>P</em>(<em>U</em>|<em>V</em>,<em>W</em>,<em>X</em>,<em>Y</em>,<em>Z</em>)
+</td><td class="equal_sign" valign="top"> =
+</td><td valign="top"> <em>P</em>(<em>U</em>|<em>Z</em>)
+</td></tr><tr><td align="right" valign="top"> <em>P</em>(<em>V</em>|<em>U</em>,<em>W</em>,<em>X</em>,<em>Y</em>,<em>Z</em>)
+</td><td class="equal_sign" valign="top"> =
+</td><td valign="top"> <em>P</em>(<em>V</em>|<em>Z</em>)
+</td></tr><tr><td align="right" valign="top"> <em>P</em>(<em>W</em>|<em>U</em>,<em>V</em>,<em>X</em>,<em>Y</em>,<em>Z</em>)
+</td><td class="equal_sign" valign="top"> =
+</td><td valign="top"> <em>P</em>(<em>W</em>|<em>Z</em>)
+</td></tr><tr><td valign="top">  
+</td><td align="center" valign="top"> <span style="font-size: 144%;">⋮</span>
+</td><td valign="top">  
+</td></tr></table>
+<p>Perhaps, <em>given that</em> a thing is “human,” then the probabilities of it speaking, wearing clothes, and having the standard number of fingers, are all independent. Fred may be missing a finger—but he is no more likely to be a nudist than the next person; Nude Nellie never wears clothes, but knowing this doesn’t make it any less likely that she speaks; and Baby Barney doesn’t talk yet, but is not missing any limbs.
+</p><p class="zh-translation" lang="zh-CN"><em>P</em>(<em>U</em>|<em>V</em>,<em>W</em>,<em>X</em>,<em>Y</em>,<em>Z</em>)<br/>
+=<br/>
+<em>P</em>(<em>U</em>|<em>Z</em>)<br/>
+<em>P</em>(<em>V</em>|<em>U</em>,<em>W</em>,<em>X</em>,<em>Y</em>,<em>Z</em>)<br/>
+=<br/>
+<em>P</em>(<em>V</em>|<em>Z</em>)<br/>
+<em>P</em>(<em>W</em>|<em>U</em>,<em>V</em>,<em>X</em>,<em>Y</em>,<em>Z</em>)<br/>
+=<br/>
+<em>P</em>(<em>W</em>|<em>Z</em>)<br/>
+<br/>
+⋮<br/>
+<br/>
+<br/>
+也许，*给定*某样东西是“人”，那么它会说话、穿衣服、拥有标准数量的手指，这些概率全都相互独立。弗雷德可能少了一根手指——但他成为裸体主义者的可能性并不比旁人更大；裸体内莉从不穿衣服，但知道这一点并不会让会说话对她来说变得不那么可能；婴儿巴尼还不会说话，但并没有缺任何肢体。</p>
+<p>This is called the “Naive Bayes” method, because it usually isn’t quite true, but <em>pretending</em> that it’s true can simplify the living daylights out of your calculations. We don’t keep separate track of the influence of clothed-ness on speech capability given finger number. We just use all the information we’ve observed to keep track of the probability that this thingy is a human (or alternatively, something else, like a chimpanzee or robot) and then use our beliefs about the central class to predict anything we haven’t seen yet, like vulnerability to hemlock.
+</p><p class="zh-translation" lang="zh-CN">这个方法叫作“朴素贝叶斯”，因为它通常并不完全成立，但*假装*它成立可以把你的计算简化到极点。我们不会单独追踪“是否穿衣服”在给定手指数的情况下对言语能力的影响。我们只用观察到的一切信息来追踪这个东西是人（或者别的什么，比如黑猩猩或机器人）的概率，然后用我们关于这个中心类的信念来预测任何我们尚未见到的东西，比如对毒芹的易感性。</p>
+<p>Any observations of <em>U</em>, <em>V</em>, <em>W</em>, <em>X</em>, and <em>Y</em> just act as evidence for the central class variable <em>Z</em>, and then we use the posterior distribution on <em>Z</em> to make any predictions that need making about unobserved variables in <em>U</em>, <em>V</em>, <em>W</em>, <em>X</em>, and <em>Y</em>.
+</p><p class="zh-translation" lang="zh-CN">对 <em>U</em>、<em>V</em>、<em>W</em>、<em>X</em>、<em>Y</em> 的任何观察，都只是作为关于中心类别变量 <em>Z</em> 的证据起作用，然后我们用 <em>Z</em> 上的后验分布，对 <em>U</em>、<em>V</em>、<em>W</em>、<em>X</em>、<em>Y</em> 中未观察到的变量做出任何需要做出的预测。</p>
+<p>Sound familiar? It should:
+</p><p class="zh-translation" lang="zh-CN">听起来耳熟吗？应该耳熟：</p>
+<div class="img imgcaption"><span class="diagram invert"> <img alt="diagram: neural network, with one central node (Category), and five peripheral nodes attached to it (Color, Luminance, Interior, Texture, Shape)" src="original/wiki/uploads/NeuralCategories_diagram_3.svg" title="diagram: neural network, with one central node (Category), and five peripheral nodes attached to it (Color, Luminance, Interior, Texture, Shape)"/><br/><span class="caption">Network 2</span></span></div>
+<p>As a matter of fact, if you use the right kind of neural network units, this “neural network” ends up <em>exactly, mathematically</em> equivalent to Naive Bayes. The central unit just needs a logistic threshold—an S-curve response—and the weights of the inputs just need to match the logarithms of the likelihood ratios, et cetera. In fact, it’s a good guess that this is one of the reasons why logistic response often works so well in neural networks—it lets the algorithm sneak in a little Bayesian reasoning while the designers aren’t looking.
+</p>
+<p>Just because someone is presenting you with an algorithm that they call a “neural network” with buzzwords like “scruffy” and “emergent” plastered all over it, disclaiming proudly that they have no idea how the learned network works—well, don’t assume that their little AI algorithm <em>really is</em> Beyond the Realms of Logic. For this paradigm of adhockery, if it works, will turn out to have <a class="wikilink" href="Searching-For-Bayes-Structure.html">Bayesian structure</a>; it may even be exactly equivalent to an algorithm of the sort called “Bayesian.”
+</p><p class="zh-translation" lang="zh-CN">仅仅因为有人向你展示一个他们称为“神经网络”的算法，上面贴满“邋遢”和“涌现”之类的流行术语，还自豪地声明他们完全不知道学到的网络是如何工作的——好吧，别以为他们那个小小的 AI 算法*真的*超越了逻辑的疆界。因为这种临时拼凑的范式，如果它有效，最终会被发现具有<a href="Searching-For-Bayes-Structure.html">贝叶斯结构</a>；它甚至可能完全等价于那种被称为“贝叶斯”的算法。</p>
+<p>Even if it doesn’t <em>look</em> Bayesian, on the surface.
+</p><p class="zh-translation" lang="zh-CN">即使它表面上*看起来*并不贝叶斯。</p>
+<p>And then you just <em>know</em> that the Bayesians are going to start explaining exactly how the algorithm works, what underlying assumptions it reflects, which <a class="wikilink" href="Mutual-Information-And-Density-In-Thingspace.html">environmental regularities</a> it exploits, where it works and where it fails, and even attaching understandable meanings to the learned network weights.
+</p><p class="zh-translation" lang="zh-CN">然后你就*知道*了，贝叶斯主义者们一定会开始解释这个算法究竟如何工作、它反映了哪些底层假设、它利用了哪些<a href="Mutual-Information-And-Density-In-Thingspace.html">环境规律</a>、它在何处有效又在何处失效，甚至为学到的网络权重赋予可理解的含义。</p>
+<p>Disappointing, isn’t it?
+</p><p class="zh-translation" lang="zh-CN">挺让人失望的，不是吗？</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/o8/conditional_independence_and_naive_bayes#comments" rel="nofollow" title="View Less Wrong discussion thread for “Conditional Independence, and Naive Bayes”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="bottom_nav bottom_nav_post">
+<p><span style="font-size: 83%;"><a class="wikilink" href="Superexponential-Conceptspace-And-Simple-Words.html">Superexponential Conceptspace, and Simple Words</a></span>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-III-The-Machine-In-The-Ghost.html">Book</a>
+</p>
+<p><a class="wikilink" href="A-Humans-Guide-To-Words-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Words-As-Mental-Paintbrush-Handles.html">Words as Mental Paintbrush Handles</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

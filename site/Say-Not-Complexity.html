@@ -1,0 +1,133 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Say Not “Complexity” </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/Say-Not-Complexity?action=source" target="blank" title="View PmWiki source for “Say Not “Complexity””">Source</a><a class="wikilink" href="https://www.readthesequences.com/Say-Not-Complexity?action=markdown" target="blank" title="View “Say Not “Complexity”” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Say-Not-Complexity" rel="nofollow" title="View the Talk page for “Say Not “Complexity””">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Say Not “Complexity”</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>Once upon a time…
+</p><p class="zh-translation" lang="zh-CN">从前……</p>
+<p>This is a story from when I first met Marcello, with whom I would later work for a year on AI theory; but at this point I had not yet accepted him as my apprentice. I knew that he competed at the national level in mathematical and computing olympiads, which sufficed to attract my attention for a closer look; but I didn’t know yet if he could learn to think about AI.
+</p><p class="zh-translation" lang="zh-CN">这是我刚认识马尔切洛(Marcello)时的故事。后来我和他一起做了一年的人工智能理论研究，不过那时我还没收他当徒弟。我知道他参加过全国级别的数学和计算机奥赛，这足以让我对他多留意几分；但我还不知道，他能不能学会思考人工智能问题。</p>
+<p>I had asked Marcello to say how he thought an AI might discover how to solve a Rubik’s Cube. Not in a preprogrammed way, which is trivial, but rather how the AI itself might figure out the laws of the Rubik universe and reason out how to exploit them. How would an AI <em>invent for itself</em> the concept of an “operator,” or “macro,” which is the key to solving the Rubik’s Cube?
+</p><p class="zh-translation" lang="zh-CN">我问马尔切洛，他觉得 AI 可以怎样发现解魔方的方法。不是把解法预先编进程序，那没有难度；而是让 AI 自己摸清魔方世界的规律，再推想怎么利用它们。AI 要怎么*自己发明*「算子」或「宏」这个概念呢？这可是解魔方的关键。</p>
+<p>At some point in this discussion, Marcello said: “Well, I think the AI needs complexity to do <em>X</em>, and complexity to do <em>Y</em>—”
+</p><p class="zh-translation" lang="zh-CN">讨论到一半，马尔切洛说：「嗯，我觉得 AI 要有复杂性才能做 <em>X</em>，还要有复杂性才能做 <em>Y</em>——」</p>
+<p>And I said, “Don’t say ‘<em>complexity</em>.’ ”
+</p><p class="zh-translation" lang="zh-CN">我说：「别说『<em>复杂性</em>』。」</p>
+<p>Marcello said, “Why not?”
+</p><p class="zh-translation" lang="zh-CN">马尔切洛问：「为什么不能说？」</p>
+<p>I said, “Complexity should never be a goal in itself. You may need to use a particular algorithm that adds some amount of complexity, but complexity for the sake of complexity just makes things harder.” (I was thinking of all the people whom I had heard advocating that the Internet would “wake up” and become an AI when it became “sufficiently complex.”)
+</p><p class="zh-translation" lang="zh-CN">我说：「复杂性本身永远不该是目标。你也许需要用某种会增加一定复杂性的算法，但为了复杂而复杂，只会让事情更难办。」（我想起以前听过那么多人宣称，互联网到了「足够复杂」的时候就会「醒来」，变成人工智能。）</p>
+<p>And Marcello said, “But there’s got to be <em>some</em> amount of complexity that does it.”
+</p><p class="zh-translation" lang="zh-CN">马尔切洛说：「可总该有*某个*复杂程度能办到吧。」</p>
+<p>I closed my eyes briefly, and tried to think of how to explain it all in words. To me, saying “complexity” simply <em>felt</em> like the wrong move in the AI dance. No one can think fast enough to deliberate, in words, about each sentence of their stream of consciousness; for that would require an infinite recursion. We think in words, but our stream of consciousness is steered below the level of words, by the trained-in remnants of past insights and harsh experience…
+</p><p class="zh-translation" lang="zh-CN">我闭了一会儿眼睛，想怎么把这一切说清楚。对我来说，说「复杂性」就*感觉*像在人工智能这支舞里踏错了步。谁都没法想得那么快，能把意识流中的每句话都用语言推敲一遍；那得无限递归。我们用语言思考，但在语言层面之下，为意识流掌舵的，是以往的领悟和严酷的经验经训练留下的痕迹……</p>
+<p>I said, “Did you read <a class="wikilink" href="A-Technical-Explanation-Of-Technical-Explanation.html">A Technical Explanation of Technical Explanation</a>?” “Yes,” said Marcello.
+</p><p class="zh-translation" lang="zh-CN">我问：「你读过<a href="A-Technical-Explanation-Of-Technical-Explanation.html"><em>A Technical Explanation of Technical Explanation</em></a>吗？」「读过。」马尔切洛说。</p>
+<p>“Okay,” I said. “Saying ‘complexity’ doesn’t concentrate your probability mass.”
+</p><p class="zh-translation" lang="zh-CN">「好，」我说，「说『复杂性』不会让你的概率质量更集中。」</p>
+<p>“Oh,” Marcello said, “like ‘<a class="wikilink" href="The-Futility-Of-Emergence.html">emergence</a>.’ Huh. So… now I’ve got to think about how <em>X</em> might actually happen…”
+</p><p class="zh-translation" lang="zh-CN">「哦，」马尔切洛说，「就像『<a href="The-Futility-Of-Emergence.html">涌现</a>』。嗯。那么……现在我得想想，<em>X</em> 实际上可能是怎么发生的……」</p>
+<p>That was when I thought to myself, “<em>Maybe <strong>this</strong> one is teachable</em>.” Complexity is not a useless concept. It has mathematical definitions attached to it, such as Kolmogorov complexity and Vapnik-Chervonenkis complexity. Even on an intuitive level, complexity is often worth thinking about— you have to judge the complexity of a hypothesis and decide if it’s “too complicated” given the supporting evidence, or look at a design and try to make it simpler.
+</p><p class="zh-translation" lang="zh-CN">我就是在那一刻想：<em>也许<strong>这个</strong>人教得会</em>。复杂性并非无用的概念。它有数学定义，比如柯尔莫哥洛夫(Kolmogorov)复杂度和瓦普尼克(Vapnik)–切尔沃年基斯(Chervonenkis)复杂度。即使只凭直觉，复杂性也常常值得考虑：你得判断假设有多复杂，看它相对于支持它的证据而言是否「太复杂」；或者审视一个设计，看能不能把它简化。</p>
+<p>But concepts are not useful or useless of themselves. Only <em>usages</em> are correct or incorrect. In the step Marcello was trying to take in the dance, he was trying to explain something for free, get something for nothing. It is an extremely common misstep, at least in my field. You can join a discussion on Artificial General Intelligence and watch people doing the same thing, left and right, over and over again—constantly skipping over things they don’t understand, without realizing that’s what they’re doing.
+</p><p class="zh-translation" lang="zh-CN">但概念本身无所谓有用没用。只有*用法*才有对错。马尔切洛刚想踏出的那个舞步，是想不费力气就解释某件事，想不劳而获。至少在我的领域里，这是极其常见的错步。你可以去参加一场关于通用人工智能的讨论，看看大家左一个右一个，一遍又一遍地做同一件事：不断跳过自己没弄懂的地方，还没意识到自己在跳过。</p>
+<p>In an eyeblink it happens: putting a <a class="wikilink" href="Fake-Causality.html">non-controlling causal node</a> behind something mysterious, a causal node that <a class="wikilink" href="Fake-Explanations.html">feels like an explanation</a> but isn’t. The mistake takes place below the level of words. It requires no special character flaw; it is how human beings think <a class="wikilink" href="Guessing-The-Teachers-Password.html">by default</a>, how they have thought since the ancient times.
+</p><p class="zh-translation" lang="zh-CN">一眨眼，这个错误就发生了：在某个神秘现象背后放上一个<a href="Fake-Causality.html">不起约束作用的因果节点</a>，一个<a href="Fake-Explanations.html">感觉像是解释</a>却不是解释的节点。错误发生在语言层面之下。不必有什么特别的人格缺陷；人类<a href="Guessing-The-Teachers-Password.html">默认</a>就这么想，从古至今都是这样。</p>
+<p>What you must avoid is <em>skipping over the mysterious part</em>; you must linger at the mystery to confront it directly. There are many words that can skip over mysteries, and some of them would be legitimate in other contexts—“complexity,” for example. But the essential mistake is that <em>skip-over</em>, regardless of what causal node goes behind it. The skip-over is not a thought, but a microthought. You have to pay close attention to catch yourself at it. And when you train yourself to avoid skipping, it will become a matter of instinct, not verbal reasoning. You have to <em>feel</em> which parts of your map are still blank, and more importantly, pay attention to that feeling.
+</p><p class="zh-translation" lang="zh-CN">你要避免的是*跳过神秘的那一截*；你得在谜团前停下来，直面它。能让你跳过谜团的词有很多，有些在别的语境里本来用得很正当，比如「复杂性」。但根本的错误是*跳过*这个动作，不管背后放的是哪个因果节点。这个跳跃不是一个完整的念头，而是一个微小的念头。你得非常留心，才能察觉自己在这么做。等你训练到不再跳过，这就会成为本能，而不是靠语言进行的推理。你得*感觉到*地图上哪些地方仍是空白；更重要的是，得留意这种感觉。</p>
+<p>I suspect that in academia there is a huge pressure to sweep problems under the rug so that you can present a paper with the appearance of completeness. You’ll get more kudos for a seemingly complete model that includes some “emergent phenomena,” versus an explicitly incomplete map where the label says “I got no clue how this part works” or “then a miracle occurs.” A journal may not even accept the latter paper, since who knows but that the unknown steps are really where everything interesting happens? And yes, it sometimes happens that all the non-magical parts of your map turn out to also be non-important. That’s the price you sometimes pay, for entering into terra incognita and trying to solve problems <em>incrementally</em>. But that makes it even <em>more</em> important to <em>know</em> when you aren’t finished yet. Mostly, people don’t dare to enter terra incognita at all, for the deadly fear of wasting their time.
+</p><p class="zh-translation" lang="zh-CN">我猜学术界有很大的压力，逼人把问题扫进地毯底下，好拿出一篇看似完整的论文。一个看似完整、包含某些「涌现现象」的模型，会比一幅明确留有空白、标着「我完全不知道这部分怎么运作」或「接着发生了一个奇迹」的地图更受赞扬。期刊甚至可能不收后一种论文：谁知道那些未知的步骤是不是恰好囊括了所有有意思的东西呢？没错，有时地图上所有不靠魔法的部分，最后也都无足轻重。这是踏入未知领域、尝试*一步步*解决问题时有时得付的代价。但也正因如此，*更*重要的是*知道*自己什么时候还没做完。多数人压根不敢踏入未知领域，因为他们怕极了浪费时间。</p>
+<p>And if you’re working on a revolutionary AI startup, there is an even huger pressure to sweep problems under the rug; or you will have to <a class="wikilink" href="You-Can-Face-Reality.html">admit to yourself</a> that you don’t know how to build an AI yet, and your current life plans will come crashing down in ruins around your ears. But perhaps I am <a class="wikilink" href="Correspondence-Bias.html">over-explaining</a>, since skip-over happens by default in humans; if you’re looking for examples, just watch people discussing religion or philosophy or spirituality or any science in which they were not professionally trained.
+</p><p class="zh-translation" lang="zh-CN">如果你正在做一家旨在带来革命性突破的 AI 初创公司，把问题扫到地毯底下的压力会更大。否则，你就得<a href="You-Can-Face-Reality.html">向自己承认</a>，你还不知道怎么造人工智能，于是眼下的人生计划就会在你眼前轰然倒塌。不过，我或许<a href="Correspondence-Bias.html">解释过头了</a>，因为跳过去本来就是人类的默认做法。想找例子的话，看看人们怎么讨论宗教、哲学、灵性，或者任何他们没受过专业训练的科学就行。</p>
+<p>Marcello and I developed a convention in our AI work: when we ran into something we didn’t understand, which was often, we would say “magic”—as in, “<em>X</em> magically does <em>Y</em>”—to remind ourselves that <em>here was an unsolved problem, a gap in our understanding</em>. It is far better to say “magic,” than “complexity” or “emergence”; the latter words create an illusion of understanding. Wiser to say “magic,” and leave yourself a placeholder, a reminder of work you will have to do later.
+</p><p class="zh-translation" lang="zh-CN">我和马尔切洛在做人工智能研究时定了个惯例：碰到不懂的东西时——这事常有——我们就说「魔法」，比如「<em>X</em> 靠魔法做了 <em>Y</em>」，以此提醒自己：<em>这里有一个尚未解决的问题，我们的理解在此有一处空白</em>。说「魔法」比说「复杂性」或「涌现」好得多；后两个词会制造已经理解了的错觉。明智的做法是说「魔法」，留个占位符，提醒自己以后还有活得干。</p>
+<p class="original_lesswrong_link"><a class="urllink" href="https://www.greaterwrong.com/lw/ix/say_not_complexity/#comments" title="View Less Wrong discussion thread for “Say Not “Complexity””"> </a></p>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="The-Futility-Of-Emergence.html">The Futility of Emergence</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-I-Map-And-Territory.html">Book</a>
+</p>
+<p><a class="wikilink" href="Mysterious-Answers-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Positive-Bias-Look-Into-The-Dark.html">Positive Bias: Look into the Dark</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

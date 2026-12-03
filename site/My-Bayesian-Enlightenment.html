@@ -1,0 +1,189 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>My Bayesian Enlightenment  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/My-Bayesian-Enlightenment?action=source" target="blank" title="View PmWiki source for “My Bayesian Enlightenment”">Source</a><a class="wikilink" href="https://www.readthesequences.com/My-Bayesian-Enlightenment?action=markdown" target="blank" title="View “My Bayesian Enlightenment” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/My-Bayesian-Enlightenment" rel="nofollow" title="View the Talk page for “My Bayesian Enlightenment”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>My Bayesian Enlightenment</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>I remember (dimly, as human memories go) the first time I self-identified as a “Bayesian.” Someone had just asked a malformed version of an old probability puzzle, saying:
+</p><p class="zh-translation" lang="zh-CN">我记得（以人类记忆的标准而言，是模糊地记得）自己第一次自称「贝叶斯主义者」的情景。当时有人刚问了一个老概率谜题的畸形版本，他说：</p>
+<blockquote>
+<p>If I meet a mathematician on the street, and she says, “I have two children, and at least one of them is a boy,” what is the probability that they are both boys?
+</p><p class="zh-translation" lang="zh-CN">在这个故事的*正确*版本里，数学家说「我有两个孩子」，*你*问「至少有一个是男孩吗？」，她回答「是」。那么两个孩子都是男孩的概率是 1/3。</p></blockquote>
+<p>In the <em>correct</em> version of this story, the mathematician says, “I have two children,” and <em>you</em> ask, “Is at least one a boy?,” and she answers, “Yes.” Then the probability is <span class="fraction">1/3</span> that they are both boys.
+</p>
+<p>But in the malformed version of the story—as I pointed out—one would common-sensically reason:
+</p><p class="zh-translation" lang="zh-CN">但在故事的畸形版本里——正如我指出的——人们会凭常识这样推理：</p>
+<blockquote>
+<p>If the mathematician has one boy and one girl, then my prior probability for her saying “at least one of them is a boy” is <span class="fraction">1/2</span> and my prior probability for her saying “at least one of them is a girl” is <span class="fraction">1/2</span>. There’s no reason to believe, a priori, that the mathematician will only mention a girl if there is no possible alternative.
+</p></blockquote>
+<p>So I pointed this out, and worked the answer using Bayes’s Rule, arriving at a probability of <span class="fraction">1/2</span> that the children were both boys. I’m not sure whether or not I knew, at this point, that Bayes’s rule was called that, but it’s what I used.
+</p><p class="zh-translation" lang="zh-CN">于是我把这一点指了出来，并用贝叶斯法则算出了答案，得出两个孩子都是男孩的概率为 1/2。我不确定当时自己是否知道贝叶斯法则就叫这个名字，但我用的正是它。</p>
+<p>And lo, someone said to me, “Well, what you just gave is the Bayesian answer, but in orthodox statistics the answer is <span class="fraction">1/3</span>. We just exclude the possibilities that are ruled out, and count the ones that are left, without trying to guess the probability that the mathematician will say this or that, since we have no way of really knowing that probability—it’s too subjective.”
+</p><p class="zh-translation" lang="zh-CN">瞧，有人对我说：「唔，你刚才给出的是贝叶斯式的答案，但在正统统计学里，答案是 1/3。我们只是排除已被排除的可能性，数一数剩下那些，而不去猜测数学家会说这说那的概率，因为我们没法真正知道那个概率——它太主观了。」</p>
+<p>I responded—note that this was completely spontaneous—“What on Earth do you mean? You can’t avoid assigning a probability to the mathematician making one statement or another. You’re just assuming the probability is 1, and <em>that’s</em> unjustified.”
+</p><p class="zh-translation" lang="zh-CN">我回答——请注意，这完全是自发的——「你到底是什么意思？你无法避免给数学家作出这个或那个陈述赋予一个概率。你只是假设那个概率为 1，而*那*才是没有根据的。」</p>
+<p>To which the one replied, “Yes, that’s what the Bayesians say. But frequentists don’t believe that.”
+</p><p class="zh-translation" lang="zh-CN">对方答道：「是的，贝叶斯主义者就是这么说的。但频率主义者不相信这一套。」</p>
+<p>And I said, astounded: “How can there possibly be such a thing as non-Bayesian statistics?”
+</p><p class="zh-translation" lang="zh-CN">我大为震惊地说：「怎么可能存在非贝叶斯的统计学这种东西？」</p>
+<p>That was when I discovered that I was of the type called “Bayesian.” As far as I can tell, I was <em>born</em> that way. My mathematical intuitions were such that everything Bayesians said seemed perfectly straightforward and simple, the obvious way I would do it myself; whereas the things frequentists said sounded like the elaborate, warped, mad blasphemy of dreaming Cthulhu. I didn’t <em>choose</em> to become a Bayesian any more than fishes choose to breathe water.
+</p><p class="zh-translation" lang="zh-CN">就是在那时，我发现自己属于被称为「贝叶斯」的那一类人。据我所知，我*生来*就是那样。我的数学直觉使贝叶斯主义者所说的一切都显得完全直截了当、简单，是我自己也会采用的显然做法；而频率主义者说的东西，听起来就像是沉睡的克苏鲁(Cthulhu)口中那套繁复、扭曲、疯狂的亵渎之语。我并不是*选择*成为贝叶斯主义者的，就像鱼并不是选择呼吸水一样。</p>
+<p>But this is not what I refer to as my “Bayesian enlightenment.” The first time I heard of “Bayesianism,” I marked it off as obvious; I didn’t go much further in than Bayes’s Rule itself. At that time I still thought of probability theory as <a class="wikilink" href="Beautiful-Probability.html">a tool rather than a law</a>. I didn’t think there were mathematical laws of intelligence (<a class="wikilink" href="My-Best-And-Worst-Mistake.html">my best and worst mistake</a>). Like nearly all AGI wannabes, Eliezer<sub>2001</sub> thought in terms of techniques, methods, algorithms, building up a toolbox full of cool things he could <em>do</em>; he searched for tools, not understanding. Bayes’s Rule was a really neat tool, applicable in a surprising number of cases.
+</p><p class="zh-translation" lang="zh-CN">但这并不是我所说的「贝叶斯启蒙」。第一次听说「贝叶斯主义」时，我只把它标记为显而易见；除了贝叶斯法则本身，我并没有深入多少。那时我仍把概率论视为<a href="Beautiful-Probability.html">工具，而不是定律</a>。我不认为智能存在数学定律（<a href="My-Best-And-Worst-Mistake.html">我最好也最糟的错误</a>）。像几乎所有通用人工智能的追梦者一样，2001 年的埃利泽(Eliezer2001)以技巧、方法、算法来思考，构建一个装满他所能*做*的酷东西的工具箱；他寻找工具，而非理解。贝叶斯法则是一件极其精巧的工具，适用于多得惊人的情形。</p>
+<p>Then there was my initiation into heuristics and biases. It started when I ran across a webpage that had been transduced from a Powerpoint intro to behavioral economics. It mentioned some of the results of heuristics and biases, in passing, without any references. I was so startled that I emailed the author to ask if this was actually a real experiment, or just anecdotal. He sent me back a scan of Tversky and Kahneman’s <span class="year">1973</span> paper.
+</p><p class="zh-translation" lang="zh-CN">然后是我对启发式与偏差的入门。事情始于我偶然看到一个网页，那是从一份行为经济学入门 Powerpoint 转写而来的。它顺带提到了启发式与偏差的一些结果，没有任何参考文献。我大吃一惊，便给作者发邮件，问这究竟是真有其事的实验，还是只是轶闻。他给我回了一份特沃斯基(Tversky)与卡尼曼(Kahneman) 1973 年论文的扫描件。</p>
+<p>Embarrassing to say, my story doesn’t really start there. I put it on my list of things to look into. I knew that there was an edited volume called “Judgment Under Uncertainty: Heuristics and Biases,” but I’d never seen it. At this time, I figured that if it wasn’t online, I would just try to get along without it. I had so many other things on my reading stack, and no easy access to a university library. I think I must have mentioned this on a mailing list, because Emil Gilliam was annoyed by my online-only theory, so he bought me the book.
+</p><p class="zh-translation" lang="zh-CN">说来惭愧，我的故事其实并不是从那里开始的。我把它列进了待查清单。我知道有一本编著叫 <em>Judgment Under Uncertainty: Heuristics and Biases</em>，但从未见过。那时我的想法是：如果它不在网上，我就凑合着不用它。我的阅读堆里还有那么多别的东西，而我又没有方便的机会进大学图书馆。我想我一定是在某个邮件列表上提过这件事，因为埃米尔·吉列姆(Emil Gilliam)被我那套「只读网上东西」的理论惹恼了，于是给我买了这本书。</p>
+<p>His action here should probably be regarded as scoring a fair number of points.
+</p><p class="zh-translation" lang="zh-CN">他这一举动，大概应当被记上相当多的分数。</p>
+<p>But this, too, is not what I refer to as my “Bayesian enlightenment.” It was an important step toward realizing the inadequacy of my Traditional Rationality skillz—that there was so much more out there, all this new science, beyond just doing what Richard Feynman told you to do. And seeing the heuristics-and-biases program holding up Bayes as the gold standard helped move my thinking forward—but not all the way there.
+</p><p class="zh-translation" lang="zh-CN">但这同样不是我所说的「贝叶斯启蒙」。它是重要的一步，让我意识到自己那套「传统理性」本事(skillz)的不足——外面还有那么多东西，这一整套新科学，远不止照着理查德·费曼(Richard Feynman)教你的去做。看到启发式与偏差研究纲领把贝叶斯奉为黄金标准，也推动了我的思考前进——但没有一直推到目的地。</p>
+<p>Memory is a fragile thing, and mine seems to have become more fragile than most, since I learned how memories are recreated with each recollection—the science of how fragile they are. Do other people really have better memories, or do they just trust the details their mind makes up, while really not remembering any more than I do? My guess is that other people do have better memories for certain things. I find structured, scientific knowledge easy enough to remember; but the disconnected chaos of everyday life fades very quickly for me.
+</p><p class="zh-translation" lang="zh-CN">记忆是脆弱的东西，而我的记忆似乎变得比大多数人都更脆弱——自从我了解到记忆在每次回想时是如何被重新创造出来的，也就是关于它们有多脆弱的科学。别人的记忆真的更好吗，还是他们只是信任自己头脑编造出来的细节，而实际上记得的并不比我多？我的猜测是，别人在某些事情上确实有更好的记忆。我发现结构化的科学知识相当容易记住；但日常生活那毫无关联的混乱，对我而言消退得极快。</p>
+<p>I know <em>why</em> certain things happened in my life—that’s causal structure I can remember. But sometimes it’s hard to recall even in <em>what order</em> certain events happened to me, let alone in what year.
+</p><p class="zh-translation" lang="zh-CN">我*知道*自己生命中某些事情*为什么*发生——那是我能记住的因果结构。但有时我连某些事件在我身上发生的*先后顺序*都很难回想起来，更不用说年份了。</p>
+<p>I’m not sure if I <a class="wikilink" href="The-Level-Above-Mine.html">read E. T. Jaynes’s</a> <em>Probability Theory: The Logic of Science</em> before or after the day when I realized <a class="wikilink" href="The-Magnitude-Of-His-Own-Folly.html">the magnitude of my own folly</a>, and understood that I was <a class="wikilink" href="Beyond-The-Reach-Of-God.html">facing an adult problem</a>.
+</p><p class="zh-translation" lang="zh-CN">我不确定自己<a href="The-Level-Above-Mine.html">读 E. T. 杰恩斯的</a><em>Probability Theory: The Logic of Science</em>，是在我意识到<a href="The-Magnitude-Of-His-Own-Folly.html">自己那桩蠢事的规模</a>、并明白自己<a href="Beyond-The-Reach-Of-God.html">面对着一个成年人的问题</a>的那一天之前还是之后。</p>
+<p>But it was <em>Probability Theory</em> that did the trick. Here was probability theory, laid out not as a clever tool, but as <em>The Rules</em>, inviolable on pain of paradox. If you tried to approximate The Rules because they were too computationally expensive to use directly, then, no matter how necessary that compromise might be, you would still end up doing less than optimal. Jaynes would do his calculations different ways to show that the same answer always arose when you used legitimate methods; and he would display different answers that others had arrived at, and trace down the illegitimate step. Paradoxes could not coexist with his precision. Not <em>an</em> answer, but <em>the</em> answer.
+</p><p class="zh-translation" lang="zh-CN">但真正奏效的是*Probability Theory*。这里呈现的概率论，不是一件聪明的工具，而是*法则本身*，不可违反，违反就会陷入悖论。如果你因为直接使用这些法则在计算上太昂贵，而试图近似它们，那么无论这种妥协多么必要，你最终仍会做得不如最优。杰恩斯会用不同的方式做计算，以表明只要使用正当方法，同样的答案总会浮现；他还会摆出别人得出的不同答案，并追溯出那一步不正当的推理。悖论无法与他的精确性共存。不是*一个*答案，而是*那个*答案。</p>
+<p>And so—having looked back on my mistakes, and all the <em>an-answers</em> that had led me into paradox and dismay—it occurred to me that here was <a class="wikilink" href="The-Level-Above-Mine.html">the level above mine</a>.
+</p><p class="zh-translation" lang="zh-CN">于是——在回望自己的错误，以及所有那些把我引入悖论与沮丧的*「某个」答案*之后——我想到，这就是<a href="The-Level-Above-Mine.html">高于我的那个层次</a>。</p>
+<p>I could no longer visualize trying to build an AI based on vague answers— like the an-answers I had come up with before—and surviving the challenge.
+</p><p class="zh-translation" lang="zh-CN">我再也无法想象，靠模糊的答案——像我从前想出的那些「某个」答案——去构建一个人工智能，并能在这场挑战中存活下来。</p>
+<p>I looked at the AGI wannabes with whom I had tried to argue Friendly AI, and the various <a class="urllink" href="https://www.greaterwrong.com/lw/tj/dreams_of_friendliness/" rel="nofollow">dreams of Friendliness</a> that they had. (Often formulated spontaneously in response to my asking the question!) Like frequentist statistical methods, no two of them agreed with each other. Having actually <a class="wikilink" href="Hold-Off-On-Proposing-Solutions.html">studied the issue</a> full-time for some years, I knew something about the problems their hopeful plans would run into. And I saw that if you said, “I don’t see why this would fail,” the “don’t know” was just a reflection of your own ignorance. I could see that if I held myself to a similar standard of “that seems like a good idea,” I would also be doomed. (Much like a frequentist inventing amazing new statistical calculations that seemed like good ideas.)
+</p><p class="zh-translation" lang="zh-CN">我看着那些我曾试图与之争论友好人工智能的通用人工智能追梦者，以及他们各自形形色色的<a href="https://www.greaterwrong.com/lw/tj/dreams_of_friendliness/" rel="noopener" target="_blank">友好性之梦</a>。（往往是在我提出那个问题后，他们当场构想出来的！）就像频率主义统计方法一样，他们中没有两个人的说法彼此一致。在真正全职<a href="Hold-Off-On-Proposing-Solutions.html">研究这个问题</a>若干年之后，我对他们那些充满希望的计划会撞上什么问题有所了解。而且我看出来了：如果你说「我看不出这为什么会失败」，那个「不知道」不过是你自身无知的一种反映。我能看出，如果我用「这看起来是个好主意」这样的标准来要求自己，我也同样注定完蛋。（很像一个频率主义者发明出看似是好主意的惊人新统计计算。）</p>
+<p>But if you can’t do that which seems like a good idea—if you can’t do what you don’t imagine failing—then what can you do?
+</p><p class="zh-translation" lang="zh-CN">但如果你不能做那看起来像好主意的事——如果你不能做自己想象不出会失败的事——那你还能做什么？</p>
+<p>It seemed to me that it would take something like the Jaynes-level—not, <em>here’s my bright idea</em>, but rather, <em>here’s the only correct way you can do this (and why)</em>—to tackle an adult problem and survive. If I achieved the same level of mastery of my own subject as Jaynes had achieved of probability theory, then it was at least <em>imaginable</em> that I could try to build a Friendly AI and survive the experience.
+</p><p class="zh-translation" lang="zh-CN">在我看来，要应对一个成年人的问题并存活下来，需要某种杰恩斯层次的东西——不是「<em>这是我的妙计</em>」，而是「<em>这是你做这件事唯一正确的方式（以及为什么）</em>」。如果我在自己的领域达到杰恩斯在概率论上所达到的那种精通程度，那么至少可以*想象*：我或许能尝试构建一个友好的人工智能，并在这场经历中存活下来。</p>
+<p>Through my mind flashed the passage:
+</p><p class="zh-translation" lang="zh-CN">我脑中闪过这样一段话：</p>
+<blockquote>
+<p><em>Do nothing because it is righteous, or praiseworthy, or noble, to do so; do nothing because it seems good to do so; do only that which you must do, and which you cannot do in any other way.</em><span class="citation"><a id="citation1"></a><a href="#footnote1">1</a></span>
+</p></blockquote>
+<p>Doing what it seemed good to do had only led me astray.
+</p><p class="zh-translation" lang="zh-CN">做那些看起来好的事，只把我引向了歧途。</p>
+<p>So I <a class="wikilink" href="The-Magnitude-Of-His-Own-Folly.html">called a full stop</a>.
+</p><p class="zh-translation" lang="zh-CN">于是我<a href="The-Magnitude-Of-His-Own-Folly.html">叫了停</a>。</p>
+<p>And I decided that, from then on, I would follow the strategy that could have saved me if I had followed it years ago: Hold my FAI designs to the higher standard of not doing that which seemed like a good idea, but only that which I understood on a sufficiently deep level to see that I could not do it in any other way.
+</p><p class="zh-translation" lang="zh-CN">我决定，从那时起，我要遵循那条若在多年前遵从本可拯救我的策略：用更高的标准来要求我的友好人工智能(FAI)设计——不做那些看起来是好主意的事，只做那些我理解得足够深、足以看出自己无法以任何其他方式去做的事。</p>
+<p>All my old theories, into which I had invested so much, did not meet this standard; and were not close to this standard; and weren’t even on a track leading to this standard; so I threw them out the window.
+</p><p class="zh-translation" lang="zh-CN">我所有那些投入了如此之多的旧理论，都不符合这个标准；也谈不上接近这个标准；甚至不在通往这个标准的轨道上；于是我把它们扔出了窗外。</p>
+<p>I took up the study of probability theory and decision theory, looking to extend them to embrace such things as reflectivity and self-modification.
+</p><p class="zh-translation" lang="zh-CN">我开始研究概率论与决策论，希望把它们扩展，以涵盖反思性与自我修改之类的东西。</p>
+<p>If I recall correctly, I had already, by this point, started to see cognition as manifesting <a class="wikilink" href="Searching-For-Bayes-Structure.html">Bayes-structure</a>, which is also a major part of what I refer to as my Bayesian enlightenment—but of this I have already spoken. And there was also my <a class="wikilink" href="My-Naturalistic-Awakening.html">naturalistic awakening</a>, of which I have already spoken. And my realization that Traditional Rationality was <a class="wikilink" href="Science-Isnt-Strict-Enough.html">not strict enough</a>, so that in matters of human rationality I began taking more inspiration from probability theory and cognitive psychology.
+</p><p class="zh-translation" lang="zh-CN">如果我没记错，到这时我已经开始把认知视为<a href="Searching-For-Bayes-Structure.html">贝叶斯结构</a>的体现，这也是我所谓贝叶斯启蒙的一个重要部分——但这个我已经讲过了。还有我的<a href="My-Naturalistic-Awakening.html">自然主义觉醒</a>，那个我也已经讲过了。以及我意识到传统理性<a href="Science-Isnt-Strict-Enough.html">不够严格</a>，于是在人类理性的事务上，我开始更多地从概率论与认知心理学中汲取灵感。</p>
+<p>But if you add up all these things together, then that, more or less, is the story of my Bayesian enlightenment.
+</p><p class="zh-translation" lang="zh-CN">但如果你把这一切加在一起，那大致就是我的贝叶斯启蒙的故事。</p>
+<p>Life rarely has neat boundaries. The story continues onward.
+</p><p class="zh-translation" lang="zh-CN">生活少有整齐的边界。故事还在继续。</p>
+<p>It was while studying Judea Pearl, for example, that I realized that precision can save you time. I’d put some thought into nonmonotonic logics myself, before then—back when I was still in my “searching for neat tools and algorithms” mode. Reading <em>Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference</em>,<span class="citation"><a id="citation2"></a><a href="#footnote2">2</a></span> I could imagine how much time I would have wasted on ad-hoc systems and special cases, if I hadn’t known that key. “Do only that which you must do, and which you cannot do in any other way” translates into a time-savings measured, not in the rescue of wasted months, but in the rescue of wasted careers.
+</p><p class="zh-translation" lang="zh-CN">比如，正是在研究朱迪亚·珀尔(Judea Pearl)时，我意识到精确能为你节省时间。在那之前，我自己也曾对非单调逻辑下过一些功夫——那还是我处于「寻找精巧工具与算法」模式的时期。读*Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference*<sup class="fn"><a href="#footnote2">2</a></sup> 时，我能想象，如果我不知道那把钥匙，会在临时拼凑的系统和特例上浪费多少时间。「只做你必须做的、且你无法以任何其他方式去做的事」，换算成节省的时间，不是挽回浪费的几个月，而是挽回浪费的整个职业生涯。</p>
+<p>And so I realized that it was only by holding myself to this higher standard of precision that I had started to <em>really</em> think <em>at all</em> about quite a number of important issues. To say a thing with precision is difficult—it is not at all the same thing as saying a thing formally, or <a class="urllink" href="https://www.greaterwrong.com/lw/tg/against_modal_logics/" rel="nofollow">inventing a new logic</a> to throw at the problem. Many shy away from the inconvenience, because human beings are lazy, and so they say, “It is impossible,” or, “It will take too long,” even though they never <a class="wikilink" href="Trying-To-Try.html">really tried</a> for <a class="wikilink" href="Use-The-Try-Harder-Luke.html">five minutes</a>. But if you don’t hold yourself to that <em>inconveniently</em> high standard, you’ll let yourself get away with anything. It’s a hard problem just to find a standard high enough to make you actually start thinking! It may seem taxing to hold yourself to the standard of mathematical proof where every single step has to be correct and one wrong step can carry you anywhere. But otherwise you won’t chase down those <a class="wikilink" href="That-Tiny-Note-Of-Discord.html">tiny notes of discord</a> that turn out to, in fact, lead to whole new concerns you never thought of.
+</p><p class="zh-translation" lang="zh-CN">于是我意识到，正是靠着用这种更高的精确性标准要求自己，我才开始*真正*去思考*哪怕一点点*若干重要问题。精确地言说一件事是困难的——它与形式化地言说一件事，或者<a href="https://www.greaterwrong.com/lw/tg/against_modal_logics/" rel="noopener" target="_blank">发明一种新逻辑</a>砸向问题，完全不是一回事。许多人避开了这种不便，因为人类是懒惰的，于是他们说「这不可能」，或「这要花太长时间」，尽管他们从未<a href="Trying-To-Try.html">真正试过</a><a href="Use-The-Try-Harder-Luke.html">五分钟</a>。但如果你不用那个*不便地*高的标准要求自己，你就会放纵自己胡来。仅仅找到一个高得足以让你真正开始思考的标准，就已经是个难题！用数学证明的标准来要求自己——每一步都必须正确，一步走错就可能把你带到任何地方——也许显得很费力。但若非如此，你就不会去追查那些<a href="That-Tiny-Note-Of-Discord.html">细微的不和谐音</a>，而它们事实上会引向你从未想过的全新关切。</p>
+<p>So these days I don’t complain as much about the heroic burden of inconvenience that it takes to hold yourself to a precise standard. It can save time, too; and in fact, it’s more or less the ante to get yourself thinking about the problem at all.
+</p><p class="zh-translation" lang="zh-CN">所以如今，我不再那么抱怨用精确标准要求自己所需承担的那种英雄般的不便重负。它还能节省时间；事实上，它差不多是让你开始思考这个问题的入场费。</p>
+<p>And this too should be considered part of my “Bayesian enlightenment”— realizing that there were advantages in it, not just penalties.
+</p><p class="zh-translation" lang="zh-CN">这也应当被视为我「贝叶斯启蒙」的一部分——认识到其中有利处，而不只是代价。</p>
+<p>But of course the story continues on. Life is like that, at least the parts that I remember.
+</p><p class="zh-translation" lang="zh-CN">但故事当然还在继续。生活就是这样，至少我记住的那些部分是这样。</p>
+<p>If there’s one thing I’ve learned from this history, it’s that saying “Oops” is something to look forward to. Sure, the prospect of saying “Oops” in the future means that the you of <em>right now</em> is a drooling imbecile, whose words your future self won’t be able to read because of all the wincing. But saying “Oops” in the future also means that, in the future, you’ll acquire new Jedi powers that your present self doesn’t dream exist. It makes you feel embarrassed, but also <em>alive</em>. Realizing that your younger self was a complete moron means that even though you’re already in your twenties, you <a class="urllink" href="https://xkcd.com/447/" rel="nofollow">haven’t yet gone over your peak</a>. So here’s to hoping that my future self realizes I’m a drooling imbecile: I may <em>plan</em> to solve my problems with my present abilities, but extra Jedi powers sure would come in handy.
+</p><p class="zh-translation" lang="zh-CN">如果说我从这段历史中学到了一件事，那就是：说「哎呀」是值得期待的事。当然，未来会说「哎呀」，意味着*此刻*的我是个流口水的低能儿，你的未来自我会读不下去我说的话，因为一路都要龇牙咧嘴。但未来会说「哎呀」，也意味着未来你将获得此刻的自己做梦都想不到的新的绝地武士之力。它让你感到难堪，但也让你感到*活着*。意识到年轻的自己是个彻头彻尾的蠢货，意味着即便你已二十多岁，你<a href="https://xkcd.com/447/" rel="noopener" target="_blank">也还没有越过巅峰</a>。所以，但愿我的未来自我意识到我是个流口水的低能儿：我或许*打算*用目前的能力解决我的问题，但额外的绝地武士之力肯定会派上用场。</p>
+<p>That scream of horror and embarrassment is the sound that rationalists make when they level up. Sometimes I worry that I'm not leveling up as fast as I used to, and I don’t know if it's because I’m finally getting the hang of things, or because the neurons in my brain are slowly dying.
+</p><p class="zh-translation" lang="zh-CN">那声惊恐而难堪的尖叫，就是理性主义者升级时发出的声音。有时我担心自己升级不如从前快了，而我不知道这是因为自己终于摸到了门道，还是因为我脑子里的神经元正在慢慢死去。</p>
+<p>Yours, Eliezer<sub>2008</sub>.
+</p><p class="zh-translation" lang="zh-CN">你的，埃利泽 2008(Eliezer2008)。</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/ul/my_bayesian_enlightenment#comments" rel="nofollow" title="View Less Wrong discussion thread for “My Bayesian Enlightenment”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="footnotes">
+<p><a id="footnote1"></a> <span class="footnote"> Le Guin, <em>The Farthest Shore</em>. </span><span class="back_to_citation_link"><a href="#citation1">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">勒古恩(Le Guin)，<em>The Farthest Shore</em>。<a class="backref" href="#citation1">↩</a></p>
+<p><a id="footnote2"></a> <span class="footnote"> Pearl, <em>Probabilistic Reasoning in Intelligent Systems</em>. </span><span class="back_to_citation_link"><a href="#citation2">↩︎</a></span>
+</p><p class="zh-translation" lang="zh-CN">珀尔(Pearl)，<em>Probabilistic Reasoning in Intelligent Systems</em>。<a class="backref" href="#citation2">↩</a></p></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Beyond-The-Reach-Of-God.html">Beyond the Reach of God</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-VI-Becoming-Stronger.html">Book</a>
+</p>
+<p><a class="wikilink" href="Yudkowskys-Coming-Of-Age-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Challenging-The-Difficult-Sequence.html">Challenging the Difficult<br clear="all"/><span style="font-size: 83%;">(sequence)</span></a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

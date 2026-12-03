@@ -1,0 +1,131 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Fake Utility Functions  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/Fake-Utility-Functions?action=source" target="blank" title="View PmWiki source for “Fake Utility Functions”">Source</a><a class="wikilink" href="https://www.readthesequences.com/Fake-Utility-Functions?action=markdown" target="blank" title="View “Fake Utility Functions” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Fake-Utility-Functions" rel="nofollow" title="View the Talk page for “Fake Utility Functions”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Fake Utility Functions</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>Every now and then, you run across someone who has discovered the One Great Moral Principle, of which all other values are a mere derivative consequence.
+</p><p class="zh-translation" lang="zh-CN">每隔一阵子，你就会碰到某个人，他发现了那条唯一的伟大道德原则，其余一切价值都只是它的派生结果。</p>
+<p>I run across more of these people than you do. Only in my case, it’s people who know <em>the amazingly simple utility function that is all you need to program into an artificial superintelligence</em> and then everything will turn out fine. 
+</p><p class="zh-translation" lang="zh-CN">我碰到这类人的次数比你多。只不过在我这里，这类人是那种知道*那个简单得惊人的效用函数——你只需把它编进一台人工超级智能*、然后一切都会顺利解决的人。</p>
+<p>Some people, when they encounter the how-to-program-a-superintelligence problem, try to solve the problem immediately. Norman R. F. Maier: “<a class="wikilink" href="Hold-Off-On-Proposing-Solutions.html">Do not propose solutions</a> until the problem has been discussed as thoroughly as possible without suggesting any.” Robyn Dawes: “I have often used this edict with groups I have led—particularly when they face a very tough problem, which is when group members are most apt to propose solutions immediately.” Friendly AI is an <em>extremely</em> tough problem, so people solve it <em>extremely</em> fast.
+</p><p class="zh-translation" lang="zh-CN">有些人一遇到「如何给超级智能编程」这个问题，就立刻试图把它解决掉。诺曼·R. F. 迈尔(Norman R. F. Maier)：「在问题得到尽可能彻底的讨论、且不提出任何方案之前，<a href="Hold-Off-On-Proposing-Solutions.html">不要提出解决方案</a>。」罗宾·道斯(Robyn Dawes)：「我常常对我带领的团体使用这条训令——尤其是当他们面对一个非常棘手的问题时，而那正是团体成员最容易立刻提出解决方案的时候。」友好人工智能是一个*极其*棘手的问题，所以人们*极其*快地把它解决了。</p>
+<p>There’s several major classes of fast wrong solutions I’ve observed; and one of these is the Incredibly Simple Utility Function That Is All A Superintelligence Needs For Everything To Work Out Just Fine.
+</p><p class="zh-translation" lang="zh-CN">我观察到好几大类快速而错误的解决方案；其中之一就是「那个简单得难以置信的效用函数——超级智能只需拥有它，一切就会顺利解决」。</p>
+<p>I may have contributed to this problem with a really poor choice of phrasing, years ago when I first started talking about “Friendly AI.” I referred to the <a class="wikilink" href="Terminal-Values-And-Instrumental-Values.html">optimization criterion</a> of an optimization process—the region into which an agent tries to steer the future—as the “supergoal.” I’d <a class="wikilink" href="Illusion-Of-Transparency-Why-No-One-Understands-You.html">meant</a> “super” in the sense of “parent,” the source of a directed link in an acyclic graph. But it seems the effect of my phrasing was to send some people into <a class="wikilink" href="Affective-Death-Spirals.html">happy death spirals</a> as they tried to imagine the Superest Goal Ever, the Goal That Overrides All Other Goals, the Single Ultimate Rule From Which All Ethics Can Be Derived.
+</p><p class="zh-translation" lang="zh-CN">我或许对这个问题的形成负有责任：多年前我刚开始谈论「友好人工智能」时，用了一个非常糟糕的措辞。我把一个优化过程的<a href="Terminal-Values-And-Instrumental-Values.html">优化标准</a>——即智能体试图把未来引向的那个区域——称为「超级目标」。我当时<a href="Illusion-Of-Transparency-Why-No-One-Understands-You.html">想表达</a>的是「super」在「父级」意义上的用法，即有向无环图中一条有向边的源头。但似乎我这个措辞的效果，是把一些人送进了<a href="Affective-Death-Spirals.html">快乐的死亡螺旋</a>，他们努力想象那个有史以来最超级的目标、那个凌驾于一切其他目标之上的目标、那条可以从中推出全部伦理学的唯一终极法则。</p>
+<p>But a utility function doesn’t have to be simple. It can contain an arbitrary number of terms. We have every reason to believe that insofar as humans can said to be have values, there are lots of them—high <a class="wikilink" href="Occams-Razor.html">Kolmogorov complexity</a>. A human brain implements a thousand shards of desire, though this fact may not be appreciated by one who has not studied <a class="wikilink" href="Evolutionary-Psychology.html">evolutionary psychology</a>. (Try to explain this without a <a class="wikilink" href="Expecting-Short-Inferential-Distances.html">full, long introduction</a>, and the one hears “humans are trying to maximize fitness,” which is exactly the <a class="wikilink" href="Adaptation-Executers-Not-Fitness-Maximizers.html">opposite</a> of what evolutionary psychology says.)
+</p><p class="zh-translation" lang="zh-CN">但效用函数不必简单。它可以包含任意数量的项。我们有充分理由相信：只要可以说人类拥有价值，那这些价值就有很多——具有很高的<a href="Occams-Razor.html">柯尔莫哥洛夫复杂度</a>。人脑实现了一千块欲望的碎片，尽管没有研究过<a href="Evolutionary-Psychology.html">演化心理学</a>的人可能不会领会这个事实。（若想在没有<a href="Expecting-Short-Inferential-Distances.html">完整而漫长的导论</a>的情况下解释这件事，对方听到的就会是「人类试图最大化适应度」，而这恰恰是进化心理学所说的<a href="Adaptation-Executers-Not-Fitness-Maximizers.html">反面</a>。）</p>
+<p>So far as <a class="urllink" href="https://www.thoughtco.com/ethics-descriptive-normative-and-analytic-4037543" rel="nofollow">descriptive</a> theories of morality are concerned, the complicatedness of human morality is a <em>known fact</em>. It is a <em>descriptive</em> fact about human beings that the love of a parent for a child, and the love of a child for a parent, and the love of a man for a woman, and the love of a woman for a man, have not been cognitively derived from each other or from any other value. A mother doesn’t have to do complicated moral philosophy to love her daughter, nor extrapolate the consequences to some other desideratum. There are many such shards of desire, all <em>different</em> values.
+</p><p class="zh-translation" lang="zh-CN">就道德的<a href="https://www.thoughtco.com/ethics-descriptive-normative-and-analytic-4037543" rel="noopener" target="_blank">描述性</a>理论而言，人类道德的复杂性是一个*已知事实*。这是一个关于人类的*描述性*事实：父母对孩子的爱、孩子对父母的爱、男人对女人的爱、女人对男人的爱，并不是在认知上从彼此、或从任何其他价值推导出来的。一位母亲不必做复杂的道德哲学才能爱她的女儿，也不必把后果外推到某个别的可欲之物。这样的欲望碎片有很多，全都是*不同*的价值。</p>
+<p>Leave out just <em>one</em> of these values from a superintelligence, and even if you successfully include <em>every other</em> value, you could end up with a <a class="urllink" href="http://www.nickbostrom.com/existential/risks.html" rel="nofollow">hyperexistential catastrophe</a>, a fate worse than death. If there’s a superintelligence that wants everything for us that we want for ourselves, <em>except</em> the human values relating to controlling your own life and achieving your own goals, that’s one of the oldest dystopias in the <a class="wikilink" href="The-Logical-Fallacy-Of-Generalization-From-Fictional-Evidence.html">book</a>. (Jack Williamson’s “With Folded Hands…,” in this case.)
+</p><p class="zh-translation" lang="zh-CN">只要从超级智能中漏掉这些价值中的*一个*，那么即使你成功包含了*其他每一个*价值，你也可能造成一场<a href="http://www.nickbostrom.com/existential/risks.html" rel="noopener" target="_blank">超存在灾难</a>，一种比死亡更糟糕的命运。如果有一台超级智能，它为我们想要我们为自己想要的一切，*唯独*不包括那些与掌控自己的人生、实现自己的目标有关的人类价值，那便是<a href="The-Logical-Fallacy-Of-Generalization-From-Fictional-Evidence.html">书</a>上记载的最古老的敌托邦之一。(在这个例子里，是杰克·威廉森(Jack Williamson)的《With Folded Hands…》。)</p>
+<p>So how does the one constructing the Amazingly Simple Utility Function deal with this objection?
+</p><p class="zh-translation" lang="zh-CN">那么，那位构造「简单得惊人的效用函数」的人，会如何应对这个反对意见呢？</p>
+<p>Objection? <em>Objection?</em> Why would they be searching for possible <em>objections</em> to their lovely theory? (Note that the process of searching for <a class="wikilink" href="Avoiding-Your-Beliefs-Real-Weak-Points.html">real, fatal objections</a> isn’t the same as performing a <a class="wikilink" href="The-Meditation-On-Curiosity.html">dutiful search</a> that amazingly hits on only questions to which they have a snappy answer.) They don’t know any of this stuff. They aren’t thinking about burdens of proof. They don’t know the problem is difficult. They heard the word “supergoal” and went off in a <a class="createlinktext" href="https://www.readthesequences.com/AffectiveDeathSpiral?action=edit" rel="nofollow">happy death spiral</a><a class="createlink" href="https://www.readthesequences.com/AffectiveDeathSpiral?action=edit" rel="nofollow">?</a> around “<a class="wikilink" href="Say-Not-Complexity.html">complexity</a>” or whatever.
+</p><p class="zh-translation" lang="zh-CN">反对意见？*反对意见？*他们为什么要去寻找针对自己可爱理论的可能的*反对意见*呢？（请注意，寻找<a href="Avoiding-Your-Beliefs-Real-Weak-Points.html">真正的、致命的反对意见</a>的过程，并不等同于做一次<a href="The-Meditation-On-Curiosity.html">尽职的搜索</a>，然后惊人地只命中那些他们能给出干脆答案的问题。）这些东西他们一概不知。他们不考虑举证责任。他们不知道这个问题很困难。他们听到「超级目标」这个词，就转起<a href="https://www.readthesequences.com/AffectiveDeathSpiral?action=edit">快乐的死亡螺旋</a><a href="https://www.readthesequences.com/AffectiveDeathSpiral?action=edit">?</a>来了，围绕「<a href="Say-Not-Complexity.html">复杂性</a>」之类的东西。</p>
+<p>Press them on some particular point, like the love a mother has for her children, and they reply, “But if the superintelligence wants ‘complexity,’ it will see how complicated the parent-child relationship is, and therefore encourage mothers to love their children.” Goodness, where do I start?
+</p><p class="zh-translation" lang="zh-CN">就某个具体论点追问他们，比如母亲对孩子的爱，他们会回答：「但如果超级智能想要『复杂性』，它就会看到亲子关系有多么复杂，因此会鼓励母亲去爱自己的孩子。」天哪，我该从哪儿说起？</p>
+<p>Begin with the <a class="wikilink" href="Motivated-Stopping-And-Motivated-Continuation.html">motivated stopping</a>: A superintelligence actually searching for ways to maximize complexity wouldn’t conveniently stop if it noticed that a parent-child relation was complex. It would ask if anything else was <em>more</em> complex. This is a <a class="wikilink" href="Fake-Justification.html">fake justification</a>; the one trying to argue the imaginary superintelligence into a policy selection didn’t really arrive at that policy proposal by carrying out a <a class="wikilink" href="Fake-Optimization-Criteria.html">pure search</a> for ways to maximize complexity.
+</p><p class="zh-translation" lang="zh-CN">从<a href="Motivated-Stopping-And-Motivated-Continuation.html">动机性停止</a>说起：一台真的在寻找最大化复杂性之道的超级智能，不会因为注意到亲子关系很复杂就恰合人意地停下来。它会问，还有没有别的东西*更*复杂。这是一种<a href="Fake-Justification.html">虚假的辩护</a>；那个试图用论证把想象中的超级智能引向某项政策选择的人，并不是真的通过执行一次<a href="Fake-Optimization-Criteria.html">纯粹的搜索</a>、寻找最大化复杂性之道，才得出那个政策建议的。</p>
+<p>The whole argument is a <a class="wikilink" href="Fake-Morality.html">fake morality</a>. If what you <em>really</em> valued was complexity, then you would be justifying the parental-love drive by pointing to how it increases complexity. If you justify a complexity drive by alleging that it increases parental love, it means that what you really value is the parental love. It’s like giving a prosocial argument in favor of selfishness.
+</p><p class="zh-translation" lang="zh-CN">整个论证是一种<a href="Fake-Morality.html">虚假的道德</a>。如果你*真正*看重的是复杂性，那么你会通过指出父母之爱如何增加复杂性，来为父母之爱这一驱力辩护。如果你通过声称复杂性驱力会增加父母之爱来为它辩护，那就意味着你真正看重的是父母之爱。这就像为自私给出一个亲社会的论证。</p>
+<p>But if you consider the affective death spiral, then it doesn’t increase the perceived niceness of “complexity” to say “A mother’s relationship to her daughter is only important because it increases complexity; consider that if the relationship became simpler, we would not value it.” What does increase the perceived niceness of “complexity” is saying, “If you set out to increase complexity, mothers will love their daughters—look at the positive consequence this has!”
+</p><p class="zh-translation" lang="zh-CN">但如果你考虑情感死亡螺旋，那么「母亲与女儿的关系之所以重要，只是因为它增加复杂性；试想，如果这种关系变得更简单，我们就不会看重它」这种说法，并不会增加「复杂性」在感知上的美好程度。真正会增加「复杂性」感知美好程度的说法是：「如果你着手增加复杂性，母亲们就会爱自己的女儿——看看这带来了多么积极的后果！」</p>
+<p>This point applies whenever you run across a moralist who tries to convince you that their One Great Idea is all that anyone needs for moral judgment, and proves this by saying, “Look at all these positive consequences of this Great Thingy,” rather than saying, “Look at how all these things we think of as ‘positive’ are only positive when their consequence is to increase the Great Thingy.” The latter being what you’d actually need to carry such an argument.
+</p><p class="zh-translation" lang="zh-CN">这个论点适用于任何情形：你遇到一位道德家，他试图让你相信，他那条「唯一伟大理念」就是任何人做道德判断所需的一切，并通过说「看看这个伟大玩意儿带来了所有这些积极后果」来证明这一点，而不是说「看看我们视为『积极』的这一切，只有当其后果是增加这个伟大玩意儿时才是积极的」。后者才是你真正需要用来支撑这类论证的东西。</p>
+<p>But if you’re trying to persuade others (or yourself) of your theory that the One Great Idea is “bananas,” you’ll sell a lot more bananas by arguing how bananas lead to better sex, rather than claiming that you should only want sex when it leads to bananas.
+</p><p class="zh-translation" lang="zh-CN">但如果你试图说服别人（或你自己）相信你那个「唯一伟大理念是『香蕉』」的理论，那么通过论证香蕉如何带来更好的性爱，你会卖出多得多的香蕉，而不是宣称你只应在性爱导向香蕉时才想要性爱。</p>
+<p>Unless you’re so far gone into the Happy Death Spiral that you really <em>do</em> start saying “Sex is only good when it leads to bananas.” Then you’re in trouble. But at least you won’t convince anyone else.
+</p><p class="zh-translation" lang="zh-CN">除非你已经深陷快乐死亡螺旋，真的*开始*说「性爱只有在导向香蕉时才是好的」。那你就麻烦了。但至少你说服不了别人。</p>
+<p>In the end, the only process that reliably <a class="wikilink" href="Truly-Part-Of-You.html">regenerates</a> all the local decisions you would make given your morality <em>is your morality</em>. Anything else— any attempt to substitute instrumental means for terminal ends—ends up <a class="wikilink" href="Lost-Purposes.html">losing purpose</a> and requiring <a class="wikilink" href="Artificial-Addition.html">an infinite number of patches</a> because the system doesn’t <a class="wikilink" href="Truly-Part-Of-You.html">contain the source</a> of the instructions you’re giving it. You shouldn’t expect to be able to compress a human morality down to a simple utility function, any more than you should expect to compress a large computer file down to 10 bits.
+</p><p class="zh-translation" lang="zh-CN">归根结底，能够可靠地<a href="Truly-Part-Of-You.html">再生</a>出你在给定自身道德时会做出的所有局部决策的唯一过程，<em>就是你的道德本身</em>。任何别的东西——任何试图用工具手段取代终端目的的尝试——最终都会<a href="Lost-Purposes.html">失去目的</a>，并需要<a href="Artificial-Addition.html">无穷无尽的补丁</a>，因为系统并不<a href="Truly-Part-Of-You.html">包含</a>你给它下达的那些指令的源头。你不应指望能把一套人类道德压缩成一个简单的效用函数，正如你不应指望能把一个大型计算机文件压缩到 10 比特。</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/lq/fake_utility_functions#comments" rel="nofollow" title="View Less Wrong discussion thread for “Fake Utility Functions”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Fake-Morality.html">Fake Morality</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-V-Mere-Goodness.html">Book</a>
+</p>
+<p><a class="wikilink" href="Fake-Preferences-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Detached-Lever-Fallacy.html">Detached Lever Fallacy</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

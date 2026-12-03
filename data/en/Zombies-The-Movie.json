@@ -1,0 +1,445 @@
+{
+ "slug": "Zombies-The-Movie",
+ "title": "Zombies: The Movie",
+ "kind": "article",
+ "book": "Book-IV-Mere-Reality",
+ "sequence": "Physicalism-201-Sequence",
+ "prev": "https://www.readthesequences.com/Belief-In-The-Implied-Invisible",
+ "next": "https://www.readthesequences.com/Excluding-The-Supernatural",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com/Zombies-The-Movie?action=source",
+   "View PmWiki source for “Zombies: The Movie”"
+  ],
+  "2": [
+   "https://www.readthesequences.com/Zombies-The-Movie?action=markdown",
+   "View “Zombies: The Movie” in Markdown format"
+  ],
+  "3": [
+   "https://www.readthesequences.com/Talk/Zombies-The-Movie",
+   "View the Talk page for “Zombies: The Movie”"
+  ],
+  "4": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "8": [
+   "https://www.greaterwrong.com/lw/pn/zombies_the_movie#comments",
+   "View Less Wrong discussion thread for “Zombies: The Movie”"
+  ],
+  "9": [
+   "https://www.readthesequences.com/BeliefInTheImpliedInvisible",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/Book-IV-MereReality",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/Physicalism201Sequence",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/ExcludingTheSupernatural",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Fade in around a serious-looking group of uniformed military officers. At the head of the table, a senior, heavy-set man, General Fred, speaks."
+  },
+  {
+   "t": "p",
+   "x": "General Fred: The reports are confirmed. New York has been overrun… by *zombies*."
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: Again? But we just had a zombie invasion 28 days ago!"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: These zombies… are different. They’re… *philosophical* zombies."
+  },
+  {
+   "t": "p",
+   "x": "Captain Mudd: Are they filled with rage, causing them to bite people?"
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: Do they lose all capacity for reason?"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: No. They behave… *exactly* like we do… except that they’re not conscious."
+  },
+  {
+   "t": "p",
+   "x": "*(Silence grips the table.)*"
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: Dear God."
+  },
+  {
+   "t": "p",
+   "x": "General Fred moves over to a computerized display."
+  },
+  {
+   "t": "p",
+   "x": "General Fred: This is New York City, two weeks ago."
+  },
+  {
+   "t": "p",
+   "x": "The display shows crowds bustling through the streets, people eating in restaurants, a garbage truck hauling away trash."
+  },
+  {
+   "t": "p",
+   "x": "General Fred: *This*... is New York City... *now*."
+  },
+  {
+   "t": "p",
+   "x": "The display changes, showing a crowded subway train, a group of students laughing in a park, and a couple holding hands in the sunlight."
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: It’s worse than I imagined."
+  },
+  {
+   "t": "p",
+   "x": "Captain Mudd: How can you tell, exactly?"
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: I’ve never seen anything so brutally ordinary."
+  },
+  {
+   "t": "p",
+   "x": "A lab-coated Scientist stands up at the foot of the table."
+  },
+  {
+   "t": "p",
+   "x": "Scientist: The zombie disease eliminates consciousness without changing the brain in any way. We’ve been trying to understand how the disease is transmitted. Our conclusion is that, since the disease attacks dual properties of ordinary matter, it must, itself, operate outside our universe. We’re dealing with an *epiphenomenal virus*."
+  },
+  {
+   "t": "p",
+   "x": "General Fred: Are you sure?"
+  },
+  {
+   "t": "p",
+   "x": "Scientist: As sure as we can be in the total absence of evidence."
+  },
+  {
+   "t": "p",
+   "x": "General Fred: All right. Compile a report on every epiphenomenon ever observed. What, where, and who. I want a list of everything that hasn’t happened in the last fifty years."
+  },
+  {
+   "t": "p",
+   "x": "Captain Mudd: If the virus is epiphenomenal, how do we know it exists?"
+  },
+  {
+   "t": "p",
+   "x": "Scientist: The same way we know we’re conscious."
+  },
+  {
+   "t": "p",
+   "x": "Captain Mudd: Oh, okay."
+  },
+  {
+   "t": "p",
+   "x": "General Fred: Have the doctors made any progress on finding an epiphenomenal cure?"
+  },
+  {
+   "t": "p",
+   "x": "Scientist: They’ve tried every placebo in the book. No dice. Everything they do has an effect."
+  },
+  {
+   "t": "p",
+   "x": "General Fred: Have you brought in a homeopath?"
+  },
+  {
+   "t": "p",
+   "x": "Scientist: I tried, sir! I couldn’t find any!"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: Excellent. And the Taoists?"
+  },
+  {
+   "t": "p",
+   "x": "Scientist: They refuse to do anything!"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: Then we may yet be saved."
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: What about David Chalmers? Shouldn’t he be here?"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: Chalmers… was one of the first victims."
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: Oh no."
+  },
+  {
+   "t": "p",
+   "x": "(*Cut* to the interior of a cell, completely walled in by reinforced glass, where David Chalmers paces back and forth.)"
+  },
+  {
+   "t": "p",
+   "x": "Doctor: David! David Chalmers! Can you hear me?"
+  },
+  {
+   "t": "p",
+   "x": "Chalmers: Yes."
+  },
+  {
+   "t": "p",
+   "x": "Nurse: It’s no use, doctor."
+  },
+  {
+   "t": "p",
+   "x": "Chalmers: I’m perfectly fine. I’ve been introspecting on my consciousness, and I can’t detect any difference. I *know* I would be expected to say that, but—"
+  },
+  {
+   "t": "p",
+   "x": "The Doctor turns away from the glass screen in horror."
+  },
+  {
+   "t": "p",
+   "x": "Doctor: His words, they… they *don’t mean anything*."
+  },
+  {
+   "t": "p",
+   "x": "Chalmers: This is a grotesque distortion of my philosophical views. This sort of thing can’t actually happen!"
+  },
+  {
+   "t": "p",
+   "x": "Doctor: Why not?"
+  },
+  {
+   "t": "p",
+   "x": "Nurse: Yes, why not?"
+  },
+  {
+   "t": "p",
+   "x": "Chalmers: Because—"
+  },
+  {
+   "t": "p",
+   "x": "(Cut to two Police Officers, guarding a dirt road leading up to the imposing steel gate of a gigantic concrete complex. On their uniforms, a badge reads Bridging Law Enforcement Agency.)"
+  },
+  {
+   "t": "p",
+   "x": "Officer 1: You’ve got to watch out for those clever bastards. They look like humans. They can talk like humans. They’re identical to humans on the atomic level. But they’re not human."
+  },
+  {
+   "t": "p",
+   "x": "Officer 2: Scumbags."
+  },
+  {
+   "t": "p",
+   "x": "The huge noise of a throbbing engine echoes over the hills. Up rides the Man on a white motorcycle. The Man is wearing black sunglasses and a black leather business suit with a black leather tie and silver metal boots. His white beard flows in the wind. He pulls to a halt in front of the gate."
+  },
+  {
+   "t": "p",
+   "x": "The Officers bustle up to the motorcycle."
+  },
+  {
+   "t": "p",
+   "x": "Officer 1: State your business here."
+  },
+  {
+   "t": "p",
+   "x": "Man: Is this where you’re keeping David Chalmers?"
+  },
+  {
+   "t": "p",
+   "x": "Officer 2: What’s it to you? You a friend of his?"
+  },
+  {
+   "t": "p",
+   "x": "Man: Can’t say I am. But even zombies have rights."
+  },
+  {
+   "t": "p",
+   "x": "Officer 1: All right, buddy, let’s see your qualia."
+  },
+  {
+   "t": "p",
+   "x": "Man: I don’t have any."
+  },
+  {
+   "t": "p",
+   "x": "Officer 2 suddenly pulls a gun, keeping it trained on the Man."
+  },
+  {
+   "t": "p",
+   "x": "Officer 2: Aha! A zombie!"
+  },
+  {
+   "t": "p",
+   "x": "Officer 1: No, zombies claim to have qualia."
+  },
+  {
+   "t": "p",
+   "x": "Officer 2: So he’s an ordinary human?"
+  },
+  {
+   "t": "p",
+   "x": "Officer 1: No, they also claim to have qualia."
+  },
+  {
+   "t": "p",
+   "x": "The Officers look at the Man, who waits calmly."
+  },
+  {
+   "t": "p",
+   "x": "Officer 2: Um…"
+  },
+  {
+   "t": "p",
+   "x": "Officer 1: Who *are* you?"
+  },
+  {
+   "t": "p",
+   "x": "Man: I’m Daniel Dennett, bitches."
+  },
+  {
+   "t": "p",
+   "x": "Seemingly from nowhere, Dennett pulls a sword and slices Officer 2’s gun in half with a steely noise. Officer 1 begins to reach for his own gun, but Dennett is suddenly standing behind Officer 1 and chops with a fist, striking the junction of Officer 1’s shoulder and neck. Officer 1 drops to the ground."
+  },
+  {
+   "t": "p",
+   "x": "Officer 2 steps back, horrified."
+  },
+  {
+   "t": "p",
+   "x": "Officer 2: That’s not possible! How’d you do that?"
+  },
+  {
+   "t": "p",
+   "x": "Dennett: I am one with my body."
+  },
+  {
+   "t": "p",
+   "x": "Dennett drops Officer 2 with another blow, and strides toward the gate."
+  },
+  {
+   "t": "p",
+   "x": "He looks up at the imposing concrete complex, and grips his sword tighter."
+  },
+  {
+   "t": "p",
+   "x": "Dennett *(quietly to himself)*: There is a spoon."
+  },
+  {
+   "t": "p",
+   "x": "(Cut back to General Fred and the other military officials.)"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: I’ve just received the reports. We’ve lost Detroit."
+  },
+  {
+   "t": "p",
+   "x": "Captain Mudd: I don’t want to be the one to say “Good riddance,” but—"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: Australia has been… *reduced to atoms*."
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: The epiphenomenal virus is spreading faster. Civilization itself threatens to dissolve into total normality. We could be looking at the middle of humanity."
+  },
+  {
+   "t": "p",
+   "x": "Captain Mudd: Can we negotiate with the zombies?"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: We’ve sent them messages. They sent only a single reply."
+  },
+  {
+   "t": "p",
+   "x": "Captain Mudd: Which was…?"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: It’s on its way now."
+  },
+  {
+   "t": "p",
+   "x": "An orderly brings in an envelope, and hands it to General Fred."
+  },
+  {
+   "t": "p",
+   "x": "General Fred opens the envelope, takes out a single sheet of paper, and reads it."
+  },
+  {
+   "t": "p",
+   "x": "Silence envelops the room."
+  },
+  {
+   "t": "p",
+   "x": "Captain Mudd: What’s it say?"
+  },
+  {
+   "t": "p",
+   "x": "General Fred: It says… that we’re the ones with the virus. (A silence falls.)"
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd raises his hands and stares at them."
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: My God, it’s true. It’s true. I…"
+  },
+  {
+   "t": "p",
+   "x": "(A tear rolls down Colonel Todd’s cheek.)"
+  },
+  {
+   "t": "p",
+   "x": "Colonel Todd: I don’t feel anything."
+  },
+  {
+   "t": "p",
+   "x": "The screen goes black."
+  },
+  {
+   "t": "p",
+   "x": "The sound goes silent."
+  },
+  {
+   "t": "p",
+   "x": "The movie continues exactly as before."
+  },
+  {
+   "t": "p",
+   "x": "[![][https://www.readthesequences.com/wiki/uploads/star.svg]][8]"
+  },
+  {
+   "t": "p",
+   "x": "[Belief in the Implied Invisible][9]"
+  }
+ ]
+}

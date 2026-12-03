@@ -1,0 +1,127 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Sorting Pebbles into Correct Heaps  </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="Sorting-Pebbles-Into-Correct-Heaps.html" target="blank" title="View PmWiki source for “Sorting Pebbles into Correct Heaps”">Source</a><a class="wikilink" href="Sorting-Pebbles-Into-Correct-Heaps.html" target="blank" title="View “Sorting Pebbles into Correct Heaps” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Sorting-Pebbles-Into-Correct-Heaps" rel="nofollow" title="View the Talk page for “Sorting Pebbles into Correct Heaps”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Sorting Pebbles into Correct Heaps</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>Once upon a time there was a strange little species—that might have been biological, or might have been synthetic, and perhaps were only a dream—whose passion was sorting pebbles into correct heaps.
+</p><p class="zh-translation" lang="zh-CN">从前有一个古怪的小小物种——它也许是生物，也许是人工制造，又也许只是一场梦——他们的热忱，是把石子分进正确的堆里。</p>
+<p>They couldn’t tell you <em>why</em> some heaps were correct, and some incorrect. But all of them agreed that the most important thing in the world was to create correct heaps, and scatter incorrect ones.
+</p><p class="zh-translation" lang="zh-CN">他们说不出*为什么*有些堆是正确的，有些是不正确的。但他们全都同意，世上最重要的事，就是造出正确的堆，把不正确的堆打散。</p>
+<p>Why the Pebblesorting People cared so much, is lost to this history—<a class="urllink" href="https://en.wikipedia.org/wiki/Fisherian%20runaway" rel="nofollow">maybe a Fisherian runaway sexual selection</a>, started by sheer accident a million years ago? Or maybe a strange work of sentient art, created by more powerful minds and abandoned?
+</p><p class="zh-translation" lang="zh-CN">石子分拣人为何如此在意，已湮没于历史之中——<a href="https://en.wikipedia.org/wiki/Fisherian%20runaway" rel="noopener" target="_blank">也许是一场费雪式失控的性选择</a>，一百万年前纯属偶然地开始？又或者是一件古怪的、有知觉的艺术品，由更强大的心智创造，随后被遗弃？</p>
+<p>But it mattered so drastically to them, this sorting of pebbles, that all the Pebblesorting philosophers said in unison that pebble-heap-sorting was the very meaning of their lives: and held that the only justified reason to eat was to sort pebbles, the only justified reason to mate was to sort pebbles, the only justified reason to participate in their world economy was to efficiently sort pebbles.
+</p><p class="zh-translation" lang="zh-CN">但分拣石子对他们而言事关重大，以至于所有石子分拣哲学家异口同声地说：分拣石子堆正是他们生命的意义；他们主张，吃东西唯一正当的理由是为了分拣石子，交配唯一正当的理由是为了分拣石子，参与他们的世界经济唯一正当的理由是为了高效地分拣石子。</p>
+<p>The Pebblesorting People all agreed on that, but they didn’t always agree on which heaps were correct or incorrect.
+</p><p class="zh-translation" lang="zh-CN">石子分拣人在这一点上全都同意，但对于哪些堆正确、哪些堆不正确，他们并不总是意见一致。</p>
+<p>In the early days of Pebblesorting civilization, the heaps they made were mostly small, with counts like 23 or 29; they couldn’t tell if larger heaps were correct or not. Three millennia ago, the Great Leader Biko made a heap of 91 pebbles and proclaimed it correct, and his legions of admiring followers made more heaps likewise. But over a handful of centuries, as the power of the Bikonians faded, an intuition began to accumulate among the smartest and most educated that a heap of 91 pebbles was incorrect. Until finally they came to know what they had done: and they scattered all the heaps of 91 pebbles. Not without flashes of regret, for some of those heaps were great works of art, but incorrect. They even scattered Biko’s original heap, made of 91 precious gemstones each of a different type and color.
+</p><p class="zh-translation" lang="zh-CN">在石子分拣文明的早期，他们造的堆大多很小，数目往往是 23 或 29；他们无法判断更大的堆是否正确。三千年前，伟大的领袖比科（Biko）造了一个 91 颗石子的堆，并宣布它正确，他麾下大批仰慕他的追随者也照样造了更多这样的堆。但在几个世纪里，随着比科派势力的衰落，最聪明、最受过教育的人中间开始积累起一种直觉：91 颗石子的堆是不正确的。直到最后，他们终于认清了自己做了什么：他们把所有这些 91 颗石子的堆都打散了。并非没有悔恨的闪念，因为其中有些堆是伟大的艺术品，但却是不正确的。他们甚至打散了比科最初的那个堆——由 91 颗珍贵的宝石组成，每一颗的类型和颜色都各不相同。</p>
+<p>And no civilization since has seriously doubted that a heap of 91 is incorrect.
+</p><p class="zh-translation" lang="zh-CN">此后没有任何文明再认真怀疑过：91 的堆是不正确的。</p>
+<p>Today, in these wiser times, the size of the heaps that Pebblesorters dare attempt has grown very much larger—which all agree would be a most great and excellent thing, if only they could ensure the heaps were really <em>correct</em>. Wars have been fought between countries that disagree on which heaps are correct: the Pebblesorters will never forget the Great War of 1957, fought between Y’ha-nthlei and Y’not’ha-nthlei, over heaps of size 1957. That war, which saw the first use of nuclear weapons on the Pebblesorting Planet, finally ended when the Y’not’ha-nthleian philosopher At’gra’len’ley exhibited a heap of 103 pebbles and a heap of 19 pebbles side-by-side. So persuasive was this argument that even Y’ha-nthlei reluctantly conceded that it was best to stop building heaps of 1957 pebbles, at least for the time being.
+</p><p class="zh-translation" lang="zh-CN">今天，在这个更为明智的时代，石子分拣人敢于尝试的堆的规模已经大得多——所有人都同意，只要他们能确保这些堆确实*正确*，那将是极其伟大而卓越的成就。意见相左的国家之间爆发过战争：石子分拣人永远不会忘记 1957 年的大战，那是 Y'ha-nthlei 与 Y'not'ha-nthlei 之间为 1957 大小的堆而打的。那场战争见证了石子分拣行星上核武器的首次使用，最终以 Y'not'ha-nthlei 的哲学家 At'gra'len'ley 并排展示一个 103 颗石子的堆和一个 19 颗石子的堆而告终。这个论证如此有说服力，以至于连 Y'ha-nthlei 也勉强承认，最好停止建造 1957 颗石子的堆，至少暂时如此。</p>
+<p>Since the Great War of 1957, countries have been reluctant to openly endorse or condemn heaps of large size, since this leads so easily to war. Indeed, some Pebblesorting philosophers—who seem to take a tangible delight in shocking others with their cynicism—have entirely denied the existence of pebble-sorting <em>progress</em>; they suggest that opinions about pebbles have simply been a random walk over time, with no coherence to them, the illusion of progress created by condemning all dissimilar pasts as incorrect. The philosophers point to the disagreement over pebbles of large size, as proof that there is nothing that makes a heap of size 91 really <em>incorrect</em>—that it was simply fashionable to build such heaps at one point in time, and then at another point, fashionable to condemn them. “But… 13!” carries no truck with them; for to regard “13!” as a persuasive counterargument is only another convention, they say. The Heap Relativists claim that their philosophy may help prevent future disasters like the Great War of 1957, but it is widely considered to be a philosophy of despair.
+</p><p class="zh-translation" lang="zh-CN">自 1957 年大战以来，各国都不愿公开支持或谴责大尺寸的堆，因为那太容易引发战争。确实，有些石子分拣哲学家——他们似乎从用自己的玩世不恭震惊他人中获得切实的乐趣——完全否认石子分拣*进步*的存在；他们提出，关于石子的种种意见不过是随时间进行的随机游走，毫无连贯性，所谓进步只是一种幻觉，是靠把所有不同的过去都谴责为不正确而制造出来的。这些哲学家指出，关于大尺寸石子的分歧恰恰证明：没有任何东西使 91 大小的堆*真的*不正确——在某个时间点，建造这样的堆只是时髦，而在另一个时间点，谴责它们又成了时髦。「可是……13！」对他们毫无作用；因为在他们看来，把「13！」当作有说服力的反驳，不过是另一种约定俗成罢了。堆相对主义者声称，他们的哲学或许有助于防止未来像 1957 年大战那样的灾难，但它被广泛视为一种绝望的哲学。</p>
+<p>Now the question of what makes a heap correct or incorrect has taken on new urgency; for the Pebblesorters may shortly embark on the creation of self-improving Artificial Intelligences. The Heap Relativists have warned against this project: They say that AIs, not being of the species <em>Pebblesorter sapiens</em>, may form their own culture with entirely different ideas of which heaps are correct or incorrect. “They could decide that heaps of 8 pebbles are correct,” say the Heap Relativists, “and while ultimately they’d be no righter or wronger than us, still, <em>our</em> civilization says we shouldn’t build such heaps. It is not in our interest to create AI, unless all the computers have bombs strapped to them, so that even if the AI thinks a heap of 8 pebbles is correct, we can force it to build heaps of 7 pebbles instead. Otherwise, <span class="smallcaps">kaboom</span>!”
+</p><p class="zh-translation" lang="zh-CN">如今，究竟是什么使一个堆正确或不正确，这个问题有了新的紧迫性；因为石子分拣人可能很快就会着手创造能自我改进的人工智能。堆相对主义者警告不要进行这个项目：他们说，人工智能并不属于*Pebblesorter sapiens*这个物种，可能会形成自己的文化，对哪些堆正确、哪些不正确有着完全不同的观念。「它们可能认定 8 颗石子的堆是正确的，」堆相对主义者说，「而归根结底，它们并不比我们更对或更错，但*我们的*文明说我们不该建造这样的堆。创造人工智能不符合我们的利益，除非所有计算机都绑上炸弹，这样即使人工智能认为 8 颗石子的堆正确，我们也能强迫它改为建造 7 颗石子的堆。否则，轰！」</p>
+<p>But this, to most Pebblesorters, seems absurd. Surely a sufficiently powerful AI—especially the “superintelligence” some transpebblesorterists go on about—would be able to see <em>at a glance</em> which heaps were correct or incorrect! The thought of something with a brain the size of a planet thinking that a heap of 8 pebbles was correct is just too absurd to be worth talking about.
+</p><p class="zh-translation" lang="zh-CN">但对大多数石子分拣人来说，这显得荒谬。一个足够强大的人工智能——尤其是某些跨石子分拣主义者喋喋不休谈论的「超级智能」——想必能*一眼看出*哪些堆正确、哪些不正确！一想到某个大脑有行星那么大的东西竟然认为 8 颗石子的堆是正确的，就荒唐得不值一谈。</p>
+<p>Indeed, it is an utterly futile project to constrain how a superintelligence sorts pebbles into heaps. Suppose that Great Leader Biko had been able, in his primitive era, to construct a self-improving AI; and he had built it as an expected utility maximizer whose utility function told it to create as many heaps as possible of size 91. Surely, when this AI improved itself far enough, and became smart enough, then it would see at a glance that this utility function was incorrect; and, having the ability to modify its own source code, it would <em>rewrite its utility function</em> to value more reasonable heap sizes, like 101 or 103.
+</p><p class="zh-translation" lang="zh-CN">事实上，去约束一个超级智能如何把石子分拣成堆，是全然徒劳的项目。假设伟大的领袖比科在他的原始时代能够建造一台自我改进的人工智能；他把它建成一个期望效用最大化者，其效用函数告诉它要尽可能多地建造 91 大小的堆。想必，当这台人工智能自我改进到足够远、变得足够聪明时，它就会一眼看出这个效用函数是不正确的；而既然它有能力修改自己的源代码，它就会*重写自己的效用函数*，转而看重更合理的堆大小，比如 101 或 103。</p>
+<p>And certainly not heaps of size 8. That would just be <em>stupid</em>. Any mind that stupid is too dumb to be a threat.
+</p><p class="zh-translation" lang="zh-CN">当然更不会是 8 大小的堆。那简直是*愚蠢*。任何愚蠢到这种程度的心智，都笨得构不成威胁。</p>
+<p>Reassured by such common sense, the Pebblesorters pour full speed ahead on their project to throw together lots of algorithms at random on big computers until some kind of intelligence emerges. The whole history of civilization has shown that richer, smarter, better educated civilizations are likely to agree about heaps that their ancestors once disputed. Sure, there are then larger heaps to argue about—but the further technology has advanced, the larger the heaps that have been agreed upon and constructed.
+</p><p class="zh-translation" lang="zh-CN">有了这种常识作定心丸，石子分拣人全速推进他们的项目：在大计算机上随机拼凑大量算法，直到某种智能涌现出来。整个文明史已经表明，更富有、更聪明、受教育程度更高的文明，很可能在祖先曾经争执过的堆上达成一致。当然，此后还会有更大的堆要争论——但技术越进步，达成一致并建造出来的堆就越大。</p>
+<p>Indeed, intelligence itself has always correlated with making correct heaps— the nearest evolutionary cousins to the Pebblesorters, the Pebpanzees, make heaps of only size 2 or 3, and occasionally stupid heaps like 9. And other, even less intelligent creatures, like fish, make no heaps at all.
+</p><p class="zh-translation" lang="zh-CN">确实，智能本身一直与造出正确的堆相关——石子分拣人最近的演化近亲「石猩猩」（Pebpanzees）只会造 2 或 3 大小的堆，偶尔还会造出像 9 这样愚蠢的堆。而其他更不聪明的生物，比如鱼，根本不造堆。</p>
+<p>Smarter minds equal smarter heaps. Why would that trend break?
+</p><p class="zh-translation" lang="zh-CN">更聪明的心智等于更聪明的堆。这一趋势为什么会中断？</p>
+<div class="original_lesswrong_link"> <a class="urllink" href="https://www.greaterwrong.com/lw/sy/sorting_pebbles_into_correct_heaps#comments" rel="nofollow" title="View Less Wrong discussion thread for “Sorting Pebbles into Correct Heaps”"><img alt="" src="original/wiki/uploads/star.svg"/></a></div>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Created-Already-In-Motion.html">Created Already in Motion</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-V-Mere-Goodness.html">Book</a>
+</p>
+<p><a class="wikilink" href="Value-Theory-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="Two-Place-And-One-Place-Words.html">2-Place and 1-Place Words</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

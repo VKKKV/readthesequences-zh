@@ -1,0 +1,68 @@
+readthesequences-zh — notices and attribution
+================================================
+
+Original work
+-------------
+Title: Rationality: From AI to Zombies
+Author: Eliezer Yudkowsky
+Editor: Rob Bensinger
+Publisher: Machine Intelligence Research Institute (MIRI)
+Source: https://www.readthesequences.com/
+
+The original text and the Chinese translation in this repository are
+distributed under the Creative Commons Attribution-NonCommercial-ShareAlike
+3.0 Unported license. See LICENSE.
+
+Changes
+-------
+This repository contains a Chinese translation, a static HTML replica, and
+build/verification scripts. The translation and replica are adaptations of
+the original work, not the original publication. The HTML version of the
+source site was produced by Said Achmiz.
+
+Glossary
+--------
+The Glossary was originally released by its authors under the GNU Free
+Documentation License. See LICENSE-GFDL. The Chinese translation of the
+Glossary is distributed under the same license.
+
+Code
+----
+The Python/JavaScript build and verification code is licensed under the MIT
+License. See LICENSE-CODE. The MIT license does not cover the book text,
+translations, or the generated site content.
+
+Fonts
+-----
+The public repository uses these SIL Open Font License 1.1 fonts:
+
+  EB Garamond (serif)
+  Source Sans 3 (sans)
+  Courier Prime (monospace)
+
+Files are in site/original/fonts/font_files/. Each directory contains its own
+OFL.txt; the aggregate notice and full license text are in LICENSE-OFL.
+
+The original site's Garamond Premier Pro, Proxima Nova, and Prestige Elite are
+commercial font software. They are not redistributed. If you add them locally,
+you are responsible for obtaining the appropriate license; do not commit them
+to a public repository.
+
+Images and other assets
+-----------------------
+Images and other assets under site/original/wiki/uploads are part of the
+source site content. Their inclusion does not grant rights to third-party
+marks or assets that may appear in them. The whole-site archive
+(readthesequences_dot_com.zip) is not distributed because it contains the
+commercial fonts listed above.
+
+No endorsement
+--------------
+This project is an unofficial translation and replica. It is not endorsed by
+Eliezer Yudkowsky, Rob Bensinger, MIRI, or Said Achmiz.
+
+Commercial use
+--------------
+The CC BY-NC-SA 3.0 license does not permit uses primarily intended for
+commercial advantage or monetary compensation. Contact the original rights
+holders for separate permission.

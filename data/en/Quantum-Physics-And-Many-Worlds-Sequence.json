@@ -1,0 +1,121 @@
+{
+ "slug": "Quantum-Physics-And-Many-Worlds-Sequence",
+ "title": "Quantum Physics and Many Worlds - Sequence",
+ "kind": "sequence",
+ "book": "Book-IV-Mere-Reality",
+ "sequence": "Quantum-Physics-And-Many-Worlds-Sequence",
+ "prev": "https://www.readthesequences.com/Psychic-Powers",
+ "next": "https://www.readthesequences.com/Quantum-Explanations",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/Physicalism201Sequence",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/TheWorldAnIntroduction",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/QuantumExplanations",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/ConfigurationsAndAmplitude",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/JointConfigurations",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/DistinctConfigurations",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/CollapsePostulates",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/DecoherenceIsSimple",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/DecoherenceIsFalsifiableAndTestable",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/PrivilegingTheHypothesis",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/LivingInManyWorlds",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/QuantumNonRealism",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/IfManyWorldsHadComeFirst",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/WherePhilosophyMeetsScience",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/ThouArtPhysics",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/ManyWorldsOneBestGuess",
+   ""
+  ],
+  "21": [
+   "https://www.readthesequences.com/PsychicPowers",
+   ""
+  ],
+  "22": [
+   "https://www.readthesequences.com/Book-IV-MereReality",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "Quantum Physics and Many Worlds"
+  },
+  {
+   "t": "quote",
+   "x": "> … two sequences that go into more depth on specific academic debates: “[Physicalism 201][5]” (on the hard problem of consciousness) and “Quantum Physics and Many Worlds” \\[this sequence\\] (on the measurement problem in physics). \n> \n> —Rob Bensinger,  \n> [The World: An Introduction][6]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [Quantum Explanations][7] \n2.  [Configurations and Amplitude][8] \n3.  [Joint Configurations][9] \n4.  [Distinct Configurations][10] \n5.  [Collapse Postulates][11] \n6.  [Decoherence is Simple][12] \n7.  [Decoherence is Falsifiable and Testable][13] \n8.  [Privileging the Hypothesis][14] \n9.  [Living in Many Worlds][15] \n10. [Quantum Non-Realism][16] \n11. [If Many-Worlds Had Come First][17] \n12. [Where Philosophy Meets Science][18] \n13. [Thou Art Physics][19] \n14. [Many Worlds, One Best Guess][20]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[Psychic Powers][21]"
+  }
+ ]
+}

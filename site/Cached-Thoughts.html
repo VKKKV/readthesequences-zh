@@ -1,0 +1,131 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en-US">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+
+<title>Cached Thoughts </title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="original/skin.css" rel="stylesheet" type="text/css"/>
+<!--HTMLHeader--><style type="text/css"><!--a[href^='http://archive.is/timegate/'] { opacity: 0.5;  }
+
+.footnote_block_begin { 
+	width: 160px; 
+	border-bottom: 1px solid blue;
+	margin-bottom: 0.5em;
+}
+div.footnote {
+	margin: 0 3em 0.5em 0;
+	padding-left: 2em;
+	font-size: 0.9em;
+	position: relative;
+}
+div.footnote .footnote-number {
+	position: absolute;
+	left: 0;
+	width: 1.5em;
+	text-align: right;
+}
+div.footnote .footnote-number::after {
+	content: '.';
+}
+.num { position: relative; font-size: 0.7em; bottom: 0.5em; right: 0.1em; margin-left: 0.15em; }
+.frasl { font-size: 1.15em; line-height: 1; }
+.denom { position: relative; font-size: 0.7em; top: 0.05em; left: 0.1em; }
+.noPmTOC, .PmTOCdiv:empty {display:none;}
+.PmTOCdiv { display: inline-block; font-size: 13px; overflow: auto; max-height: 500px;}
+.PmTOCdiv a { text-decoration: none; display: block; line-height: 1;}
+.PmTOCdiv a.pmtoc-indent1 { margin-left: 1em; }
+.PmTOCdiv a.pmtoc-indent2 { margin-left: 2em; }
+.PmTOCdiv a.pmtoc-indent3 { margin-left: 3em; }
+.PmTOCdiv a.pmtoc-indent4 { margin-left: 4em; }
+.PmTOCdiv a.pmtoc-indent5 { margin-left: 5em; }
+.PmTOCdiv a.pmtoc-indent6 { margin-left: 6em; }
+.back-arrow {font-size: .8rem; text-decoration: none; vertical-align: text-top;}
+#PmTOCchk + label {cursor: pointer;}
+#PmTOCchk {display: none;}
+#PmTOCchk:not(:checked) + label > .pmtoc-show {display: none;}
+#PmTOCchk:checked + label > .pmtoc-hide {display: none;}
+#PmTOCchk:checked + label + div {display: none;}table.sortable th { cursor: pointer; }
+table.sortable th::after { color: transparent; content: "\00A0\025B8"; }
+table.sortable th:hover::after { color: inherit; content: "\00A0\025B8"; }
+table.sortable th.dir-u::after { color: inherit; content: "\00A0\025BE"; }
+table.sortable th.dir-d::after { color: inherit; content: "\00A0\025B4"; }
+--></style><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><link href="original/uploads/favicon.png" rel="shortcut icon" type="image/png"/>
+
+<meta content="index,follow" name="robots"/>
+<style>
+p.zh-translation {
+  color: #4a4a45;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, serif;
+  font-size: inherit;
+  line-height: inherit;
+  margin-top: 0.2em;
+  margin-bottom: 1.2em;
+  text-align: justify;
+}
+</style><link href="original/fonts.css" rel="stylesheet"/></head>
+<body id="top">
+<!--PageText-->
+<div id="wikitext">
+<div class="article-talk-selector">
+<p><a class="wikilink" href="https://www.readthesequences.com/Cached-Thoughts?action=source" target="blank" title="View PmWiki source for “Cached Thoughts”">Source</a><a class="wikilink" href="https://www.readthesequences.com/Cached-Thoughts?action=markdown" target="blank" title="View “Cached Thoughts” in Markdown format">Markdown</a> · <a class="wikilink" href="https://www.readthesequences.com/Talk/Cached-Thoughts" rel="nofollow" title="View the Talk page for “Cached Thoughts”">Talk</a>
+</p></div>
+<div class="nav_menu">
+<p><a class="urllink" href="index.html" rel="nofollow">Home</a><a class="wikilink" href="About.html">About</a><a class="urllink" href="https://www.readthesequences.com/Search" rel="nofollow">Search</a><a class="wikilink" href="Contents.html">Contents</a>
+</p></div>
+<h1>Cached Thoughts</h1>
+<p style="text-align: center;"> ❦
+</p>
+<p>One of the single greatest puzzles about the human brain is how the damn thing works <em>at all</em> when most neurons fire 10–20 times per second, or 200Hz tops. In neurology, the “hundred-step rule” is that any postulated operation has to complete in <em>at most</em> 100 sequential steps—you can be as parallel as you like, but you can’t postulate more than 100 (preferably fewer) neural spikes one after the other.
+</p><p class="zh-translation" lang="zh-CN">关于人脑最大的谜题之一，就是这鬼东西究竟*怎么*可能在大多数神经元每秒只放电 10–20 次、最多 200Hz 的情况下运转起来。在神经学中，「百步规则」指的是：任何被假设的运算都必须在*至多* 100 个顺序步骤内完成——你想多并行都行，但不能假设超过 100 个（最好更少）神经脉冲一个接一个地发生。</p>
+<p>Can you imagine having to program using 100Hz CPUs, no matter how many of them you had? You’d also need a hundred billion processors just to get <em>anything</em> done in realtime.
+</p><p class="zh-translation" lang="zh-CN">你能想象不得不用 100Hz 的 CPU 来编程吗，不管你有多少个这种 CPU？而且你还得有一千亿个处理器，才能在实时条件下做成*任何事*。</p>
+<p>If you did need to write realtime programs for a hundred billion 100Hz processors, one trick you’d use as heavily as possible is caching. That’s when you store the results of previous operations and look them up next time, instead of recomputing them from scratch. And it’s a very <em>neural</em> idiom—recognition, association, completing the pattern.
+</p><p class="zh-translation" lang="zh-CN">如果你真要为一千亿个 100Hz 处理器编写实时程序，你会尽可能重度使用的一个技巧就是缓存：把先前运算的结果存起来，下次直接查，而不是从头重算。这是一种非常*神经式*的惯用法——识别、联想、补全模式。</p>
+<p>It’s a good guess that the actual <em>majority</em> of human cognition consists of cache lookups.
+</p><p class="zh-translation" lang="zh-CN">一个合理的猜测是：人类认知的*大部分*实际上就是缓存查找。</p>
+<p>This thought does tend to go through my mind at certain times.
+</p><p class="zh-translation" lang="zh-CN">在某些时刻，这个想法确实常会掠过我的脑海。</p>
+<p>There was a wonderfully illustrative story which I thought I had bookmarked, but couldn’t re-find: it was the story of a man whose know-it-all neighbor had once claimed in passing that the best way to remove a chimney from your house was to knock out the fireplace, wait for the bricks to drop down one level, knock out those bricks, and repeat until the chimney was gone. Years later, when the man wanted to remove his own chimney, this cached thought was lurking, waiting to pounce…
+</p><p class="zh-translation" lang="zh-CN">有一个极好的说明性故事，我本以为自己在浏览器里加了书签，却再也找不到了：说的是一个人，他那位自认无所不知的邻居曾顺口声称，拆除自家烟囱最好的办法是打掉壁炉，等砖块落下一层，再打掉那些砖，如此反复，直到烟囱消失。多年以后，当这个人想拆掉自己的烟囱时，这个缓存的想法正潜伏着，伺机扑出……</p>
+<p>As the man noted afterward—you can guess it didn’t go well—his neighbor was not particularly knowledgeable in these matters, not a trusted source. If he’d <em>questioned</em> the idea, he probably would have realized it was a poor one. Some cache hits we’d be better off recomputing. But the brain completes the pattern automatically—and if you don’t consciously realize the pattern needs correction, you’ll be left with a completed pattern.
+</p><p class="zh-translation" lang="zh-CN">正如那人事后指出的——你可以猜到事情并不顺利——他的邻居在这些事情上并不特别有见识，并不是可靠的信息来源。如果他当初*质疑*过这个主意，大概就会意识到它很糟糕。有些缓存命中，我们不如重新计算。但大脑会自动补全模式——如果你没有意识到这个模式需要修正，你最终得到的就是一个已经补全的模式。</p>
+<p>I suspect that if the thought had occurred to the man himself—if he’d <em>personally</em> had this bright idea for how to remove a chimney—he would have examined the idea more critically. But if someone <em>else</em> has already thought an idea through, you can save on computing power by caching their <em>conclusion</em>—right?
+</p><p class="zh-translation" lang="zh-CN">我怀疑，如果这个想法是那人自己想出来的——如果这个拆烟囱的妙计是他*亲自*想到的——他会更批判地审视它。但如果*别人*已经把某个想法想透了，你就可以缓存他们的*结论*来节省算力——对吧？</p>
+<p>In modern civilization particularly, no one can think fast enough to think their own thoughts. If I’d been abandoned in the woods as an infant, raised by wolves or silent robots, I would scarcely be recognizable as human. No one can think fast enough to recapitulate the wisdom of a hunter-gatherer tribe in one lifetime, starting from scratch. As for the wisdom of a literate civilization, forget it.
+</p><p class="zh-translation" lang="zh-CN">尤其是在现代文明中，没有人能思考得足够快，快到能拥有属于自己的思想。如果我婴儿时被遗弃在树林里，由狼或沉默的机器人养大，我几乎不会被认作人类。没有人能在一生之中、从零开始，快到足以重演一个狩猎采集部落的智慧。至于一个识字文明的智慧，那就别想了。</p>
+<p>But the flip side of this is that I continually see people who aspire to critical thinking, repeating back cached thoughts which were not invented by critical thinkers.
+</p><p class="zh-translation" lang="zh-CN">但这件事的另一面是：我不断看到一些渴望批判性思考的人，复述着并非由批判性思考者发明的缓存思想。</p>
+<p>A good example is the skeptic who concedes, “Well, you can’t prove or disprove a religion by factual evidence.” <a class="wikilink" href="Religions-Claim-To-Be-Non-Disprovable.html">As I have pointed out elsewhere</a>, this is simply false as probability theory. And it is also simply false relative to the real psychology of religion—a few centuries ago, saying this would have gotten you burned at the stake. A mother whose daughter has cancer prays, “God, please heal my daughter,” not, “Dear God, I know that religions are not allowed to have any falsifiable consequences, which means that you can’t possibly heal my daughter, so… well, basically, I’m praying to make myself feel better, instead of doing something that could actually help my daughter.”
+</p><p class="zh-translation" lang="zh-CN">一个很好的例子是那种退让说「好吧，你没法用事实证据证明或证伪一种宗教」的怀疑论者。<a href="Religions-Claim-To-Be-Non-Disprovable.html">正如我在别处指出的</a>，从概率论上说，这根本是错的。相对于宗教的真实心理学，这也根本是错的——几个世纪以前，说这种话会被绑上火刑柱烧死。一位女儿患了癌症的母亲会祈祷：「上帝，请治愈我的女儿」，而不是：「亲爱的上帝，我知道宗教不允许有任何可证伪的后果，这意味着你不可能治愈我的女儿，所以……好吧，基本上，我祈祷是为了让自己好受些，而不是去做真正可能帮到我女儿的事。」</p>
+<p>But people read “You can’t prove or disprove a religion by factual evidence,” and then, the next time they see a piece of evidence disproving a religion, their brain completes the pattern. Even some atheists repeat this absurdity without hesitation. If they’d thought of the idea themselves, rather than hearing it from someone else, they would have been more skeptical.
+</p><p class="zh-translation" lang="zh-CN">但人们读到「你没法用事实证据证明或证伪一种宗教」，然后，下一次他们看到一条证伪某种宗教的证据时，大脑就补全了模式。甚至一些无神论者也毫不犹豫地重复这桩荒谬。如果这个想法是他们自己想出来的，而不是听别人说的，他们会更怀疑一些。</p>
+<p>Death. Complete the pattern: “Death gives meaning to life.”
+</p><p class="zh-translation" lang="zh-CN">死亡。补全模式：「死亡赋予生命意义。」</p>
+<p>It’s frustrating, talking to good and decent folk—people who would never in a thousand years <em>spontaneously</em> think of wiping out the human species—raising the topic of existential risk, and hearing them say, “Well, maybe the human species doesn’t deserve to survive.” They would never in a thousand years shoot their own child, who is a part of the human species, but the brain completes the pattern.
+</p><p class="zh-translation" lang="zh-CN">令人沮丧的是，与善良正派的人——那些一千年也不会*自发*想到灭绝人类物种的人——谈起生存性风险，却听他们说：「嗯，也许人类物种不配存续。」他们一千年也不会朝自己的孩子开枪，而孩子也是人类物种的一部分，但大脑补全了模式。</p>
+<p>What patterns are being completed, inside your mind, that you never chose to be there?
+</p><p class="zh-translation" lang="zh-CN">在你的头脑里，有哪些模式正在被补全，而你从未选择让它们存在？</p>
+<p>Rationality. Complete the pattern: “Love isn’t rational.”
+</p><p class="zh-translation" lang="zh-CN">理性。补全模式：「爱是不理性的。」</p>
+<p>If this idea had suddenly occurred to you personally, as an entirely new thought, how would you examine it critically? I know what <em>I</em> <a class="wikilink" href="Feeling-Rational.html">would say</a>, but what would <em>you</em>? It can be hard to see with fresh eyes. Try to keep your mind from completing the pattern in the standard, unsurprising, already-known way. It may be that there is no better answer than the standard one, but you can’t <em>think</em> about the answer until you can stop your brain from filling in the answer automatically.
+</p><p class="zh-translation" lang="zh-CN">如果这个想法是你突然亲自想到的，作为一个全新的念头，你会怎样批判地审视它？我知道*我*<a href="Feeling-Rational.html">会说什么</a>，但*你*呢？用全新的眼光看并不容易。试着别让你的大脑以标准的、毫无惊喜的、早已熟知的方式补全模式。也许除了标准答案之外并没有更好的答案，但在你能阻止大脑自动填入答案之前，你根本无法*思考*这个答案。</p>
+<p>Now that you’ve read this, the next time you hear someone unhesitatingly repeating a meme you think is silly or false, you’ll think, “Cached thoughts.” My belief is now there in your mind, waiting to complete the pattern. But is it true? Don’t let your mind complete the pattern! <em>Think!</em>
+</p><p class="zh-translation" lang="zh-CN">既然你读到了这里，下次你听到有人毫不犹豫地重复一个你觉得愚蠢或错误的模因时，你会想：「缓存思想。」我的信念现在已经在你脑中，等着补全模式。但它真的对吗？别让你的大脑补全模式！<em>思考！</em></p>
+<p class="original_lesswrong_link"><a class="urllink" href="https://www.greaterwrong.com/lw/k5/cached_thoughts/#comments" title="View Less Wrong discussion thread for “Cached Thoughts”"> </a></p>
+<div class="bottom_nav bottom_nav_post">
+<p><a class="wikilink" href="Do-We-Believe-Everything-Were-Told.html">Do We Believe Everything We’re Told?</a>
+</p>
+<p><a class="wikilink" href="Contents.html">Top</a>
+</p>
+<p><a class="wikilink" href="Book-II-How-To-Actually-Change-Your-Mind.html">Book</a>
+</p>
+<p><a class="wikilink" href="Seeing-With-Fresh-Eyes-Sequence.html">Sequence</a>
+</p>
+<p><a class="wikilink" href="The-Outside-The-Box-Box.html">The “Outside the Box” Box</a>
+</p></div>
+</div>
+<!--PageActionFmt--><!--/PageActionFmt-->
+<!--HTMLFooter-->
+</body>
+</html>

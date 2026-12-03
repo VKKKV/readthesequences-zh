@@ -1,0 +1,173 @@
+{
+ "slug": "A-Humans-Guide-To-Words-Sequence",
+ "title": "A Human’s Guide to Words - Sequence",
+ "kind": "sequence",
+ "book": "Book-III-The-Machine-In-The-Ghost",
+ "sequence": "A-Humans-Guide-To-Words-Sequence",
+ "prev": "https://www.readthesequences.com/Lost-Purposes",
+ "next": "https://www.readthesequences.com/The-Parable-Of-The-Dagger",
+ "defs": {
+  "1": [
+   "https://www.readthesequences.com",
+   ""
+  ],
+  "2": [
+   "https://www.readthesequences.com/About",
+   ""
+  ],
+  "3": [
+   "https://www.readthesequences.com/Search",
+   ""
+  ],
+  "4": [
+   "https://www.readthesequences.com/Contents",
+   ""
+  ],
+  "5": [
+   "https://www.readthesequences.com/Minds-An-Introduction",
+   ""
+  ],
+  "6": [
+   "https://www.readthesequences.com/The-Parable-Of-The-Dagger",
+   ""
+  ],
+  "7": [
+   "https://www.readthesequences.com/The-Parable-Of-Hemlock",
+   ""
+  ],
+  "8": [
+   "https://www.readthesequences.com/Words-As-Hidden-Inferences",
+   ""
+  ],
+  "9": [
+   "https://www.readthesequences.com/Extensions-And-Intensions",
+   ""
+  ],
+  "10": [
+   "https://www.readthesequences.com/Similarity-Clusters",
+   ""
+  ],
+  "11": [
+   "https://www.readthesequences.com/Typicality-And-Asymmetrical-Similarity",
+   ""
+  ],
+  "12": [
+   "https://www.readthesequences.com/The-Cluster-Structure-Of-Thingspace",
+   ""
+  ],
+  "13": [
+   "https://www.readthesequences.com/Disguised-Queries",
+   ""
+  ],
+  "14": [
+   "https://www.readthesequences.com/Neural-Categories",
+   ""
+  ],
+  "15": [
+   "https://www.readthesequences.com/How-An-Algorithm-Feels-From-Inside",
+   ""
+  ],
+  "16": [
+   "https://www.readthesequences.com/Disputing-Definitions",
+   ""
+  ],
+  "17": [
+   "https://www.readthesequences.com/Feel-The-Meaning",
+   ""
+  ],
+  "18": [
+   "https://www.readthesequences.com/The-Argument-From-Common-Usage",
+   ""
+  ],
+  "19": [
+   "https://www.readthesequences.com/Empty-Labels",
+   ""
+  ],
+  "20": [
+   "https://www.readthesequences.com/Taboo-Your-Words",
+   ""
+  ],
+  "21": [
+   "https://www.readthesequences.com/Replace-The-Symbol-With-The-Substance",
+   ""
+  ],
+  "22": [
+   "https://www.readthesequences.com/Fallacies-Of-Compression",
+   ""
+  ],
+  "23": [
+   "https://www.readthesequences.com/Categorizing-Has-Consequences",
+   ""
+  ],
+  "24": [
+   "https://www.readthesequences.com/Sneaking-In-Connotations",
+   ""
+  ],
+  "25": [
+   "https://www.readthesequences.com/Arguing-By-Definition",
+   ""
+  ],
+  "26": [
+   "https://www.readthesequences.com/Where-To-Draw-The-Boundary",
+   ""
+  ],
+  "27": [
+   "https://www.readthesequences.com/Entropy-And-Short-Codes",
+   ""
+  ],
+  "28": [
+   "https://www.readthesequences.com/Mutual-Information-And-Density-In-Thingspace",
+   ""
+  ],
+  "29": [
+   "https://www.readthesequences.com/Superexponential-Conceptspace-And-Simple-Words",
+   ""
+  ],
+  "30": [
+   "https://www.readthesequences.com/Conditional-Independence-And-Naive-Bayes",
+   ""
+  ],
+  "31": [
+   "https://www.readthesequences.com/Words-As-Mental-Paintbrush-Handles",
+   ""
+  ],
+  "32": [
+   "https://www.readthesequences.com/Variable-Question-Fallacies",
+   ""
+  ],
+  "33": [
+   "https://www.readthesequences.com/Thirty-Seven-Ways-That-Words-Can-Be-Wrong",
+   ""
+  ],
+  "34": [
+   "https://www.readthesequences.com/Lost-Purposes",
+   ""
+  ],
+  "35": [
+   "https://www.readthesequences.com/Book-III-The-Machine-In-The-Ghost",
+   ""
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "x": "A Human’s Guide to Words"
+  },
+  {
+   "t": "quote",
+   "x": "> The third sequence, “A Human’s Guide to Words,” discusses the basic relationship between cognition and concept formation. \n> \n> —Rob Bensinger,  \n> [Minds: An Introduction][5]"
+  },
+  {
+   "t": "list",
+   "x": "1.  [The Parable of the Dagger][6] \n2.  [The Parable of Hemlock][7] \n3.  [Words as Hidden Inferences][8] \n4.  [Extensions and Intensions][9] \n5.  [Similarity Clusters][10] \n6.  [Typicality and Asymmetrical Similarity][11] \n7.  [The Cluster Structure of Thingspace][12] \n8.  [Disguised Queries][13] \n9.  [Neural Categories][14] \n10. [How An Algorithm Feels From Inside][15] \n11. [Disputing Definitions][16] \n12. [Feel the Meaning][17] \n13. [The Argument from Common Usage][18] \n14. [Empty Labels][19] \n15. [Taboo Your Words][20] \n16. [Replace the Symbol with the Substance][21] \n17. [Fallacies of Compression][22] \n18. [Categorizing Has Consequences][23] \n19. [Sneaking in Connotations][24] \n20. [Arguing “By Definition”][25] \n21. [Where to Draw the Boundary?][26] \n22. [Entropy, and Short Codes][27] \n23. [Mutual Information, and Density in Thingspace][28] \n24. [Superexponential Conceptspace, and Simple Words][29] \n25. [Conditional Independence, and Naive Bayes][30] \n26. [Words as Mental Paintbrush Handles][31] \n27. [Variable Question Fallacies][32] \n28. [37 Ways That Words Can Be Wrong][33]"
+  },
+  {
+   "t": "p",
+   "x": "❖"
+  },
+  {
+   "t": "p",
+   "x": "[Lost Purposes][34]"
+  }
+ ]
+}
