@@ -26,6 +26,11 @@ cd site && python3 -m http.server 8765
 .venv/bin/python scripts/verify_site.py
 ```
 
+## 部署
+
+- https://vkkkv.github.io/readthesequences-zh/
+- GitHub Actions：`.github/workflows/pages.yml`，发布 `site/`。
+
 ## 翻译
 
 - 块数、顺序、`t` 与 `data/en/<slug>.json` 一致；不合并、不拆分、不增删块。
