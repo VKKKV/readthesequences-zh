@@ -16,7 +16,7 @@ python3 -m venv .venv
 cd site && python3 -m http.server 8765
 ```
 
-打开 http://127.0.0.1:8765/。站点使用 `.html` 后缀；无后缀 URL 由部署层 rewrite。
+打开 http://127.0.0.1:8765/。站点使用 `.html` 后缀；无后缀 URL 需要额外的 rewrite 规则。
 
 ## 重建
 
